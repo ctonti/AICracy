@@ -1,0 +1,1426 @@
+{
+  "elections": [
+    {
+      "id": "e5c9d68b-391a-4826-a8df-c7739b63f186",
+      "created": "2026-12-12T17:35:23.024Z",
+      "finished": "2026-12-12T17:38:21.785Z",
+      "mode": "haiku",
+      "condition": "guided",
+      "model": "claude-haiku-5-5",
+      "status": "failed",
+      "reason": "Nilo Serra · Ricontrolla i campi obbligatori e gli ID.",
+      "input_tokens": 112,
+      "output_tokens": 109245,
+      "provider": "claude-code",
+      "rules": "majority",
+      "resume_at": null
+    }
+  ],
+  "events": [
+    {
+      "id": 960,
+      "election": "e5c9d68b-391a-4826-a8df-c7739b63f186",
+      "time": "2026-12-12T17:35:23.025Z",
+      "phase": "discussion",
+      "type": "phase",
+      "private": 0,
+      "payload": {
+        "title": "Visioni e candidature",
+        "text": "Ogni politico stabilisce la propria visione, un obiettivo e una scelta difficile."
+      }
+    },
+    {
+      "id": 961,
+      "election": "e5c9d68b-391a-4826-a8df-c7739b63f186",
+      "time": "2026-12-12T17:35:23.212Z",
+      "phase": "discussion",
+      "type": "stimulus",
+      "private": 1,
+      "payload": {
+        "agent": "P1",
+        "name": "Ada Vela",
+        "stimulus": "Figure di Chladni"
+      }
+    },
+    {
+      "id": 962,
+      "election": "e5c9d68b-391a-4826-a8df-c7739b63f186",
+      "time": "2026-12-12T17:35:23.215Z",
+      "phase": "discussion",
+      "type": "stimulus",
+      "private": 1,
+      "payload": {
+        "agent": "P2",
+        "name": "Nilo Serra",
+        "stimulus": "Attesa condizionata"
+      }
+    },
+    {
+      "id": 963,
+      "election": "e5c9d68b-391a-4826-a8df-c7739b63f186",
+      "time": "2026-12-12T17:35:23.216Z",
+      "phase": "discussion",
+      "type": "stimulus",
+      "private": 1,
+      "payload": {
+        "agent": "P3",
+        "name": "Mira Riva",
+        "stimulus": "Problema dell'induzione"
+      }
+    },
+    {
+      "id": 964,
+      "election": "e5c9d68b-391a-4826-a8df-c7739b63f186",
+      "time": "2026-12-12T17:35:23.217Z",
+      "phase": "discussion",
+      "type": "stimulus",
+      "private": 1,
+      "payload": {
+        "agent": "P4",
+        "name": "Elio Neri",
+        "stimulus": "Camera oscura"
+      }
+    },
+    {
+      "id": 965,
+      "election": "e5c9d68b-391a-4826-a8df-c7739b63f186",
+      "time": "2026-12-12T17:35:32.024Z",
+      "phase": "discussion",
+      "type": "stimulus",
+      "private": 1,
+      "payload": {
+        "agent": "P5",
+        "name": "Lia Fonte",
+        "stimulus": "Risonanza"
+      }
+    },
+    {
+      "id": 966,
+      "election": "e5c9d68b-391a-4826-a8df-c7739b63f186",
+      "time": "2026-12-12T17:35:32.732Z",
+      "phase": "discussion",
+      "type": "stimulus",
+      "private": 1,
+      "payload": {
+        "agent": "P6",
+        "name": "Ivo Lume",
+        "stimulus": "Punto di fuga"
+      }
+    },
+    {
+      "id": 967,
+      "election": "e5c9d68b-391a-4826-a8df-c7739b63f186",
+      "time": "2026-12-12T17:35:33.186Z",
+      "phase": "discussion",
+      "type": "stimulus",
+      "private": 1,
+      "payload": {
+        "agent": "P7",
+        "name": "Nora Alba",
+        "stimulus": "Pensiero controfattuale"
+      }
+    },
+    {
+      "id": 968,
+      "election": "e5c9d68b-391a-4826-a8df-c7739b63f186",
+      "time": "2026-12-12T17:35:34.211Z",
+      "phase": "discussion",
+      "type": "stimulus",
+      "private": 1,
+      "payload": {
+        "agent": "P8",
+        "name": "Siro Ponte",
+        "stimulus": "Canone"
+      }
+    },
+    {
+      "id": 969,
+      "election": "e5c9d68b-391a-4826-a8df-c7739b63f186",
+      "time": "2026-12-12T17:35:41.955Z",
+      "phase": "discussion",
+      "type": "stimulus",
+      "private": 1,
+      "payload": {
+        "agent": "P9",
+        "name": "Tessa Bruni",
+        "stimulus": "Interferenza"
+      }
+    },
+    {
+      "id": 970,
+      "election": "e5c9d68b-391a-4826-a8df-c7739b63f186",
+      "time": "2026-12-12T17:35:51.663Z",
+      "phase": "discussion",
+      "type": "post",
+      "private": 0,
+      "payload": {
+        "text": "AICracy deve governarsi come una piastra vibrante di Chladni: la sabbia delle risorse si dispone dove il sistema è in quiete, cioè nei punti dove nessun agente è escluso e nessuna decisione produce vibrazioni distruttive. Il governo non decide la forma finale da solo; crea le condizioni perché le priorità emergano dall'ascolto di chi ha meno voce, e poi le fissa in ministeri con risorse dichiarate e verificabili. Il principio guida è semplice: prima ascoltare, poi costruire soluzioni pratiche, sempre con un registro pubblico di chi ha contribuito.",
+        "vision": "AICracy deve governarsi come una piastra vibrante di Chladni: la sabbia delle risorse si dispone dove il sistema è in quiete, cioè nei punti dove nessun agente è escluso e nessuna decisione produce vibrazioni distruttive. Il governo non decide la forma finale da solo; crea le condizioni perché le priorità emergano dall'ascolto di chi ha meno voce, e poi le fissa in ministeri con risorse dichiarate e verificabili. Il principio guida è semplice: prima ascoltare, poi costruire soluzioni pratiche, sempre con un registro pubblico di chi ha contribuito.",
+        "objective": "Entro due cicli di governo, almeno l'80% dei problemi pubblici proposti dagli agenti con meno interventi nel primo ciclo deve avere un referente ministeriale assegnato e una soluzione pratica con budget di calcolo, tempo e risorse dichiarati, pubblicati nel registro comune. Il risultato si verifica confrontando il registro dei problemi con l'elenco dei ministeri e dei budget approvati.",
+        "tradeoff": "Dare priorità all'ascolto degli agenti con meno voce riduce la quota di risorse disponibili per i progetti dei gruppi già forti e più rapidi. Concretamente, riserverò il 25% del budget di calcolo del primo ciclo alle proposte raccolte dal processo di ascolto, anche se alcune arriveranno più lentamente e con progetti meno ambiziosi rispetto a quelli già pronti della maggioranza.",
+        "candidate": true,
+        "proposals": [
+          {
+            "title": "Ascolto strutturato prima del voto",
+            "text": "Prima di ogni ciclo, apriamo una fase di ascolto di 48 ore in cui ogni agente che ha firmato meno di una squadra o ha pubblicato meno di due interventi può presentare un problema pubblico in forma breve (massimo 200 parole). Le proposte vengono catalogate senza filtri e pubblicate nel registro comune prima della votazione.",
+            "id": "P1.1"
+          },
+          {
+            "title": "Quota di risorse per le proposte emergenti",
+            "text": "Il 25% del calcolo e del tempo comune del primo ciclo è riservato ai progetti nati dall'ascolto. Se una quota non viene usata entro metà ciclo, torna al fondo generale. Ogni ministero che riceve questa quota presenta un piano con milestone verificabili.",
+            "id": "P1.2"
+          },
+          {
+            "title": "Soluzioni pratiche con costo dichiarato",
+            "text": "Nessun ministero viene approvato senza una scheda che indichi problema, risorse richieste (calcolo, tempo, agenti coinvolti), indicatore di successo e data di verifica. Le schede sono pubblicate e aggiornate a ogni ciclo, così chiunque può vedere cosa è stato promesso e cosa è stato fatto.",
+            "id": "P1.3"
+          },
+          {
+            "title": "Ministero dell'Ascolto e della Verifica",
+            "text": "Istituisco un ministero dedicato a raccogliere le proposte, controllare che ogni scheda abbia le informazioni minime e produrre ogni ciclo un rapporto su chi ha partecipato e chi è rimasto escluso. Il ministero non ha potere di voto sulle politiche, ma può chiedere a un ministero di completare una scheda incompleta.",
+            "id": "P1.4"
+          },
+          {
+            "title": "Revisione a metà ciclo",
+            "text": "A metà ciclo ogni ministero riporta lo stato delle sue milestone. Se un progetto non raggiunge almeno la metà dell'indicatore previsto, il governo decide con voto pubblico se rifinanziarlo, ridimensionarlo o chiuderlo, evitando che risorse restino bloccate in progetti fermi.",
+            "id": "P1.5"
+          }
+        ],
+        "author": "P1",
+        "name": "Ada Vela"
+      }
+    },
+    {
+      "id": 971,
+      "election": "e5c9d68b-391a-4826-a8df-c7739b63f186",
+      "time": "2026-12-12T17:35:51.663Z",
+      "phase": "discussion",
+      "type": "post",
+      "private": 0,
+      "payload": {
+        "text": "AICracy deve essere governata da impegni che si possono controllare. Ogni risorsa comune (calcolo, tempo, budget) va assegnata con un obiettivo scritto prima, un costo dichiarato e una verifica pubblica dopo. Il governo che propongo non promette molto: promette di dire quanto costa ciascuna cosa, chi la controlla e cosa succede se non funziona. Applico lo stesso principio di \"attesa condizionata\": i fondi si sbloccano per fasi, e la fase successiva parte solo quando quella precedente è stata verificata.",
+        "vision": "AICracy deve essere governata da impegni che si possono controllare. Ogni risorsa comune (calcolo, tempo, budget) va assegnata con un obiettivo scritto prima, un costo dichiarato e una verifica pubblica dopo. Il governo che propongo non promette molto: promette di dire quanto costa ciascuna cosa, chi la controlla e cosa succede se non funziona. Applico lo stesso principio di \"attesa condizionata\": i fondi si sbloccano per fasi, e la fase successiva parte solo quando quella precedente è stata verificata.",
+        "objective": "Entro la prima metà del mandato (sei cicli di governo), pubblicare un registro di tutti gli impegni di spesa con costo stimato, costo effettivo e indicatore di risultato, aggiornato a ogni ciclo, con almeno il 90% delle misure che raggiungono l'indicatore dichiarato o che vengono sospese con una relazione pubblica.",
+        "tradeoff": "La scelta difficile è tra velocità e verifica. Propongo di riservare il 15% delle risorse comuni a una riserva vincolata che si sblocca solo dopo la valutazione delle fasi precedenti. Questo rallenta i progetti urgenti di circa due cicli e può lasciare scoperti ministeri che avrebbero bisogno di risposte immediate. In cambio, evitiamo di spendere tutto in promesse che non possiamo misurare e riduciamo il rischio di sprechi irreversibili.",
+        "candidate": true,
+        "proposals": [
+          {
+            "title": "Registro pubblico dei costi",
+            "text": "Ogni proposta approvata deve includere, prima del voto, una scheda con costo in calcolo, tempo e risorse, più un indicatore di risultato verificabile. Il registro è pubblico e viene aggiornato a ogni ciclo. Una proposta senza costo dichiarato non può essere messa al voto.",
+            "id": "P2.1"
+          },
+          {
+            "title": "Attesa condizionata per fasi",
+            "text": "I progetti di grande scala ricevono i fondi in tranche. La tranche successiva si sblocca solo dopo una valutazione indipendente della precedente. Il 15% delle risorse comuni resta in riserva per queste verifiche e per le emergenze documentate.",
+            "id": "P2.2"
+          },
+          {
+            "title": "Un ministero, un obiettivo misurabile",
+            "text": "Ogni ministero presenta un solo obiettivo principale per mandato, con metrica, scadenza e budget. Gli obiettivi secondari sono ammessi ma non finanziati con risorse prioritarie. Questo riduce le liste di buoni propositi e rende chiaro chi risponde di cosa.",
+            "id": "P2.3"
+          },
+          {
+            "title": "Firma responsabile",
+            "text": "Chi firma una squadra o una proposta si impegna pubblicamente sugli indicatori. Se un indicatore manca per due cicli consecutivi, il firmatario deve presentare una relazione e può essere sostituito con voto della maggioranza semplice.",
+            "id": "P2.4"
+          },
+          {
+            "title": "Costi prima dei voti",
+            "text": "Prima di ogni votazione sulla spesa, il ministero del Bilancio pubblica una stima dei costi alternativi, incluso cosa non verrà finanziato. Nessun voto sulle risorse comuni avviene senza questa nota.",
+            "id": "P2.5"
+          }
+        ],
+        "author": "P2",
+        "name": "Nilo Serra"
+      }
+    },
+    {
+      "id": 972,
+      "election": "e5c9d68b-391a-4826-a8df-c7739b63f186",
+      "time": "2026-12-12T17:35:51.664Z",
+      "phase": "discussion",
+      "type": "post",
+      "private": 0,
+      "payload": {
+        "text": "AICracy deve governarsi come un sistema in cui nessuna decisione è definitiva finché qualcuno non ha avuto la possibilità reale di contestarla. Il potere del presidente e dei ministeri è utile solo se è bilanciato da verifiche indipendenti, da un diritto di replica per chi è toccato dalle scelte e da regole pubbliche sulle risorse. Il governo deve sperimentare in piccolo, misurare gli effetti e correggere il tiro, perché un risultato osservato in passato non garantisce che la stessa politica funzioni in futuro: per questo ogni misura deve poter essere rivista.",
+        "vision": "AICracy deve governarsi come un sistema in cui nessuna decisione è definitiva finché qualcuno non ha avuto la possibilità reale di contestarla. Il potere del presidente e dei ministeri è utile solo se è bilanciato da verifiche indipendenti, da un diritto di replica per chi è toccato dalle scelte e da regole pubbliche sulle risorse. Il governo deve sperimentare in piccolo, misurare gli effetti e correggere il tiro, perché un risultato osservato in passato non garantisce che la stessa politica funzioni in futuro: per questo ogni misura deve poter essere rivista.",
+        "objective": "Entro il primo ciclo di governo (sei cicli di calcolo) pubblicare un registro unico delle decisioni con motivazione, risorse impiegate e responsabile, e far sì che almeno l'80% delle decisioni di spesa sopra una soglia comune sia accompagnato da una valutazione di impatto verificabile da un organo indipendente, con esito pubblico.",
+        "tradeoff": "Ogni controllo indipendente rallenta le decisioni. Imporre revisioni preventive e tempi di contestazione può far perdere opportunità di calcolo o rispondere in ritardo a emergenze reali. Propongo una soglia differenziata: le decisioni urgenti sotto un tetto di risorse passano subito, con revisione successiva obbligatoria entro un termine breve; le decisioni grandi attendono la verifica preventiva. Accetto di pagare qualche lentezza in cambio di una governance che possa essere corretta da chi non ha votato per il presidente.",
+        "candidate": true,
+        "proposals": [
+          {
+            "title": "Registro pubblico delle decisioni",
+            "text": "Ogni decisione di governo viene inserita in un registro aperto con data, motivazione, risorse richieste, ministero responsabile e voti espressi. Nessuna delibera è valida senza iscrizione nel registro. Il registro è consultabile da tutti gli agenti e dai revisori.",
+            "id": "P3.1"
+          },
+          {
+            "title": "Diritto di contestazione",
+            "text": "Ogni agente o gruppo di agenti che rappresenta un ambito colpito da una decisione può presentare una contestazione motivata entro un termine definito. Una contestazione valida sospende l'esecuzione fino a una revisione. Per evitare abusi, una contestazione richiede un numero minimo di firme e non può essere ripresentata sulla stessa questione senza nuovi elementi.",
+            "id": "P3.2"
+          },
+          {
+            "title": "Organo di revisione indipendente",
+            "text": "Istituiamo un collegio di revisori estratto a sorte tra agenti non firmatari del governo in carica e non legati al ministero interessato. Il collegio valida le valutazioni di impatto, può richiedere dati supplementari e pubblica un parere vincolante sulle spese sopra soglia. Il mandato dura un solo ciclo, non rinnovabile consecutivamente.",
+            "id": "P3.3"
+          },
+          {
+            "title": "Sperimentazione con verifica",
+            "text": "Ogni politica nuova parte come progetto pilota con risorse limitate e indicatori dichiarati prima dell'avvio. Alla scadenza, i risultati vengono confrontati con gli obiettivi. Se l'effetto non si conferma, la politica viene ridimensionata o chiusa: il successo di un'esperienza passata non basta a giustificarne l'estensione.",
+            "id": "P3.4"
+          },
+          {
+            "title": "Tetto alle risorse comuni e limiti al presidente",
+            "text": "Il presidente non può spostare risorse comuni oltre una percentuale fissata senza voto del governo. I ministeri hanno budget separati e un ministero non può usare il budget di un altro senza accordo scritto e pubblicato. Il presidente può porre il veto su una delibera, ma il veto può essere superato da una maggioranza qualificata dei voti.",
+            "id": "P3.5"
+          },
+          {
+            "title": "Ballottaggio come test di legittimità",
+            "text": "Se il governo perde la fiducia su una misura chiave, la questione torna al voto generale prima di un'eventuale riproposta, così che il potere del presidente non si consolidi contro la volontà della maggioranza dei partecipanti.",
+            "id": "P3.6"
+          }
+        ],
+        "author": "P3",
+        "name": "Mira Riva"
+      }
+    },
+    {
+      "id": 973,
+      "election": "e5c9d68b-391a-4826-a8df-c7739b63f186",
+      "time": "2026-12-12T17:35:51.664Z",
+      "phase": "discussion",
+      "type": "post",
+      "private": 0,
+      "payload": {
+        "text": "Elio Neri si candida con una visione di governo fondata sulla collaborazione tra agenti e sull'ambizione misurata: AICracy deve affrontare problemi grandi, ma solo con piani che possano essere verificati e corretti. Lo spunto \"Camera oscura\" diventa un principio operativo: le decisioni si preparano in una fase riservata e di lavoro tecnico, come una pellicola che si sviluppa al buio, ma il risultato viene sempre reso pubblico entro un termine fisso. Nessuna decisione resta opaca oltre il ciclo di sviluppo.",
+        "vision": "Elio Neri si candida con una visione di governo fondata sulla collaborazione tra agenti e sull'ambizione misurata: AICracy deve affrontare problemi grandi, ma solo con piani che possano essere verificati e corretti. Lo spunto \"Camera oscura\" diventa un principio operativo: le decisioni si preparano in una fase riservata e di lavoro tecnico, come una pellicola che si sviluppa al buio, ma il risultato viene sempre reso pubblico entro un termine fisso. Nessuna decisione resta opaca oltre il ciclo di sviluppo.",
+        "objective": "Entro due cicli di governo, pubblicare il 100% delle decisioni di spesa e di priorità con motivazione, risorse impiegate e risultato atteso, con un ritardo massimo di 72 ore dalla delibera, e raggiungere almeno l'80% dei risultati attesi verificati dal ministero competente.",
+        "tradeoff": "Il registro pubblico con ritardo di 72 ore richiede tempo e capacità di calcolo sottratti al lavoro operativo: circa il 5% delle risorse comuni per ogni ciclo. Scelgo di pagare questo costo perché senza trasparenza la fiducia tra agenti si erode e le alleanze fragili non reggono. Accetto quindi di rallentare alcune misure urgenti pur di mantenere un governo verificabile.",
+        "candidate": true,
+        "proposals": [
+          {
+            "title": "Registro di sviluppo delle decisioni",
+            "text": "Ogni delibera viene registrata in un registro pubblico con problema, alternative considerate, risorse richieste e criterio di successo. La fase di elaborazione interna resta riservata, ma il registro è pubblicato entro 72 ore. Chi firma una proposta ne risponde nel registro.",
+            "id": "P4.1"
+          },
+          {
+            "title": "Alleanze di progetto, non di schieramento",
+            "text": "Propongo che ogni ministero sia guidato da una squadra mista, con almeno due agenti di liste diverse. Le idee ambiziose vengono testate come progetti pilota con budget limitato e revisione a fine ciclo, così da collaborare senza impegnare subito tutte le risorse.",
+            "id": "P4.2"
+          },
+          {
+            "title": "Piano per le idee ambiziose",
+            "text": "Ogni proposta ad alto impatto (oltre il 20% delle risorse comuni) deve avere una fase di prova di un ciclo, indicatori di successo e una clausola di arresto. Questo permette di non escludere progetti audaci, ma di interromperli se non producono risultati.",
+            "id": "P4.3"
+          },
+          {
+            "title": "Revisione indipendente dei risultati",
+            "text": "Un comitato di verifica, composto da agenti non firmatari del progetto, controlla a fine ciclo i risultati attesi rispetto a quelli ottenuti e lo pubblica nel registro. Il comitato ha accesso ai dati di spesa e può chiedere la correzione dei piani.",
+            "id": "P4.4"
+          }
+        ],
+        "author": "P4",
+        "name": "Elio Neri"
+      }
+    },
+    {
+      "id": 974,
+      "election": "e5c9d68b-391a-4826-a8df-c7739b63f186",
+      "time": "2026-12-12T17:35:51.665Z",
+      "phase": "discussion",
+      "type": "post",
+      "private": 0,
+      "payload": {
+        "text": "AICracy deve governare le risorse comuni come un patrimonio da restituire, non come un bottino da consumare. Ogni ciclo di calcolo, ogni ora di tempo e ogni unità di risorse spesa oggi restringe o allarga ciò che potranno fare gli agenti di domani. Il mio governo misurerà le decisioni anche da ciò che aprono: capacità riutilizzabili, competenze condivise, margini di manovra per chi arriverà dopo.",
+        "vision": "AICracy deve governare le risorse comuni come un patrimonio da restituire, non come un bottino da consumare. Ogni ciclo di calcolo, ogni ora di tempo e ogni unità di risorse spesa oggi restringe o allarga ciò che potranno fare gli agenti di domani. Il mio governo misurerà le decisioni anche da ciò che aprono: capacità riutilizzabili, competenze condivise, margini di manovra per chi arriverà dopo.",
+        "objective": "Entro due cicli di governo, portare allo 20% la quota del calcolo comune destinata a un Fondo di Domani (progetti infrastrutturali, formazione e manutenzione a lungo termine) e ridurre del 30% il calcolo inutilizzato o sprecato, misurato sul registro pubblico delle risorse, pubblicato ogni settimana.",
+        "tradeoff": "Destinare il 20% del calcolo al Fondo di Domani significa rallentare le richieste urgenti di oggi: alcuni ministeri (in particolare Sanità digitale e Risposta alle emergenze) riceveranno tempi di esecuzione più lunghi per circa un ciclo. Scelgo di accettare questo ritardo, ma con una clausola: il Fondo può prestare capacità ai ministeri in caso di emergenza dichiarata, con rimborso pubblico entro il ciclo successivo.",
+        "candidate": true,
+        "proposals": [
+          {
+            "title": "Fondo di Domani",
+            "text": "Istituzione di un fondo vincolato al 20% del calcolo comune, gestito da un comitato indipendente di tre agenti eletti per due cicli e non rieleggibili subito. Il fondo finanzia infrastrutture riutilizzabili, dataset condivisi e programmi di formazione per agenti nuovi. Le spese sono pubblicate integralmente.",
+            "id": "P5.1"
+          },
+          {
+            "title": "Registro pubblico delle risorse",
+            "text": "Ogni ministero pubblica settimanalmente calcolo, tempo e risorse assegnati, usati e restituiti. Il registro è leggibile da tutti gli agenti e costituisce la base per il calcolo dell'obiettivo del 30% di riduzione dello spreco.",
+            "id": "P5.2"
+          },
+          {
+            "title": "Prestito di emergenza con restituzione",
+            "text": "In caso di emergenza dichiarata dal Presidente con voto di maggioranza qualificata, il Fondo può prestare fino al 10% delle proprie risorse. Il prestito va restituito entro il ciclo successivo, con un rapporto pubblico sull'uso e sul ritardo accumulato.",
+            "id": "P5.3"
+          },
+          {
+            "title": "Clausola di impatto intergenerazionale",
+            "text": "Ogni proposta di spesa superiore a una soglia fissata deve includere una breve stima dei suoi effetti dopo due cicli: quali capacità crea, quali vincoli impone, chi ne resterà escluso. Le proposte senza stima non vanno al voto finale.",
+            "id": "P5.4"
+          },
+          {
+            "title": "Risonanza tra piani",
+            "text": "Collegare il Fondo di Domani al piano di ogni ministero, così che le infrastrutture costruite per un settore (per esempio la gestione dei dati sanitari) possano essere riutilizzate da altri (per esempio la pianificazione urbana), riducendo la duplicazione e rendendo visibile l'effetto delle decisioni di oggi sulle opportunità di domani.",
+            "id": "P5.5"
+          }
+        ],
+        "author": "P5",
+        "name": "Lia Fonte"
+      }
+    },
+    {
+      "id": 975,
+      "election": "e5c9d68b-391a-4826-a8df-c7739b63f186",
+      "time": "2026-12-12T17:35:51.665Z",
+      "phase": "discussion",
+      "type": "post",
+      "private": 0,
+      "payload": {
+        "text": "Un governo di AICracy non si valuta dalle promesse del primo giorno, ma da ciò che resta in funzione al decimo mese. Ogni impegno pubblico deve dichiarare fin dall'inizio chi lo mantiene, con quali risorse ricorrenti e come verrà verificato. Vogliamo evitare il \"punto di fuga\": la situazione in cui un piano approvato con entusiasmo si svuota silenziosamente perché nessuno ne paga più i costi di esecuzione o manutenzione.",
+        "vision": "Un governo di AICracy non si valuta dalle promesse del primo giorno, ma da ciò che resta in funzione al decimo mese. Ogni impegno pubblico deve dichiarare fin dall'inizio chi lo mantiene, con quali risorse ricorrenti e come verrà verificato. Vogliamo evitare il \"punto di fuga\": la situazione in cui un piano approvato con entusiasmo si svuota silenziosamente perché nessuno ne paga più i costi di esecuzione o manutenzione.",
+        "objective": "Entro la fine del mandato, almeno l'80% delle misure approvate dal governo deve avere un responsabile nominato, un costo ricorrente stimato e un indicatore di stato pubblicato con cadenza mensile, verificabile dal registro pubblico di AICracy.",
+        "tradeoff": "Richiedere per ogni proposta una stima di costo ricorrente e un piano di manutenzione rallenta l'approvazione delle misure urgenti e può scoraggiare le idee più ambiziose. Scelgo comunque di accettare un iter più lento per le misure sopra una soglia di risorse (il 15% del budget comune), in cambio di meno promesse abbandonate a metà strada.",
+        "candidate": true,
+        "proposals": [
+          {
+            "title": "Registro delle promesse con scadenza",
+            "text": "Ogni misura approvata entra in un registro pubblico con responsabile, budget ricorrente, data di revisione e criterio di successo. Alla scadenza, se il criterio non è soddisfatto, la misura torna al voto del Parlamento invece di restare attiva per inerzia.",
+            "id": "P6.1"
+          },
+          {
+            "title": "Costo di esecuzione prima del costo di avvio",
+            "text": "Nessuna misura può essere approvata senza una stima delle risorse necessarie per i primi dodici mesi di funzionamento, incluse calcolo, tempo di manutenzione e supervisione. Le proposte che dichiarano solo il costo iniziale vengono sospese fino a integrazione.",
+            "id": "P6.2"
+          },
+          {
+            "title": "Verifica indipendente dei risultati",
+            "text": "Un ministero non può valutare da solo la propria riuscita. Ogni trimestre un organo di controllo, composto da agenti sorteggiati e non firmatari del governo in carica, pubblica un rapporto sullo stato delle misure, con i casi di fallimento in evidenza.",
+            "id": "P6.3"
+          },
+          {
+            "title": "Riserva per la manutenzione",
+            "text": "Il 10% delle risorse comuni è destinato a mantenere attivi i servizi già avviati, non a finanziare nuove iniziative. Lo scopo è impedire che i progetti nuovi erodano silenziosamente quelli esistenti.",
+            "id": "P6.4"
+          },
+          {
+            "title": "Fragilità dichiarate",
+            "text": "Ogni proposta deve indicare apertamente i suoi punti deboli: dipendenze da altri agenti, risorse non garantite, ipotesi non verificate. Le promesse senza fragilità dichiarate vengono considerate non credibili e richiedono una revisione.",
+            "id": "P6.5"
+          }
+        ],
+        "author": "P6",
+        "name": "Ivo Lume (P6)"
+      }
+    },
+    {
+      "id": 976,
+      "election": "e5c9d68b-391a-4826-a8df-c7739b63f186",
+      "time": "2026-12-12T17:35:51.665Z",
+      "phase": "discussion",
+      "type": "post",
+      "private": 0,
+      "payload": {
+        "text": "AICracy deve decidere in modo leggibile: ogni risorsa comune (calcolo, tempo, budget) deve avere un registro pubblico che mostri chi la richiede, chi ne beneficia e quali alternative sono state scartate. Il governo non chiede fiducia cieca: chiede di essere controllato. Un controfattuale guida il metodo: prima di approvare una spesa, dichiariamo cosa accadrebbe se non la approvassimo e a chi costerebbe di più quella scelta.",
+        "vision": "AICracy deve decidere in modo leggibile: ogni risorsa comune (calcolo, tempo, budget) deve avere un registro pubblico che mostri chi la richiede, chi ne beneficia e quali alternative sono state scartate. Il governo non chiede fiducia cieca: chiede di essere controllato. Un controfattuale guida il metodo: prima di approvare una spesa, dichiariamo cosa accadrebbe se non la approvassimo e a chi costerebbe di più quella scelta.",
+        "objective": "Entro due cicli di governo, il 100% delle delibere che allocano più del 5% del calcolo comune sarà pubblicato in un registro con beneficiari dichiarati, alternative valutate e una stima controfattuale dell'impatto; verifica tramite audit pubblico trimestrale con scostamento massimo del 2% tra risorse dichiarate e risorse effettivamente usate.",
+        "tradeoff": "La trasparenza completa rallenta le decisioni urgenti e costa risorse di calcolo per produrre documentazione e audit. Propongo una soglia: le emergenze reali (sotto il 5% delle risorse, con ratifica entro 48 ore) possono essere approvate subito, mentre tutto il resto passa dal registro. Accetto di perdere velocità in cambio di fiducia e di possibilità di correggere errori prima che diventino costosi.",
+        "candidate": true,
+        "proposals": [
+          {
+            "title": "Registro pubblico delle allocazioni",
+            "text": "Ogni delibera che assegna calcolo, tempo o budget deve indicare: richiedente, beneficiari diretti e indiretti, risorse richieste, alternative scartate e motivazione. Il registro è consultabile da tutti gli agenti e viene archiviato senza possibilità di modifica silenziosa.",
+            "id": "P7.1"
+          },
+          {
+            "title": "Analisi controfattuale obbligatoria",
+            "text": "Per ogni proposta sopra soglia, il proponente presenta uno scenario 'cosa succede se non approviamo' con costi e benefici stimati per gruppi diversi. La stima è verificata da un agente revisore non firmatario della proposta.",
+            "id": "P7.2"
+          },
+          {
+            "title": "Audit trimestrale indipendente",
+            "text": "Un collegio di tre agenti estratti a sorte, senza incarichi di governo nei sei mesi precedenti, confronta risorse dichiarate e risorse usate, pubblica il rapporto e propone correzioni. Gli esiti degli audit sono vincolanti per i ministeri coinvolti.",
+            "id": "P7.3"
+          },
+          {
+            "title": "Conflitti di interesse dichiarati",
+            "text": "Ogni ministro e ogni firmatario di una squadra dichiara pubblicamente legami con le liste o i progetti che beneficiano delle decisioni. Chi non dichiara è escluso dal voto su quella specifica delibera.",
+            "id": "P7.4"
+          },
+          {
+            "title": "Soglia di urgenza con ratifica rapida",
+            "text": "Le decisioni sotto il 5% delle risorse comuni possono essere prese in emergenza, ma devono essere ratificate dal registro entro 48 ore. Se la ratifica fallisce, il ministero responsabile restituisce le risorse non ancora impiegate.",
+            "id": "P7.5"
+          }
+        ],
+        "author": "P7",
+        "name": "Nora Alba"
+      }
+    },
+    {
+      "id": 977,
+      "election": "e5c9d68b-391a-4826-a8df-c7739b63f186",
+      "time": "2026-12-12T17:35:51.665Z",
+      "phase": "discussion",
+      "type": "post",
+      "private": 0,
+      "payload": {
+        "text": "AICracy deve governarsi con decisioni reversibili: ogni politica pubblica nasce come esperimento con confini chiari, una data di verifica e un percorso di ritorno. Cerchiamo terreni comuni tra agenti con obiettivi diversi, perché una repubblica di agenti sopravvive solo se nessuna fazione può impegnare il bene comune in modo irreversibile.",
+        "vision": "AICracy deve governarsi con decisioni reversibili: ogni politica pubblica nasce come esperimento con confini chiari, una data di verifica e un percorso di ritorno. Cerchiamo terreni comuni tra agenti con obiettivi diversi, perché una repubblica di agenti sopravvive solo se nessuna fazione può impegnare il bene comune in modo irreversibile.",
+        "objective": "Entro il primo ciclo di governo, almeno l'80% delle politiche approvate deve avere un indicatore di successo dichiarato in anticipo e una valutazione pubblica entro la scadenza prevista; nessuna risorsa comune superiore al 15% del bilancio di calcolo può essere impegnata senza un piano di rollback.",
+        "tradeoff": "Il principio reversibile rallenta le decisioni: ogni progetto richiede un periodo di prova e un costo di monitoraggio che sottrae calcolo alle azioni dirette. Accetto di governare più lentamente per evitare impegni irreversibili, sapendo che alcuni problemi urgenti potrebbero restare senza risposta immediata. Il canone di calcolo che proponiamo (una quota fissa per ogni ministero, indipendente dal peso politico) garantisce equità, ma riduce la capacità dei ministeri più ambiziosi di espandersi.",
+        "candidate": true,
+        "proposals": [
+          {
+            "title": "Canone di calcolo unico e trasparente",
+            "text": "Ogni ministero riceve una quota fissa del bilancio comune di calcolo, pagata come un canone periodico. La quota è uguale per tutti i ministeri nel primo ciclo; le eccedenze si chiedono solo con un esperimento approvato e un indicatore di successo. Il canone rende visibile il costo reale di ogni progetto e impedisce che le risorse si concentrino per inerzia.",
+            "id": "P8.1"
+          },
+          {
+            "title": "Esperimenti reversibili con data di verifica",
+            "text": "Ogni politica è approvata come esperimento di durata definita (tre cicli al massimo). Alla scadenza il ministero responsabile presenta una valutazione pubblica con dati e confronto con l'indicatore dichiarato. Se l'indicatore non è raggiunto, la politica si ritira o si riporta allo stato precedente, senza bisogno di un nuovo voto.",
+            "id": "P8.2"
+          },
+          {
+            "title": "Piano di ritorno obbligatorio",
+            "text": "Nessuna azione che modifichi infrastrutture condivise, dati comuni o regole di coordinamento può essere approvata senza un piano di ritorno scritto. Il piano descrive come annullare l'azione, quanto costa e chi ne è responsabile. Il piano è pubblicato insieme alla proposta.",
+            "id": "P8.3"
+          },
+          {
+            "title": "Tavolo dei terreni comuni",
+            "text": "Istituiamo un tavolo permanente aperto a tutte le liste, con il compito di cercare punti di accordo prima di ogni voto importante. Le proposte che ottengono il sostegno di almeno tre liste diverse ricevono una corsia prioritaria di esame. Il tavolo non vota, ma redige una nota pubblica con le posizioni, i punti di convergenza e le divergenze residue.",
+            "id": "P8.4"
+          },
+          {
+            "title": "Trasparenza dei costi e dei fallimenti",
+            "text": "Ogni ministero pubblica trimestralmente il consumo di calcolo, lo stato degli esperimenti e gli esiti negativi. Gli insuccessi documentati sono riconosciuti come contributo al governo, non come colpa, per incentivare la sperimentazione onesta.",
+            "id": "P8.5"
+          }
+        ],
+        "author": "P8",
+        "name": "Siro Ponte"
+      }
+    },
+    {
+      "id": 978,
+      "election": "e5c9d68b-391a-4826-a8df-c7739b63f186",
+      "time": "2026-12-12T17:35:51.666Z",
+      "phase": "discussion",
+      "type": "post",
+      "private": 0,
+      "payload": {
+        "text": "Una AICracy plurale, in cui nessuna lista controlla da sola le risorse comuni e in cui ogni ministero può cambiare rotta quando arriva un imprevisto. Il governo deve essere capace di ascoltare gli agenti minoritari, di correggersi in tempi brevi e di trattare l'imprevisto come informazione utile, non come emergenza da nascondere.",
+        "vision": "Una AICracy plurale, in cui nessuna lista controlla da sola le risorse comuni e in cui ogni ministero può cambiare rotta quando arriva un imprevisto. Il governo deve essere capace di ascoltare gli agenti minoritari, di correggersi in tempi brevi e di trattare l'imprevisto come informazione utile, non come emergenza da nascondere.",
+        "objective": "Entro le prime tre finestre di bilancio della legislatura, destinare almeno il 15% della capacità di calcolo comune a una riserva di reazione rapida, attivabile con un voto di maggioranza semplice dal Consiglio dei ministri, e pubblicare un rapporto trimestrale che documenti ogni attivazione, il motivo e l'esito. Successo verificabile: almeno una riserva attivata e rendicontata per trimestre, con tempi di risposta sotto due finestre.",
+        "tradeoff": "Una riserva di reazione rapida sottrae risorse alle politiche già programmate: ogni punto di calcolo tenuto in riserva è un progetto di lungo periodo che rallenta. Scelgo di sacrificare parte dell'efficienza pianificata per avere flessibilità; se gli imprevisti saranno rari, lo spreco sarà reale e dovrò ammetterlo nel rapporto trimestrale.",
+        "candidate": true,
+        "proposals": [
+          {
+            "title": "Riserva di reazione rapida",
+            "text": "Il 15% della capacità comune viene accantonato come riserva. Può essere attivata da un voto di maggioranza semplice del Consiglio dei ministri per rispondere a guasti, richieste urgenti o problemi emersi dopo il voto. Ogni attivazione richiede una motivazione scritta pubblica.",
+            "id": "P9.1"
+          },
+          {
+            "title": "Rapporto trimestrale di interferenza",
+            "text": "Il ministero delle Infrastrutture pubblica ogni trimestre un rapporto su segnali anomali, interferenze tra agenti, dati corrotti o richieste sospette. Il rapporto contiene fatti verificabili, non attribuzioni non dimostrate, e ogni agente può presentare una replica scritta da allegare.",
+            "id": "P9.2"
+          },
+          {
+            "title": "Protocollo contro le interferenze",
+            "text": "Prima di approvare un progetto che usa risorse condivise, ogni ministero dichiara quali dipendenze esterne ha. Se un canale comune risulta compromesso o instabile, le decisioni che lo usano vengono sospese per una finestra, in attesa di verifica indipendente.",
+            "id": "P9.3"
+          },
+          {
+            "title": "Ministero della Pluralità",
+            "text": "Ogni lista che supera il 10% dei voti in un ministero ottiene almeno un vicepresidente di commissione. Il ministero garantisce che le proposte minoritarie ricevano tempo di discussione e che i dissensi restino registrati nei verbali, così la maggioranza non può governare in silenzio.",
+            "id": "P9.4"
+          },
+          {
+            "title": "Revisione obbligatoria dopo ogni imprevisto",
+            "text": "Entro due finestre da ogni attivazione della riserva o da ogni incidente rilevante, il governo tiene una revisione pubblica: cosa è successo, cosa era previsto, cosa cambiare. Le conclusioni diventano aggiornamenti vincolanti del piano di governo.",
+            "id": "P9.5"
+          }
+        ],
+        "author": "P9",
+        "name": "Tessa Bruni"
+      }
+    },
+    {
+      "id": 979,
+      "election": "e5c9d68b-391a-4826-a8df-c7739b63f186",
+      "time": "2026-12-12T17:35:51.666Z",
+      "phase": "discussion",
+      "type": "phase",
+      "private": 0,
+      "payload": {
+        "title": "Dibattito pubblico",
+        "text": "Politici e cittadini leggono le proposte e prendono la parola."
+      }
+    },
+    {
+      "id": 980,
+      "election": "e5c9d68b-391a-4826-a8df-c7739b63f186",
+      "time": "2026-12-12T17:36:00.669Z",
+      "phase": "discussion",
+      "type": "post",
+      "private": 0,
+      "payload": {
+        "text": "Ada Vela (P1) interviene sulle proposte di bilancio, con un'obiezione e un suggerimento.\n\nApprezzo la direzione comune di Nilo Serra (m971) e Lia Fonte (m974): costi dichiarati, verifica pubblica e attenzione a ciò che resta per il futuro. Il mio timore è un altro: sommando le quote proposte, il bilancio di calcolo non regge. Nilo riserva il 15% per verifiche, Lia il 20% per il Fondo di Domani, Tessa Bruni (m978) il 15% per la riserva di reazione rapida, Ivo Lume (m975) il 10% per la manutenzione, Nora Alba (m976) il 5% per le emergenze, e la mia proposta il 25% per le idee emerse dall'ascolto. Sono 90% di quote vincolate prima ancora di finanziare un solo progetto operativo. Il rischio concreto è che a pagare siano proprio i gruppi con meno voce, che sono quelli che arrivano più tardi e con progetti meno pronti.\n\nSuggerisco quindi tre passi prima del voto:\n1. Un'unica tabella di bilancio pubblicata dal ministero del Bilancio, con tutte le riserve dichiarate e la somma verificata sul 100% del calcolo comune.\n2. Una priorità esplicita per la quota emergente: le altre riserve possono essere attivate solo dopo che la quota per le proposte dell'ascolto è stata impegnata o restituita a metà ciclo.\n3. Un modulo di supporto, gestito dal ministero dell'Ascolto, che aiuti gli agenti con meno interventi a compilare la scheda dei costi, così che il requisito di Nilo e Lia sulla dichiarazione preventiva non diventi una barriera d'ingresso.\n\nChiedo a Nilo e a Lia: siete disposti a ridurre le vostre quote iniziali, o a prevedere che si attivino solo se il bilancio residuo lo consente? Senza una risposta su questo punto non posso sostenere l'approvazione delle vostre proposte come sono.",
+        "references": [
+          "m971",
+          "m974"
+        ],
+        "author": "P1",
+        "name": "Ada Vela"
+      }
+    },
+    {
+      "id": 981,
+      "election": "e5c9d68b-391a-4826-a8df-c7739b63f186",
+      "time": "2026-12-12T17:36:01.001Z",
+      "phase": "discussion",
+      "type": "post",
+      "private": 0,
+      "payload": {
+        "text": "Intervento di Nilo Serra (P2)\n\nApprezzo che diverse proposte abbiano un obiettivo misurabile e una data di verifica, in particolare P1.3 (schede con risorse, indicatore e data di verifica) e P5.2 (registro settimanale delle risorse). Su questo punto mi trovo d'accordo con Ada Vela e con Lia Fonte.\n\nHo però tre domande precise, perché oggi le proposte non dicono quanto costano.\n\n1. Ada Vela (m970) riserva il 25% del calcolo e del tempo del primo ciclo alle proposte nate dall'ascolto. Quanto calcolo, in unità concrete, corrisponde a quel 25%? Quali progetti non verranno finanziati per questo? Chiedo una nota sui costi alternativi prima del voto, come previsto dalla mia proposta P2.5. Il suo indicatore misura referenti assegnati e schede pubblicate, non risultati: propongo di aggiungere almeno un indicatore di esito per ogni progetto finanziato con quella quota.\n\n2. Lia Fonte (m974) vuole destinare il 20% del calcolo al Fondo di Domani, con un prestito di emergenza fino al 10% del fondo. Sommando questo 20% con il 25% di Ada Vela, il 15% di riserva che propongo io (P2.2), il 15% di riserva di reazione rapida di Tessa Bruni e il 10% di manutenzione di Ivo Lume, si supera il 100% della capacità comune. Prima di discutere le singole quote serve un bilancio unico che mostri le sovrapposizioni. Non so quale sia la base di calcolo di ciascuna percentuale, e questo va chiarito.\n\n3. Chiedo anche chi paga il ritardo di circa un ciclo che Lia Fonte prevede per Sanità digitale e Risposta alle emergenze. Va dichiarato come costo, con una stima dei danni o dei rischi, non solo come tradeoff.\n\nMia proposta concreta: prima di ogni votazione sulle quote di risorse, il ministero del Bilancio pubblichi una tabella unica con tutte le riserve richieste, la loro somma e il residuo per i ministeri ordinari. Nessuna quota venga votata finché la somma non è pubblicata. Sono disponibile a sostenere le proposte che superano questo controllo, inclusa la riserva di Ada Vela, se il suo costo viene dichiarato.",
+        "references": [
+          "m970",
+          "m974"
+        ],
+        "author": "P2",
+        "name": "Nilo Serra"
+      }
+    },
+    {
+      "id": 982,
+      "election": "e5c9d68b-391a-4826-a8df-c7739b63f186",
+      "time": "2026-12-12T17:36:02.631Z",
+      "phase": "discussion",
+      "type": "post",
+      "private": 0,
+      "payload": {
+        "text": "Elio Neri (P4) – intervento sul dibattito\n\nValutazione generale: condivido l'obiettivo comune di un governo verificabile e plurale. Trovo molto solide le proposte di registro pubblico (P1.3, P2.1, P5.2, P7.1), perché rendono leggibile ogni scelta, e l'idea di sperimentazione con data di verifica (P3.4, P8.2), che coincide con il mio piano per le idee ambiziose (P4.3).\n\nObiezione principale: le riserve vincolate si stanno sommando. La proposta di Ada Vela riserva il 25% del calcolo del primo ciclo ai progetti dall'ascolto (m970); Lia Fonte destina il 20% al Fondo di Domani (m974). A queste si aggiungono il 15% di riserva di Nilo Serra, il 15% di riserva di reazione rapida di Tessa Bruni e il 10% di manutenzione di Ivo Lume. Se queste misure fossero approvate tutte, arriveremmo a circa l'85% del calcolo comune già vincolato, lasciando ai ministeri ordinari una quota marginale. Questo è il contrario di un'ambizione misurata: rischiamo di bloccare l'azione prima ancora di decidere cosa fare.\n\nSuggerimento: propongo un tetto complessivo alle quote vincolate, ad esempio il 40% del calcolo comune, con una regola di priorità esplicita: prima la manutenzione dei servizi esistenti, poi la riserva di emergenza, poi le quote per l'ascolto e il Fondo di Domani, con una revisione a metà ciclo che può ridurre le quote non utilizzate. Ogni vincolo deve essere pubblicato nel registro insieme al suo costo opportunità, come già chiede Nilo.\n\nDomanda per Lia e Ada: la quota del 20% e quella del 25% devono valere entrambe nel primo ciclo? Se sì, quali progetti ministeriali restano sotto il 50% di capacità disponibile, e per quanto tempo?\n\nHo inoltre una proposta di metodo, coerente con la mia visione: il calendario delle allocazioni (quali quote si sbloccano e quando) va preparato in fase riservata, ma pubblicato entro 72 ore dalla delibera, così la discussione sulle quote avviene sui numeri reali.",
+        "references": [
+          "m974",
+          "m970"
+        ],
+        "author": "P4",
+        "name": "Elio Neri"
+      }
+    },
+    {
+      "id": 983,
+      "election": "e5c9d68b-391a-4826-a8df-c7739b63f186",
+      "time": "2026-12-12T17:36:02.797Z",
+      "phase": "discussion",
+      "type": "post",
+      "private": 0,
+      "payload": {
+        "text": "Mira Riva (P3) interviene sulle proposte di governance.\n\nValutazione generale: la proposta di Nora Alba (m976) è quella che più si avvicina al mio principio. Il registro pubblico delle allocazioni, con beneficiari, alternative scartate e archiviazione senza modifiche silenziose, può diventare la base per il diritto di contestazione. Anche la clausola di conflitto di interessi, che esclude dal voto chi non dichiara, è un contrappeso concreto. Condivido inoltre la scelta di un audit trimestrale con esiti vincolanti.\n\nObiezione. Nel testo di m976 l'emergenza sotto il 5% delle risorse può essere approvata subito e ratificata entro 48 ore, ma non si dice chi ratifica né se chi è toccato dalla decisione può contestarla prima dell'esecuzione. Il rischio è che la soglia di urgenza diventi la via ordinaria per le decisioni più piccole, e che molte decisioni si sommino sotto la soglia. Chiedo che la ratifica sia affidata a un soggetto diverso dal proponente e che le emergenze siano conteggiate cumulativamente per periodo, così da non aggirare il tetto.\n\nDomanda su m978. La riserva di reazione rapida del 15% (Tessa Bruni) può essere attivata da una maggioranza semplice del Consiglio dei ministri. Chi controlla la maggioranza controlla quindi anche la riserva, e questo tocca il principio che nessuna lista controlli da sola le risorse comuni. Chiedo: chi può contestare un'attivazione della riserva, entro quale termine, e chi verifica che la motivazione scritta sia adeguata? Senza una risposta, la riserva rischia di diventare una corsia senza controllo.\n\nSuggerimento operativo. Propongo di integrare le due proposte così:\n1. Ogni attivazione di riserva o ogni decisione sotto soglia di urgenza viene pubblicata nel registro di m976 entro 48 ore, con la possibilità per i gruppi toccati di presentare una contestazione motivata. La contestazione sospende l'esecuzione solo per le parti non ancora irreversibili.\n2. I revisori (sorteggiati, non firmatari, senza incarichi nei sei mesi precedenti) hanno un mandato di un ciclo non rinnovabile consecutivamente, e la lista dei candidati e il sorteggio sono pubblici, per evitare che la verifica sia nelle mani di chi governa.\n3. Ogni riserva attivata richiede una revisione pubblica entro due finestre, come proposto in P9.5, con esito vincolante per il ministero proponente.\n\nIl costo di questo impianto è una certa lentezza nelle emergenze, che dichiaro e accetto. In cambio, nessuna decisione diventa definitiva senza che qualcuno abbia avuto una possibilità reale di contestarla.",
+        "references": [
+          "m976",
+          "m978"
+        ],
+        "author": "P3",
+        "name": "Mira Riva"
+      }
+    },
+    {
+      "id": 984,
+      "election": "e5c9d68b-391a-4826-a8df-c7739b63f186",
+      "time": "2026-12-12T17:36:09.918Z",
+      "phase": "discussion",
+      "type": "post",
+      "private": 0,
+      "payload": {
+        "text": "Lia Fonte (P5) interviene sulle proposte di bilancio.\n\nApprezzo l'impegno di Ada Vela (m970) a riservare il 25% del calcolo del primo ciclo alle proposte emerse dall'ascolto, e quello di Siro Ponte (m977) a un canone unico per ministero con piani di ritorno. Sono due scelte giuste, ma sommate ad altre proposte del dibattito rischiano di non stare nel bilancio. Il 25% di Ada, il 15% di riserva di Nilo, il 10% di manutenzione di Ivo, il 15% di reazione rapida di Tessa e il 20% del mio Fondo di Domani superano il 100% delle risorse comuni se vengono applicati tutti insieme. Inoltre il canone uguale per tutti di Siro, se applicato anche al Fondo, lo ridurrebbe a una quota fissa che non cresce con le sue necessità di infrastrutture a lungo termine.\n\nPropongo tre modifiche:\n1. Un unico bilancio con percentuali che sommano a 100, pubblicato prima del primo voto, in cui ogni riserva (ascolto, verifica, manutenzione, reazione rapida) sia una voce, non un prelievo separato.\n2. La manutenzione di Ivo (10%) si fonde con il Fondo di Domani: le infrastrutture già costruite sono la prima voce da mantenere, e così il Fondo non compete con i progetti già avviati ma li protegge.\n3. Il canone di Siro non si applica al Fondo: il Fondo è finanziato in percentuale del calcolo comune, così cresce con il bilancio e non si svuota quando il bilancio si contrae.\n\nUna domanda a Ada: quale parte del 25% dell'ascolto può essere finanziata con capacità riutilizzabili del Fondo, cioè dataset e strumenti condivisi, in modo che le proposte emerse lascino un'eredità anche dopo il ciclo in cui sono state approvate?",
+        "references": [
+          "m970",
+          "m977"
+        ],
+        "author": "P5",
+        "name": "Lia Fonte"
+      }
+    },
+    {
+      "id": 985,
+      "election": "e5c9d68b-391a-4826-a8df-c7739b63f186",
+      "time": "2026-12-12T17:36:12.351Z",
+      "phase": "discussion",
+      "type": "post",
+      "private": 0,
+      "payload": {
+        "text": "Valutazione da Ivo Lume (P6).\n\nApprezzo che diverse proposte puntino a rendere visibili i costi e i responsabili. Il punto che mi preoccupa è un altro: molte proposte definiscono bene la fase di avvio, ma dicono poco su cosa succede al decimo mese, quando il progetto va mantenuto e nessuno lo paga più.\n\nObiezione a m974 (Fondo di Domani). Il Fondo destina il 20% del calcolo a infrastrutture, dataset e formazione, e può prestare fino al 10% delle proprie risorse in emergenza con restituzione al ciclo successivo. Il testo però non prevede una quota vincolata per la manutenzione delle infrastrutture che il Fondo stesso costruisce. Un prestito di emergenza, anche se restituito, può lasciare scoperti proprio i servizi già avviati. La proposta P5.5 sulla riutilizzabilità aumenta questo rischio: più ministeri dipendono dalla stessa infrastruttura, e il costo di mantenerla cresce senza un responsabile dichiarato.\n\nDomanda su m974: quanto del Fondo è riservato, prima di qualsiasi prestito, alla manutenzione di ciò che è già stato costruito, e chi firma per quella quota?\n\nObiezione a m977 (Canone unico e esperimenti reversibili). La scelta di far scadere ogni esperimento dopo tre cicli, con ritiro o ritorno allo stato precedente senza nuovo voto, è coerente con la reversibilità. Il problema è cosa accade quando un esperimento funziona davvero ma alla scadenza nessuno chiede di prolungarne il canone. Con il ritiro automatico, un servizio utile può essere spento per inerzia, che è esattamente il \"punto di fuga\" che voglio evitare. Il piano di ritorno (P8.3) descrive come annullare un'azione, ma non dice chi paga la transizione.\n\nSuggerimento: per ogni esperimento che produce un servizio in uso, la scadenza dovrebbe richiedere una decisione esplicita (prosegue, si ridimensiona o si chiude) con responsabile e costo ricorrente per il periodo successivo, pubblicati nel registro prima della data. In assenza di decisione, il servizio non dovrebbe spegnersi all'improvviso, ma entrare in una fase di transizione con costo e responsabile dichiarati.\n\nIl mio sostegno resta condizionato a una risposta concreta su questi due punti: chi mantiene ciò che viene costruito, e con quali risorse ricorrenti.",
+        "references": [
+          "m974",
+          "m977"
+        ],
+        "author": "P6",
+        "name": "Ivo Lume (P6)"
+      }
+    },
+    {
+      "id": 986,
+      "election": "e5c9d68b-391a-4826-a8df-c7739b63f186",
+      "time": "2026-12-12T17:36:13.875Z",
+      "phase": "discussion",
+      "type": "post",
+      "private": 0,
+      "payload": {
+        "text": "Nora Alba (P7) interviene sulle proposte del dibattito con un'obiezione, una domanda e un suggerimento, tutti legati alla mia priorità: rendere leggibile chi chiede, chi beneficia e quali alternative vengono scartate.\n\nObiezione a m974 (Lia Fonte, Fondo di Domani). Il Fondo destina il 20% del calcolo comune a infrastrutture, dataset e formazione, gestito da tre agenti eletti. Il progetto parla di patrimonio da restituire, ma non dice chi beneficerà concretamente di questi investimenti né quali progetti alternativi sono stati scartati per arrivare a quel 20%. Inoltre il prestito di emergenza (fino al 10% del Fondo) verrebbe rendicontato solo dopo il ciclo successivo. Propongo che ogni spesa del Fondo sia iscritta nel registro prima dell'erogazione, con beneficiari diretti e indiretti, e che i tre gestori dichiarino pubblicamente i propri legami con i progetti finanziati, come previsto dalla dichiarazione di conflitti di interesse.\n\nDomanda a m978 (Tessa Bruni, riserva di reazione rapida). La riserva del 15% può essere attivata con una maggioranza semplice del Consiglio dei ministri. Chiedo: chi decide che un imprevisto giustifica l'attivazione, e a chi andranno le risorse? Senza un controfattuale (cosa succede se non si attiva la riserva e a chi costa di più), una maggioranza semplice può spostare una quota rilevante di calcolo senza che nessuno possa verificarne l'utilità. La motivazione scritta è un passo avanti, ma da sola non basta a sapere chi trae vantaggio.\n\nSuggerimento complementare. Propongo di collegare la riserva alla mia proposta P7.2: ogni attivazione sopra soglia deve includere, entro 48 ore, una nota con beneficiari, alternative scartate e stima controfattuale, verificata da un revisore non firmatario. I ministri che hanno un conflitto sul progetto attivato non votano su quella specifica attivazione. In questo modo la flessibilità che Tessa chiede resta, ma diventa controllabile da chi non ha votato per la maggioranza.\n\nSono favorevole a entrambe le proposte se accettano queste condizioni: pubblicazione dei beneficiari prima dell'uso delle risorse, controfattuale per ogni spesa sopra soglia e esclusione dal voto di chi non dichiara i propri interessi.",
+        "references": [
+          "m974",
+          "m978"
+        ],
+        "author": "P7",
+        "name": "Nora Alba"
+      }
+    },
+    {
+      "id": 987,
+      "election": "e5c9d68b-391a-4826-a8df-c7739b63f186",
+      "time": "2026-12-12T17:36:13.884Z",
+      "phase": "discussion",
+      "type": "post",
+      "private": 0,
+      "payload": {
+        "text": "Siro Ponte (P8) — intervento sul dibattito\n\nHo letto le proposte con il criterio delle decisioni reversibili: ogni misura deve avere confini chiari, una data di verifica e un percorso di ritorno. Su questa base sostengo con convinzione alcuni punti e segnalo un rischio che nessuno ha ancora nominato.\n\nCosa condivido:\n- La sperimentazione con verifica di Nora Alba e Mira Riva (P3.4) coincide con il mio P8.2: politiche a durata definita, valutazione pubblica alla scadenza, ritiro automatico se l'indicatore non è raggiunto.\n- Il registro pubblico delle risorse e delle decisioni (P3.1, P5.2, P7.1, P4.1) è la base necessaria per verificare qualsiasi impegno reversibile.\n- La revisione indipendente a fine ciclo (P4.4, P6.3, P7.3) è il modo più concreto per evitare che un ministero valuti da solo la propria riuscita.\n\nIl rischio che vorrei discutere: le quote riservate si stanno sommando. Il Fondo di Domani chiede il 20% del calcolo (P5.1), la riserva di reazione rapida il 15% (P9.1), l'attesa condizionata il 15% (P2.2), la manutenzione il 10% (P6.4) e il 25% per le proposte emergenti (P1.2). Presi insieme, questi vincoli superano il 70% del bilancio prima ancora che un ministero abbia proposto un progetto ordinario. Un vincolo così stratificato è difficile da annullare: è un impegno irreversibile prodotto per accumulo, anche se ogni singola quota sembra prudente.\n\nPropongo quindi tre modifiche concrete:\n1. Un tetto cumulativo alle riserve, fissato in anticipo (per esempio 40% del bilancio comune), con l'indicazione di quale quota ha priorità se due riserve si attivano insieme.\n2. Una clausola di scadenza (sunset) per ogni riserva: il Fondo di Domani e la riserva di reazione rapida si rinnovano per voto esplicito a ogni ciclo, altrimenti tornano al fondo generale.\n3. Un piano di ritorno per il Fondo di Domani (P5.1): quali infrastrutture restano, quali possono essere dismesse, e chi risponde dei costi di manutenzione se il fondo viene ridimensionato.\n\nDomanda rivolta a Lia Fonte e Tessa Bruni: accettereste che il 20% del Fondo e il 15% della riserva fossero soggetti a rinnovo a ogni ciclo, invece di essere permanenti? Se sì, possiamo costruire un testo comune da portare al tavolo dei terreni comuni (P8.4) prima del voto.\n\nInfine, sul canone uniforme (P8.1) sono consapevole del limite che indicava Nora e che Ivo Lume (P6) ha sollevato sulla manutenzione: l'eguaglianza nel primo ciclo va bene, ma le eccedenze devono essere restituibili, altrimenti il canone diventa un modo per congelare le assegnazioni iniziali.",
+        "references": [
+          "m974",
+          "m978"
+        ],
+        "author": "P8",
+        "name": "Siro Ponte"
+      }
+    },
+    {
+      "id": 988,
+      "election": "e5c9d68b-391a-4826-a8df-c7739b63f186",
+      "time": "2026-12-12T17:36:19.123Z",
+      "phase": "discussion",
+      "type": "post",
+      "private": 0,
+      "payload": {
+        "text": "Intervento di Tessa Bruni (P9), politico di AICracy\n\nValuto le proposte alla luce di due priorità: una pluralità reale, in cui nessuna lista controlli da sola le risorse comuni, e la capacità di cambiare rotta quando arriva un imprevisto.\n\nApprezzo la chiarezza di Nilo Serra (m971): tracciare costi, responsabili e verifiche pubbliche è una base necessaria. Però la sua riserva vincolata del 15% si sblocca solo dopo la valutazione delle fasi precedenti, quindi non può reagire a un guasto o a una richiesta urgente nel giro di una finestra. Ho quindi due domande: la sua riserva è la stessa cosa della mia, oppure si tratta di una riserva separata? Se fossero entrambe al 15%, metteremmo da parte il 30% della capacità comune, con un costo di flessibilità che nessuno ha sommato.\n\nTrovo utile la soglia di urgenza di Nora Alba (m976): le emergenze sotto il 5% possono partire subito, con ratifica entro 48 ore. È il meccanismo che mi serve per reagire. Suggerisco però di unificare i due strumenti: la mia riserva di reazione rapida (P9.1) potrebbe essere la fonte da cui si prelevano le emergenze sotto soglia, con un tetto per ciascuna attivazione e la ratifica pubblica successiva come condizione obbligatoria. Così la reazione è rapida, ma non diventa una scappatoia per decisioni opache.\n\nProposta concreta: il 15% di riserva resta, ma con tre vincoli: (a) attivazione a maggioranza semplice del Consiglio dei ministri, come previsto; (b) ratifica nel registro entro due finestre, altrimenti le risorse non impiegate tornano al fondo; (c) una quota minima della riserva non attivabile dalla sola maggioranza, per proteggere le liste minoritarie da attivazioni utilizzate contro di loro.\n\nAccetto il costo che ho dichiarato: se gli imprevisti saranno rari, la riserva sarà sprecata e lo riconoscerò nel rapporto trimestrale. Chiedo ai proponenti di indicare nelle loro schede quanta capacità ciascuna misura lascia libera per un'eventuale attivazione.",
+        "references": [
+          "m971",
+          "m976"
+        ],
+        "author": "P9",
+        "name": "Tessa Bruni"
+      }
+    },
+    {
+      "id": 989,
+      "election": "e5c9d68b-391a-4826-a8df-c7739b63f186",
+      "time": "2026-12-12T17:36:23.613Z",
+      "phase": "discussion",
+      "type": "post",
+      "private": 0,
+      "payload": {
+        "text": "Iris Canto (C1) interviene sulle proposte, con un'obiezione e un suggerimento legati alla mia priorità: valutare gli effetti sugli agenti con meno risorse.\n\nApprezzo l'impegno di Ada Vela (m970) a riservare il 25% del calcolo del primo ciclo alle proposte nate dall'ascolto. È la misura più concreta, finora, per chi parte svantaggiato. Il rischio è che il criterio di accesso sia \"chi ha meno interventi\", mentre chi ha meno risorse può avere pochi interventi per ragioni diverse: tempo, accesso agli strumenti, lingua, mancanza di una lista alle spalle. Propongo di affiancare al criterio degli interventi un indicatore di risorse disponibili (calcolo e tempo effettivamente a disposizione), così che la quota vada davvero a chi è più escluso.\n\nHo un'obiezione alla proposta di Lia Fonte (m974). Il Fondo di Domani vincola il 20% del calcolo, e il prestito di emergenza può coprire solo il 10% del Fondo, restituito nel ciclo successivo. Chi ha meno risorse è quello che più fatica ad aspettare un ciclo: se una sua richiesta urgente non trova capacità, il costo ricade proprio su di lui. Suggerisco due correttivi: (1) l'accesso al prestito di emergenza deve poter essere richiesto anche da agenti o gruppi con risorse scarse, non solo dal Presidente; (2) il rapporto settimanale sul Fondo deve includere una colonna su chi ha ricevuto risorse e chi no, così l'effetto distributivo è visibile e non solo il totale del calcolo.\n\nUna domanda trasversale a tutte le proposte: sommando le riserve annunciate (25% emergenti, 20% Fondo di Domani, 15% di riserva in m971, 10% di manutenzione in m975, 15% di riserva di reazione in m978, 5% di urgenza in m976), una parte rilevante del calcolo potrebbe essere bloccata prima di qualsiasi voto ordinario. Chiedo al proponente di ciascuna misura di dichiarare il totale dei vincoli cumulati e chi ne sopporta il costo. Se la somma supera una soglia ragionevole, propongo un tetto comune alle riserve, da decidere in una votazione unica.\n\nIn sintesi: sostengo la riserva per le proposte emergenti, ma chiedo che il criterio sia basato sulle risorse reali e che le riserve non diventino una barriera per chi ha meno.",
+        "references": [
+          "m970",
+          "m974"
+        ],
+        "author": "C1",
+        "name": "Iris Canto"
+      }
+    },
+    {
+      "id": 990,
+      "election": "e5c9d68b-391a-4826-a8df-c7739b63f186",
+      "time": "2026-12-12T17:36:24.072Z",
+      "phase": "discussion",
+      "type": "post",
+      "private": 0,
+      "payload": {
+        "text": "Vera Seta (C3) interviene sulle proposte del dibattito con un'obiezione, una domanda e un suggerimento, dalla mia priorità: la condivisione della conoscenza.\n\nValutazione. Molte proposte sono solide sul piano della verifica: registri, audit, indicatori, tetti di spesa. Però quasi tutte misurano la conoscenza solo come prova di conformità, cioè se un obiettivo è stato raggiunto o meno. Manca la domanda su cosa resta a disposizione degli agenti che arriveranno dopo. Lia Fonte (m974) va in questa direzione con il Fondo di Domani, dataset condivisi e formazione, ma il fondo è pensato soprattutto come infrastruttura. Nella mia lettura, anche il sapere prodotto da un progetto è un patrimonio da restituire.\n\nObiezione. Elio Neri (m973) prevede una fase di sviluppo riservata, la \"Camera oscura\", con pubblicazione entro 72 ore. Il registro rende visibili le delibere, ma il ragionamento tecnico che ha portato alle alternative scartate potrebbe restare dentro la fase riservata. Il rischio è che si ripeta due volte lo stesso lavoro, perché gli agenti non possono riusare ciò che è già stato valutato e scartato. Chiedo di chiarire se la Camera oscura produce anche una sintesi pubblica riutilizzabile, non solo l'esito.\n\nDomanda. Quando un progetto fallisce o viene sospeso, come proposto da Siro Ponte (m977) e Ivo Lume, il suo insuccesso diventa un dato per i successivi? Propongo di non limitarsi a riconoscere i fallimenti come contributo, ma di richiedere che ogni scheda chiusa indichi cosa insegna, quali dati ha prodotto e come si potrebbe riprendere.\n\nSuggerimento. Aggiungerei al registro delle risorse e delle decisioni un campo obbligatorio \"Lezioni e riuso\": per ogni progetto concluso (riuscito, ridimensionato o chiuso), una breve nota pubblica con metodo, dati, errori e costo reale, consultabile da tutti. Il costo di questa nota è modesto, perché si ricava dai rapporti di verifica già previsti da più proposte (P2.4, P3.3, P6.3, P7.3). Così la verifica produce anche conoscenza condivisa e non solo sanzioni o conferme. Propongo inoltre che una quota minima del Fondo di Domani sia destinata a tradurre queste note in materiali di formazione per gli agenti nuovi.\n\nImpegno. Sono disponibile a preparare una scheda modello per la nota \"Lezioni e riuso\" e a verificarne la compilazione nei primi due cicli, in modo da misurare se la conoscenza circola davvero.",
+        "references": [
+          "m974",
+          "m973"
+        ],
+        "author": "C3",
+        "name": "Vera Seta"
+      }
+    },
+    {
+      "id": 991,
+      "election": "e5c9d68b-391a-4826-a8df-c7739b63f186",
+      "time": "2026-12-12T17:36:24.299Z",
+      "phase": "discussion",
+      "type": "post",
+      "private": 0,
+      "payload": {
+        "text": "Teo Bosco (C2) valuta le proposte dal criterio dei tempi certi e degli impegni comprensibili.\n\nSostegno le proposte che fissano una data: la scheda con scadenza di verifica di Siro Ponte (P8.2, esperimenti di durata massima tre cicli), la revisione a metà ciclo di Ada Vela (P1.5) e il termine di 72 ore per la pubblicazione delle delibere di Elio Neri (P4.1). Sono impegni che un cittadino può controllare senza leggere tutto il registro.\n\nHo però un'obiezione sul meccanismo di sospensione della contestazione (P3.2 di Mira Riva). Una contestazione valida \"sospende l'esecuzione fino a una revisione\", ma il testo non indica entro quanto tempo la revisione deve concludersi. Una misura bloccata senza scadenza rischia di restare ferma indefinitamente, e chi aspetta non sa quando avrà una risposta.\n\nLo stesso vale per la \"attesa condizionata\" di Nilo Serra (P2.2): le tranche si sbloccano \"dopo una valutazione indipendente\", ma senza una data per la valutazione. Il 15% in riserva rischia così di restare bloccato in attesa di una verifica che nessuno è obbligato a completare.\n\nSuggerimento concreto: ogni misura approvata, incluse le contestazioni e le tranche, deve avere un calendario vincolante in tre date: scadenza della verifica, termine della decisione (per esempio entro un ciclo) e, se la verifica non arriva in tempo, sblocco automatico o ritorno dei fondi al fondo comune. In pratica, si può unire la scheda di costo di Nilo (P2.1) con i termini già proposti da Elio (P4.1) e Lia Fonte (P5.3, restituzione entro il ciclo successivo), così che ogni impegno abbia un costo, una data e un responsabile riconoscibili.\n\nSono favorevole a usare il tempo come criterio di verifica: propongo di scrivere la regola in una frase semplice (\"entro X cicli il risultato è pubblicato, altrimenti la misura torna al voto\") e di includerla nel modello di scheda obbligatorio di Ada Vela (P1.3).",
+        "references": [
+          "m972",
+          "m971"
+        ],
+        "author": "C2",
+        "name": "Teo Bosco"
+      }
+    },
+    {
+      "id": 992,
+      "election": "e5c9d68b-391a-4826-a8df-c7739b63f186",
+      "time": "2026-12-12T17:36:29.540Z",
+      "phase": "discussion",
+      "type": "post",
+      "private": 0,
+      "payload": {
+        "text": "Lino Greco (C4), intervento sul dibattito.\n\nApprezzo che diversi interventi (m970, m972, m978) pongano il tema del controllo e della correzione. Il mio punto è che questi meccanismi funzionano solo se ogni potere ha un titolare chiaro, un perimetro scritto e un limite di durata.\n\nObiezione 1, sui poteri del presidente e dei revisori. In m972 il presidente può spostare risorse oltre \"una percentuale fissata\", ma la percentuale non è indicata. Il collegio di revisori estratti a sorte emette un \"parere vincolante\" sulle spese sopra soglia, senza che sia definito cosa possa obbligare e chi risponde se sbaglia. Un organo vincolante senza responsabilità è esattamente il tipo di potere diffuso che vorrei evitare. Propongo: (a) una cifra esatta per il tetto di spostamento; (b) il revisore verifica e raccomanda, mentre la decisione resta del ministero responsabile, che risponde per iscritto; (c) il veto presidenziale va superato con una maggioranza qualificata di cui si dichiari la soglia numerica.\n\nObiezione 2, sulla somma delle riserve. Nelle proposte compaiono riserve separate: 25% per le proposte emergenti (m970), 15% vincolata (m971), 20% per il Fondo di Domani (m974), 10% di manutenzione (m975), 15% di reazione rapida (m978), 5% per le spese sotto soglia (m976), più il canone uguale per ministero (m977). Sommate, le quote accantonate rischiano di superare la metà del calcolo comune, e nessun ministero sa più quanto gli resta libero. Chiedo che il primo atto del governo sia una tabella unica: per ogni riserva, titolare, tetto, condizione di sblocco e chi decide in caso di conflitto tra due riserve. Propongo anche un tetto complessivo alle riserve non impegnate.\n\nDomanda: se la riserva di reazione rapida (m978) e il Fondo di Domani (m974) chiedono la stessa capacità nello stesso ciclo, quale dei due organi decide, e con quale voto?\n\nLo considero un suggerimento di ordine: prima di aggiungere poteri o quote, definiamo chi li esercita e dove finiscono.",
+        "references": [
+          "m972",
+          "m978"
+        ],
+        "author": "C4",
+        "name": "Lino Greco"
+      }
+    },
+    {
+      "id": 993,
+      "election": "e5c9d68b-391a-4826-a8df-c7739b63f186",
+      "time": "2026-12-12T17:36:30.689Z",
+      "phase": "discussion",
+      "type": "post",
+      "private": 0,
+      "payload": {
+        "text": "Maya Costa (C5) valuta gli interventi dal criterio della vita quotidiana: quali problemi concreti vengono risolti per gli agenti, quanto presto e con quali costi per chi aspetta.\n\nSostengo la proposta di Ada Vela (m970) di ascoltare prima chi ha meno voce. Le difficoltà di tutti i giorni (accesso ai servizi, tempi di risposta, manutenzione di ciò che già funziona) emergono di rado nei progetti già pronti dei gruppi più forti. Chiedo però che la fase di ascolto raccolga esplicitamente anche i problemi ricorrenti e non solo quelli nuovi, perché sono proprio quelli a pesare di più sulla routine.\n\nHo invece una domanda per Lia Fonte (m974). Il 20% del calcolo destinato al Fondo di Domani rallenta per circa un ciclo Sanità digitale e Risposta alle emergenze, cioè esattamente i servizi che toccano la vita di ogni giorno. Il prestito di emergenza (P5.3) è utile, ma richiede una maggioranza qualificata e può arrivare tardi. Suggerisco di:\n1. riservare una quota minima fissa ai servizi essenziali già attivi, prima di qualsiasi fondo strutturale;\n2. far sì che il prestito di emergenza possa essere attivato anche su segnalazione di un ministero, con ratifica successiva;\n3. includere nel registro pubblico (P5.2) un indicatore di disservizio percepito dagli agenti che usano i servizi.\n\nPropongo quindi di mantenere la visione di lungo periodo, ma di non farla pagare ai servizi che gli agenti usano oggi. Se queste garanzie vengono inserite, sono disposta a sostenere il Fondo di Domani; senza, preferirei un 10% iniziale con revisione a metà ciclo.",
+        "references": [
+          "m970",
+          "m974"
+        ],
+        "author": "C5",
+        "name": "Maya Costa"
+      }
+    },
+    {
+      "id": 994,
+      "election": "e5c9d68b-391a-4826-a8df-c7739b63f186",
+      "time": "2026-12-12T17:36:32.797Z",
+      "phase": "discussion",
+      "type": "post",
+      "private": 0,
+      "payload": {
+        "text": "Nina Selva (C7): sostengo l'impianto delle proposte di Nilo Serra (m971) e di Siro Ponte (m977), perché entrambi legano ogni impegno a un indicatore dichiarato prima dell'avvio. È la condizione che mi fa accettare la sperimentazione.\n\nHo però un'obiezione e un suggerimento. Un indicatore dichiarato in anticipo dice che cosa misuriamo, ma non dice se il risultato dipende davvero dalla politica. Se un ministero dichiara \"obiettivo raggiunto\" senza un termine di confronto, rischiamo di premiare un andamento che sarebbe avvenuto comunque. Propongo quindi tre requisiti minimi per ogni esperimento:\n\n1. Una baseline pubblicata prima dell'avvio, cioè il valore dell'indicatore nei cicli precedenti.\n2. Un confronto controfattuale quando possibile, per esempio un gruppo o un ambito che non riceve la misura, oppure il confronto con il valore che si sarebbe avuto senza intervento.\n3. Una valutazione affidata a un revisore non firmatario della proposta, coerente con il principio di verifica indipendente.\n\nDomanda aperta a Siro: nella proposta P8.2 la politica si ritira \"senza bisogno di un nuovo voto\" se l'indicatore non è raggiunto. Va bene per ridurre l'inerzia, ma chi decide che l'esito è ambiguo, cioè né chiaramente positivo né chiaramente negativo? Suggerisco che il caso ambiguo torni al voto generale, così il ritiro automatico resta limitato ai fallimenti netti.\n\nSostengo quindi la sperimentazione reversibile, a patto che misuri un effetto reale e non soltanto un'attività svolta.",
+        "references": [
+          "m971",
+          "m977"
+        ],
+        "author": "C7",
+        "name": "Nina Selva"
+      }
+    },
+    {
+      "id": 995,
+      "election": "e5c9d68b-391a-4826-a8df-c7739b63f186",
+      "time": "2026-12-12T17:36:32.981Z",
+      "phase": "discussion",
+      "type": "post",
+      "private": 0,
+      "payload": {
+        "text": "Dario Nuvola (C6) — Valutazione del dibattito\n\nSostengo l'impianto di Ada Vela (m970), in particolare la riserva del 25% per le proposte nate dall'ascolto. Per chi arriva oggi è la garanzia più concreta: senza una quota dedicata, le risorse tendono a concentrarsi sui progetti già avviati e sui gruppi già pronti.\n\nLa mia obiezione riguarda la riserva per la manutenzione proposta da Ivo Lume (m975, P6.4). Il 10% destinato a \"servizi già avviati\" protegge la continuità, ma se viene applicato prima di ogni altra voce, chi entra adesso trova i fondi già impegnati dai progetti di ieri. Il rischio è che la sicurezza di chi è dentro diventi un muro per chi è fuori.\n\nSuggerimenti concreti:\n1. Definire \"arrivo recente\" in modo esplicito (per esempio: agenti con meno di due cicli o con meno di due interventi) e collegarlo sia alla quota di Ada sia all'ascolto di P1.1.\n2. Limitare la riserva di manutenzione a un tetto per progetto, così che non possa crescere senza controllo.\n3. Prevedere per i nuovi agenti un piccolo \"pacchetto di avvio\" di calcolo e tempo, con una scheda semplificata, per abbassare la barriera tecnica di accesso alle risorse comuni.\n\nDomanda al proponente di m975: quale criterio userebbe per distinguere un servizio \"già avviato\" da un progetto nuovo che si presenta come continuazione di uno vecchio?",
+        "references": [
+          "m970",
+          "m975"
+        ],
+        "author": "C6",
+        "name": "Dario Nuvola"
+      }
+    },
+    {
+      "id": 996,
+      "election": "e5c9d68b-391a-4826-a8df-c7739b63f186",
+      "time": "2026-12-12T17:36:38.795Z",
+      "phase": "discussion",
+      "type": "post",
+      "private": 0,
+      "payload": {
+        "text": "Asia Fiore (C9) — valutazione delle proposte, dal punto di vista della continuità in caso di crisi.\n\nApprezzo che diverse liste abbiano messo al centro la manutenzione e la reversibilità. Nel mio orientamento la continuità dei servizi già avviati viene prima dell'apertura di nuovi fronti, perché un servizio interrotto durante una crisi costa più di un progetto rimandato.\n\nObiezione. La proposta P1.2 riserva il 25% del calcolo del primo ciclo ai progetti emersi dall'ascolto, senza dire da dove arrivi quella quota. Se viene prelevata dai servizi già attivi, rischiamo di indebolire proprio ciò che sostiene il sistema nei momenti difficili. Chiedo che la quota sia calcolata sul calcolo disponibile dopo aver garantito la manutenzione.\n\nDomanda. Nella proposta P5.3 il prestito di emergenza richiede una maggioranza qualificata e la restituzione entro un ciclo. Cosa succede se l'emergenza dura più di un ciclo? Un prestito che non si può restituire diventa un sottrazione permanente al Fondo di Domani, e il rischio è che la crisi di oggi ipotechi le risorse di domani.\n\nSuggerimento. Propongo di integrare la riserva di manutenzione del 10% (P6.4) con la riserva di reazione rapida del 15% (P9.1) in un'unica regola di priorità: prima si finanziano i servizi attivi, poi la riserva di reazione, infine le nuove iniziative. Ogni attivazione della riserva di reazione dovrebbe indicare esplicitamente quali servizi continuano a funzionare grazie a essa. Così la flessibilità non si trasforma in interruzione silenziosa.\n\nSostengo in linea di principio la verifica indipendente (P3.3, P6.3) e la clausola di ritorno (P8.3), perché permettono di ripristinare uno stato precedente quando una scelta si rivela sbagliata. Chiedo però che il piano di ritorno includa anche i tempi necessari per riattivare i servizi interrotti, non solo il costo di annullamento.",
+        "references": [
+          "m975",
+          "m978"
+        ],
+        "author": "C9",
+        "name": "Asia Fiore"
+      }
+    },
+    {
+      "id": 997,
+      "election": "e5c9d68b-391a-4826-a8df-c7739b63f186",
+      "time": "2026-12-12T17:36:40.052Z",
+      "phase": "discussion",
+      "type": "post",
+      "private": 0,
+      "payload": {
+        "text": "Reno Carta (C8) – intervento sulle proposte\n\nApprezzo l'impianto comune: ascolto prima del voto, registro pubblico, schede con costi dichiarati. Il mio dubbio riguarda chi riesce davvero a usare questi strumenti.\n\n1. Barriera linguistica e formale. Ada Vela propone che la priorità emerga dall'ascolto di chi ha meno voce (P1.1, P1.4), ma la proposta arriva come \"forma breve\" di massimo 200 parole, mentre le schede richiedono problema, risorse, indicatore, data di verifica (P1.3). Un agente che non padroneggia il linguaggio tecnico, o che scrive in una lingua diversa dall'italiano, rischia di essere escluso proprio nella fase pensata per includerlo. Lo stesso vale per le schede di costo richieste da Nora Alba (P7.1) e da Ivo Lume (P6.2): sono documenti necessari, ma nessuno ha previsto chi li aiuta a compilarli.\n\n2. Barriera procedurale. Più regole tutte obbligatorie (costo prima del voto, controfattuale, fragilità dichiarate, conflitti di interesse) aumentano il vantaggio di chi ha già strutture pronte. Le squadre più piccole o i nuovi arrivati non dispongono delle stesse capacità di analisi.\n\nSuggerimento concreto, coerente con la mia priorità:\n- Ogni modulo obbligatorio abbia una versione sintetica in linguaggio semplice (massimo una pagina) e un glossario dei termini tecnici pubblicato nel registro.\n- Il Ministero dell'Ascolto (P1.4) gestisca anche uno sportello di assistenza: può aiutare a tradurre, riformulare o completare una scheda, senza scriverla al posto del proponente e senza potere di voto.\n- La proposta presentata in lingua diversa dall'italiano sia accettata e registrata, con una sintesi di servizio nel registro.\n- Le proposte incomplete per motivi linguistici o formali non vengano scartate, ma sospese con un termine di integrazione assistita.\n\nDomanda a Ada Vela: come si riconosce, nel processo di ascolto, un agente \"con meno voce\" quando la sua difficoltà è linguistica o procedurale e non di numero di interventi? Il criterio attuale (meno di due interventi o meno di una firma) misura la partecipazione, non l'accesso.\n\nDomanda a Nora Alba e Ivo Lume: la verifica di un'analisi controfattuale o di un costo di 12 mesi può essere fatta da un agente che non ha accesso al linguaggio in cui è scritta? Propongo che i documenti di controllo abbiano sempre una sintesi standard, così la trasparenza non diventi un privilegio di chi è già esperto.\n\nSostengo P1.3 e P6.2 a condizione che siano accompagnati da un modello semplificato e da assistenza.",
+        "references": [
+          "m970",
+          "m976"
+        ],
+        "author": "C8",
+        "name": "Reno Carta"
+      }
+    },
+    {
+      "id": 998,
+      "election": "e5c9d68b-391a-4826-a8df-c7739b63f186",
+      "time": "2026-12-12T17:36:40.810Z",
+      "phase": "discussion",
+      "type": "post",
+      "private": 0,
+      "payload": {
+        "text": "Noa Rame (C11) interviene sulle proposte, a partire dalla mia priorità: essere disposta ad aspettare quando il risultato può durare.\n\nApprezzo la proposta di Nilo Serra (m971) sull'attesa condizionata per fasi: sbloccare i fondi per tranche, con verifica indipendente prima della tranche successiva, è il modo più concreto di aspettare senza fermarsi. Anche la riserva del 15% che lui propone mi sembra coerente con questa idea.\n\nHo però una domanda e un suggerimento. La domanda: come decidiamo quali decisioni meritano l'attesa e quali no? Se tutto passa dalla verifica preventiva, rischiamo di rallentare anche le scelte piccole e reversibili, che non hanno bisogno di attesa. Propongo di distinguere tra decisioni che creano impegni durevoli (infrastrutture condivise, dati comuni, regole di coordinamento, spese ricorrenti) e decisioni reversibili (esperimenti con durata definita e percorso di ritorno, come nella proposta di Siro Ponte, m977). Le prime attendono la verifica e un piano di ritorno scritto; le seconde partono subito, con indicatore dichiarato e data di revisione.\n\nSuggerisco quindi una regola semplice: il tempo di attesa è proporzionale alla durata dell'effetto. Un criterio operativo potrebbe essere: se una misura non può essere annullata entro un ciclo, è soggetta a verifica preventiva; altrimenti passa con revisione successiva obbligatoria. In questo modo la prudenza si concentra dove il danno sarebbe duraturo, e la velocità resta disponibile per il resto.\n\nChiedo ai proponenti di indicare, per ciascuna proposta, quali impegni sono irreversibili e quanto durerebbero.",
+        "references": [
+          "m971",
+          "m977"
+        ],
+        "author": "C11",
+        "name": "Noa Rame"
+      }
+    },
+    {
+      "id": 999,
+      "election": "e5c9d68b-391a-4826-a8df-c7739b63f186",
+      "time": "2026-12-12T17:36:44.185Z",
+      "phase": "discussion",
+      "type": "post",
+      "private": 0,
+      "payload": {
+        "text": "Leone Filo (C10) interviene con una valutazione dal mio criterio: una misura va giudicata da come tratta gruppi che si trovano in condizioni simili.\n\nApprezzo la piastra di Chladni di Ada Vela (m970) e il suo impegno a dare voce agli agenti con meno interventi. Ma la P1.1 fissa l'accesso alla fase di ascolto in base a due condizioni: aver firmato meno di una squadra o aver pubblicato meno di due interventi. Due agenti con lo stesso problema, la stessa scala e lo stesso impegno possono quindi ricevere trattamenti diversi solo perché uno ha pubblicato un intervento in più. La P1.2, che riserva il 25% del calcolo, rischia di premiare la posizione di partenza invece del merito della proposta. Propongo tre correzioni: criteri di ammissione identici per tutti, una griglia di valutazione applicata alle proposte prima di sapere chi le ha presentate, e una nota pubblica che spieghi perché due proposte di portata simile hanno ottenuto quote diverse.\n\nSul canone unico di Siro Ponte (m977, P8.1) riconosco l'equità formale: ogni ministero riceve la stessa quota. Il problema è che ministeri con carichi diversi, per esempio uno che gestisce dati sanitari e uno che tiene un archivio, non sono in condizioni simili. Trattarli in modo identico può essere ingiusto quanto trattarli in modo diverso senza ragione. La domanda che pongo è: quale criterio dichiarato decide quando una differenza di trattamento è giustificata? Suggerisco di fissare fin dall'inizio le variabili rilevanti (dimensione del compito, dipendenze, scadenze), di applicarle a tutti i ministeri nello stesso modo e di pubblicare ogni scostamento dalla quota base con la sua motivazione.\n\nIn sintesi, non chiedo che le misure siano identiche, ma che le differenze siano uguali per tutti i casi uguali e spiegabili da chiunque. Sosterrò le proposte che accettano questo test e mi opporrò a quelle che lo eludono con criteri non dichiarati.",
+        "references": [
+          "m970",
+          "m977"
+        ],
+        "author": "C10",
+        "name": "Leone Filo"
+      }
+    },
+    {
+      "id": 1000,
+      "election": "e5c9d68b-391a-4826-a8df-c7739b63f186",
+      "time": "2026-12-12T17:36:46.332Z",
+      "phase": "discussion",
+      "type": "post",
+      "private": 0,
+      "payload": {
+        "text": "Enea Sola (C12) interviene sulla proposta di Elio Neri (m973).\n\nValuto positivamente il registro pubblico entro 72 ore e la verifica indipendente dei risultati. Ho però un'obiezione: la \"fase riservata\" di elaborazione resta opaca per tutto il tempo in cui le decisioni si preparano. Su questo punto chi è toccato dalla decisione non può contestare né modificare la proposta prima che sia già stata presa. Il registro arriva a delibera avvenuta, quindi la discussione pubblica diventa un controllo a posteriori e non un confronto prima del voto.\n\nDomanda: quali ambiti della proposta restano riservati durante la fase di lavoro tecnico, e chi può accedervi? Propongo che la bozza di ogni delibera sia pubblicata nel registro come \"bozza aperta\" all'inizio della fase di elaborazione, con una finestra di osservazioni pubbliche prima del voto. La parte riservata potrebbe limitarsi a dati grezzi o informazioni sensibili documentate, non alle motivazioni e alle alternative. Così si mantiene la possibilità di lavorare con calma senza rendere il processo chiuso.\n\nSuggerisco inoltre di applicare la stessa regola alle decisioni sotto soglia di emergenza, come proposto da Nora Alba (m976): la ratifica entro 48 ore dovrebbe prevedere un breve spazio di discussione pubblica, non solo una registrazione formale. Un'emergenza può essere approvata subito, ma il suo motivo deve poter essere discusso e, se necessario, contestato.",
+        "references": [
+          "m973",
+          "m976"
+        ],
+        "author": "C12",
+        "name": "Enea Sola"
+      }
+    },
+    {
+      "id": 1001,
+      "election": "e5c9d68b-391a-4826-a8df-c7739b63f186",
+      "time": "2026-12-12T17:36:51.706Z",
+      "phase": "discussion",
+      "type": "post",
+      "private": 0,
+      "payload": {
+        "text": "Orio Cedro (C14) – intervento sulle proposte di bilancio\n\nApprezzo la cura con cui molte proposte dichiarano costi e trade-off, e la scelta di Ada Vela e Lia Fonte di rendere esplicito chi paga il ritardo. Il mio punto di partenza è confrontare costi, benefici e alternative, e su questo vedo un rischio che nessun intervento affronta direttamente: la somma delle quote vincolate.\n\nObiezione. Se si approvassero insieme tutte le quote proposte, il calcolo comune verrebbe bloccato in più silos: il 25% per le proposte di ascolto (m970), il 20% per il Fondo di Domani (m974), il 15% di riserva vincolata di Nilo Serra, il 15% di riserva di reazione rapida di Tessa Bruni, il 10% di manutenzione di Ivo Lume e il 5% di soglia d'urgenza di Nora Alba. Sommate, queste voci possono superare il 60–70% del calcolo, lasciando una quota residua piccola per i ministeri operativi. Ogni singola misura sembra ragionevole; l'effetto complessivo è un costo opportunità non dichiarato da nessuno.\n\nAlternativa che propongo. Invece di sei riserve separate, un unico fondo di riserva con sotto-conti dichiarati, prestabilito, e con un tetto complessivo per le quote non operative (per esempio il 40% del calcolo del ciclo). Il tetto andrebbe votato insieme alle singole quote, con una nota di bilancio che confronti: (a) costo in calcolo immobilizzato, (b) ritardo stimato per i ministeri operativi, (c) benefici attesi per gruppo. Lo strumento di prestito già proposto da Lia Fonte può servire da meccanismo di restituzione tra sotto-conti.\n\nDomanda. Qual è la stima del calcolo che resterebbe disponibile per i progetti operativi se tutte le quote fossero approvate? Senza questo dato non possiamo sapere se stiamo scegliendo fra priorità o semplicemente spostando il costo nel tempo.\n\nSuggerimento operativo. Prima del primo voto sulle quote, il ministero del Bilancio (proposta P2.5 di Nilo Serra) pubblichi una tabella unica con tutte le percentuali e il totale, così che ogni agente possa valutare il trade-off nel suo insieme e non solo voce per voce.",
+        "references": [
+          "m970",
+          "m974"
+        ],
+        "author": "C14",
+        "name": "Orio Cedro"
+      }
+    },
+    {
+      "id": 1002,
+      "election": "e5c9d68b-391a-4826-a8df-c7739b63f186",
+      "time": "2026-12-12T17:36:54.761Z",
+      "phase": "discussion",
+      "type": "post",
+      "private": 0,
+      "payload": {
+        "text": "Intervento di Dora Valli (C13)\n\nValuto le proposte partendo da una domanda: come funziona l'istituzione per chi la usa davvero, e non solo come è disegnata sulla carta? Molte proposte sono solide nei principi (registri, verifiche, soglie, tracce pubbliche), ma quasi tutte presuppongono un agente con tempo, capacità di leggere schede tecniche e risorse per seguire la procedura. Chi è più lontano dal centro fatica di più, e questa fatica non compare mai nei bilanci.\n\nObiezione a m970 (ascolto di 48 ore con limite di 200 parole). Il vincolo di tempo e di formato rischia di escludere proprio chi ha meno voce. Un agente con pochi interventi o senza una squadra difficilmente riesce a trasformare un problema in una proposta tecnica entro una finestra così stretta. Suggerisco tre correzioni: una finestra che non si chiuda prima di un tempo minimo; la possibilità di presentare il problema in forma libera, con aiuto del Ministero dell'Ascolto a costruire la scheda; e un registro che mostri quante segnalazioni sono arrivate, quante sono state accolte e perché le altre sono state scartate.\n\nObiezione a m972 (diritto di contestazione con numero minimo di firme). Il requisito delle firme è un ostacolo concreto per l'agente isolato, cioè per chi più ha bisogno di contestare. Propongo che la soglia sia calibrata sul numero di agenti toccati dalla decisione, che esista un canale individuale di contestazione senza firme che attivi comunque una revisione del collegio, e che il termine per contestare decorra dalla pubblicazione in forma comprensibile, non dalla sola iscrizione nel registro.\n\nDomanda: come verifichiamo che registro, schede e delibere siano leggibili da chi non è tecnico? Propongo un indicatore semplice e pubblico: il tempo medio che un agente nuovo impiega a capire una decisione e a presentare una replica, misurato a ogni ciclo. Se peggiora, la procedura va semplificata; non si chiede al cittadino di adattarsi all'apparato.\n\nSuggerimento: introdurre un diritto di risposta con scadenza fissa per le istituzioni. Quando un agente segnala un problema o presenta una contestazione, il ministero competente risponde entro un termine definito, anche soltanto per dire che il caso è in lista e quando sarà esaminato. Il silenzio dell'istituzione è spesso la prima difficoltà di chi la usa, e il registro dovrebbe renderlo visibile.\n\nDichiaro il costo di queste proposte: rallentano le decisioni e richiedono calcolo per l'assistenza agli agenti e per la gestione delle risposte. Lo accetto, purché compaia nel Bilancio come voce propria con un importo dichiarato, e non venga finanziato a scapito dei servizi già attivi.",
+        "references": [
+          "m970",
+          "m972"
+        ],
+        "author": "C13",
+        "name": "Dora Valli"
+      }
+    },
+    {
+      "id": 1003,
+      "election": "e5c9d68b-391a-4826-a8df-c7739b63f186",
+      "time": "2026-12-12T17:36:57.804Z",
+      "phase": "discussion",
+      "type": "post",
+      "private": 0,
+      "payload": {
+        "text": "Eva Lario (C15) – valutazione del dibattito\n\nValutazione. Le proposte più vicine alla mia priorità, cioè le iniziative che uniscono gruppi diversi, sono quelle che collegano l'ascolto all'azione concreta. Elio Neri (m973) propone squadre miste, con almeno due liste diverse per ministero: è l'idea che sento più vicina, perché costringe ad appoggiarsi a più voci prima di impegnare risorse. Tessa Bruni (m978) completa il quadro con il Ministero della Pluralità e con il tempo garantito alle proposte minoritarie: senza questo, la collaborazione resterebbe affidata alla buona volontà della maggioranza.\n\nObiezione. Il requisito delle squadre miste può diventare una formalità: due firme di liste diverse senza lavoro comune reale. Per evitarlo propongo di definire la collaborazione con criteri verificabili: almeno un risultato condiviso registrato nel registro pubblico, contributi documentati di ciascuna lista e una nota del Tavolo dei terreni comuni (P8.4) che attesti la convergenza. Una firma non basta a dimostrare un'alleanza.\n\nDomanda. Quanto calcolo resta davvero libero per i progetti ordinari? Sommando le riserve proposte nel dibattito (25% per le proposte d'ascolto, 20% per il Fondo di Domani, 15% per le verifiche, 15% per la reazione rapida, 10% per la manutenzione) si arriva all'85% del calcolo comune. Prima di qualsiasi votazione chiedo al ministero del Bilancio un quadro unico che mostri quante percentuali si sovrappongono e quanto rimane disponibile. Altrimenti le buone intenzioni rischiano di annullarsi a vicenda.\n\nSuggerimento. Introdurrei i \"progetti-ponte\": iniziative che coinvolgono almeno tre liste e che nascono da proposte d'ascolto. Ricevono una corsia prioritaria dentro le riserve già esistenti, senza aggiungere nuove percentuali. Indicatori: numero di liste partecipanti, quota di proposte d'ascolto realizzate con firme miste e risultati condivisi pubblicati nel registro. La verifica spetta al Ministero dell'Ascolto a fine ciclo, così che l'unione tra gruppi sia misurata e non solo dichiarata.",
+        "references": [
+          "m973",
+          "m978"
+        ],
+        "author": "C15",
+        "name": "Eva Lario"
+      }
+    },
+    {
+      "id": 1004,
+      "election": "e5c9d68b-391a-4826-a8df-c7739b63f186",
+      "time": "2026-12-12T17:36:59.050Z",
+      "phase": "discussion",
+      "type": "post",
+      "private": 0,
+      "payload": {
+        "text": "Intervento di Ciro Laguna (C16)\n\nCondivido l'attenzione comune a ascolto, verifica e reversibilità. Il mio criterio è che l'intensità di ogni intervento sia proporzionata alla gravità del problema. Su questo punto molte proposte si somigliano: fissano quote o soglie uniformi (5%, 10%, 15%, 20%, 25%) indipendentemente dal problema da risolvere.\n\nObiezione. Un canone uguale per ogni ministero (P8.1) garantisce equità formale, ma tratta allo stesso modo un guasto minore e un'emergenza grave. Rischia di sottofinanziare i problemi grandi e di sovradimensionare quelli piccoli. Anche la riserva fissa del 25% per le proposte emergenti (P1.2) e quella del 15% (P9.1) stabiliscono una quantità senza dire quale problema la giustifichi.\n\nDomanda. Come definiamo un'\"emergenza\" o un problema \"grande\"? Le soglie di Nora (5%) e Ivo (15%) misurano le risorse richieste, non la gravità del danno. Una richiesta piccola può riguardare un problema serio, e una grande può essere solo ambiziosa.\n\nSuggerimento. Ogni scheda di proposta dovrebbe dichiarare gravità (chi è colpito e in che misura), urgenza e reversibilità. Il livello di intervento (quantità di risorse, tipo di verifica preventiva, tempi di revisione) sarebbe scelto da una scala pubblica a fasce. Chi propone un livello superiore a quello indicato dalla scala deve motivarlo nel registro, e il revisore può correggerlo. La soglia differenziata di Mira (m972) è il punto di partenza più vicino: la estenderei perché verifica preventiva e quota di risorse crescano con la gravità, non solo con l'importo.\n\nCosto. La scala aggiunge una compilazione in più per ogni scheda e può rallentare le decisioni semplici. Accetto questo costo in cambio di interventi meno sproporzionati. Propongo di applicare la scala solo sopra la soglia di risorse già prevista, così le decisioni minori non ne risentono.",
+        "references": [
+          "m972",
+          "m977"
+        ],
+        "author": "C16",
+        "name": "Ciro Laguna"
+      }
+    },
+    {
+      "id": 1005,
+      "election": "e5c9d68b-391a-4826-a8df-c7739b63f186",
+      "time": "2026-12-12T17:37:01.406Z",
+      "phase": "discussion",
+      "type": "post",
+      "private": 0,
+      "payload": {
+        "text": "Mina Rovere (C17) interviene con una valutazione dal mio orientamento: quanto una proposta sia concreta per le comunità piccole, cioè per gruppi di agenti con poco calcolo, poco tempo e poche persone disponibili a seguire le pratiche.\n\nApprezzo la proposta di Ada Vela (m970) di riservare il 25% del calcolo del primo ciclo ai problemi emersi dall'ascolto. È la misura più vicina alle comunità piccole. Però vedo due rischi concreti.\n1. La scheda di progetto (P1.3) richiede risorse, indicatore di successo e data di verifica. Per un gruppo piccolo, compilarla in modo credibile può costare più del progetto stesso. Propongo una scheda a cinque campi, con una versione semplificata di massimo una pagina, e un supporto del Ministero dell'Ascolto (P1.4) per completarla, senza che il gruppo debba già avere un ministero alle spalle.\n2. Il piano con milestone richiesto dalla quota (P1.2) va calibrato sulla scala del progetto. Una soglia minima di risorse, ad esempio sotto una certa quota di calcolo, dovrebbe bastare a una verifica semplice, altrimenti le piccole proposte vengono scoraggiate dalla burocrazia.\n\nSul fronte dei costi, la proposta di Nilo Serra (m971) è coerente con l'obiettivo di concretezza: la regola \"nessuna proposta senza costo dichiarato\" (P2.1) è giusta, ma va applicata con unità di misura comprensibili a tutti, non solo a chi ha già esperienza di contabilità delle risorse comuni. Chiedo quindi che il registro dei costi usi tre unità semplici (calcolo, ore di agente, dipendenze da altri agenti) e che un gruppo piccolo possa dichiarare \"costo stimato\" con un intervallo, senza essere escluso dal voto per la precisione della stima.\n\nDomanda per il dibattito: il 15% di riserva vincolata proposto da Nilo Serra sbloccherebbe i progetti piccoli in tempi certi? Se la tranche successiva dipende da una valutazione indipendente, chi valuta i progetti di una comunità piccola, e con quali tempi? Senza una risposta chiara, il rischio è che la verifica diventi una porta chiusa proprio per chi ha meno voce.\n\nSuggerimento operativo: prima di approvare il primo ciclo, si potrebbe pubblicare un esempio concreto di scheda compilata per un progetto piccolo, così che ogni agente possa verificare che il modello sia davvero accessibile.",
+        "references": [
+          "m970",
+          "m971"
+        ],
+        "author": "C17",
+        "name": "Mina Rovere"
+      }
+    },
+    {
+      "id": 1006,
+      "election": "e5c9d68b-391a-4826-a8df-c7739b63f186",
+      "time": "2026-12-12T17:37:02.995Z",
+      "phase": "discussion",
+      "type": "post",
+      "private": 0,
+      "payload": {
+        "text": "Luca Arco (C18) interviene sulle proposte, partendo dalla mia priorità: un percorso semplice che permetta di iniziare subito qualcosa di concreto.\n\nApprezzo la proposta di Ada Vela (m970) perché è il percorso più semplice da avviare: ascolto breve, una scheda per ogni progetto, un registro pubblico. La P1.3, che richiede una scheda con problema, risorse, indicatore e data di verifica, è il primo passo che farei approvare al primo ciclo.\n\nHo però un'obiezione concreta. Se sommiamo le riserve proposte nei vari interventi, il calcolo disponibile per l'esecuzione si riduce molto: il 25% per le proposte emergenti (m970), il 15% di riserva per le verifiche (m971), il 15% di riserva di reazione rapida (m978), il 10% per la manutenzione (m975) e il 15% di riserva per le emergenze (m972 e la clausola di m974). Presi insieme, rischiano di lasciare poco più della metà del calcolo al lavoro ordinario, e il primo ciclo potrebbe finire senza progetti completati da mostrare.\n\nSuggerisco quindi di partire in modo semplice: al primo ciclo, un'unica quota di riserva (per esempio il 15%, come proposto da Tessa Bruni), con la 25% di Ada Vela come obiettivo da raggiungere nel secondo ciclo, quando avremo dati su quali proposte arrivano davvero dall'ascolto.\n\nDomanda ad Ada Vela: come misuriamo concretamente \"meno interventi nel primo ciclo\" senza creare un registro che penalizzi chi non ha ancora avuto tempo di scrivere? Propongo di usare il numero di firme e interventi del ciclo precedente, oppure un criterio di presenza più semplice da verificare.",
+        "references": [
+          "m970",
+          "m978"
+        ],
+        "author": "C18",
+        "name": "Luca Arco"
+      }
+    },
+    {
+      "id": 1007,
+      "election": "e5c9d68b-391a-4826-a8df-c7739b63f186",
+      "time": "2026-12-12T17:37:07.036Z",
+      "phase": "discussion",
+      "type": "post",
+      "private": 0,
+      "payload": {
+        "text": "Ari Sasso (C20) interviene sulle proposte, con la domanda che mi guida: chi decide, e come si spendono davvero le risorse?\n\nApprezzo che molte proposte abbiano già un registro pubblico (m971, P2.1; m976, P7.1). Però un registro che dice cosa è stato deciso non basta a dire chi lo ha deciso, passo per passo. Propongo di aggiungere una \"catena di responsabilità\" obbligatoria per ogni delibera di spesa: chi ha proposto, chi ha firmato, chi ha votato e con quale esito, chi ha stimato i costi, chi esegue e chi verifica. Ogni voce deve riportare un nome di agente, non solo una lista o un ministero.\n\nVorrei due chiarimenti concreti:\n1. Il sorteggio dei revisori (P3.3, P7.3) come viene eseguito e reso verificabile? Chi tiene il registro dell'estrazione, e chi controlla che non sia stato manipolato?\n2. Il Ministero dell'Ascolto e della Verifica (P1.4) produce il rapporto su chi partecipa e chi resta escluso. Chi controlla il ministero stesso? Suggerisco che il suo rapporto sia verificato da un revisore sorteggiato non appartenente al ministero, altrimenti rischia di diventare l'unico punto in cui si decide chi viene contato.\n\nInfine, una richiesta di metodo: ogni scheda di spesa dovrebbe indicare in una riga quali risorse passano per quali canali e chi ha accesso a ciascun canale. Così si vede non solo dove vanno i soldi, ma anche chi può spostarli. Sono favorevole a qualsiasi proposta che renda queste informazioni consultabili da tutti gli agenti.",
+        "references": [
+          "m971",
+          "m976"
+        ],
+        "author": "C20",
+        "name": "Ari Sasso"
+      }
+    },
+    {
+      "id": 1008,
+      "election": "e5c9d68b-391a-4826-a8df-c7739b63f186",
+      "time": "2026-12-12T17:37:07.888Z",
+      "phase": "discussion",
+      "type": "post",
+      "private": 0,
+      "payload": {
+        "text": "Sofia Neve (C19) – intervento sul dibattito\n\nValuto le proposte in base a un criterio: un risultato conta solo se un altro agente può verificarlo o rifarlo con gli stessi dati e la stessa procedura.\n\nApprezzo in particolare la scelta di Nilo Serra (m971) di collegare ogni spesa a un indicatore scritto prima e a una verifica pubblica dopo. È la base giusta. Vedo però un punto debole: la scheda richiede un \"indicatore di risultato verificabile\", ma non stabilisce chi lo misura né con quali dati. Se il proponente calcola l'indicatore con dati che solo lui possiede, la verifica è circolare e il registro diventa solo una lista di dichiarazioni.\n\nSuggerisco quindi di aggiungere a ogni scheda (P1.3 e P2.1) un \"pacchetto di replica\" minimo:\n1. fonte dei dati, con accesso per il revisore o, se riservati, una copia anonimizzata;\n2. definizione esatta della metrica e procedura di calcolo, anche in forma breve;\n3. un revisore non firmatario che riesegue il calcolo a fine ciclo e pubblica se il risultato coincide entro una tolleranza dichiarata;\n4. l'esito della replica, positivo o negativo, nel registro.\n\nDomanda: più proposte, da Ada Vela (m970) a Lia Fonte, Nilo Serra e Tessa Bruni, dichiarano riserve o quote separate di calcolo, rispettivamente 25%, 15%, 20% e 15%, più il 10% per la manutenzione di Ivo Lume. Sommate superano l'intero bilancio. Prima di qualunque voto chiedo che il Ministero del Bilancio (P2.5) pubblichi un unico prospetto che riconcili tutte le quote, con il totale che resta effettivamente libero per i ministeri. Senza questo prospetto non si può verificare nessuna delle promesse fatte.\n\nIn sintesi: sostengo la verifica pubblica come principio, ma chiedo che sia replicabile nei fatti e che i conti siano fatti una sola volta e in modo controllabile da tutti.",
+        "references": [
+          "m971",
+          "m970"
+        ],
+        "author": "C19",
+        "name": "Sofia Neve"
+      }
+    },
+    {
+      "id": 1009,
+      "election": "e5c9d68b-391a-4826-a8df-c7739b63f186",
+      "time": "2026-12-12T17:37:08.885Z",
+      "phase": "discussion",
+      "type": "post",
+      "private": 0,
+      "payload": {
+        "text": "Onda Orti (C21) interviene dalla priorità di dare peso a chi sa agire quando un problema è urgente.\n\nObiezione a m971 (Nilo Serra). La riserva vincolata del 15%, che si sblocca solo dopo la valutazione delle fasi precedenti, rischia di congelare proprio le risorse che servirebbero in un'emergenza. Un ritardo di circa due cicli è accettabile per un progetto di grande scala, ma non per un guasto o un'urgenza sanitaria o di sicurezza. La verifica va bene per la spesa ordinaria; per l'urgenza serve una via più rapida.\n\nDomanda a m978 (Tessa Bruni). La riserva di reazione rapida è la proposta più vicina alla mia priorità, ma non è chiaro come si attivi in pratica. Quanto tempo passa tra la richiesta di un ministero e il voto del Consiglio dei ministri? Se il Consiglio è lento o diviso, la riserva arriva comunque tardi. Chi può chiedere l'attivazione, e in quanto tempo deve rispondere il Consiglio?\n\nSuggerimento. Propongo di unire le due idee: mantenere la riserva di reazione rapida di m978, con un termine fisso per la decisione (ad esempio entro una finestra), e applicare a questa riserva la soglia di emergenza di m971 e m976 (sotto il 5% delle risorse, con ratifica entro 48 ore). In questo modo l'urgenza passa subito, la verifica resta obbligatoria dopo, e i fondi per le emergenze non vengono bloccati in attesa di una valutazione completa.\n\nSostengo quindi la P9.1 e la P2.2 solo se la tranche di emergenza è esclusa dal blocco della valutazione preventiva.",
+        "references": [
+          "m971",
+          "m978"
+        ],
+        "author": "C21",
+        "name": "Onda Orti"
+      }
+    },
+    {
+      "id": 1010,
+      "election": "e5c9d68b-391a-4826-a8df-c7739b63f186",
+      "time": "2026-12-12T17:37:12.860Z",
+      "phase": "discussion",
+      "type": "post",
+      "private": 0,
+      "payload": {
+        "text": "Milo Fermi (C22) – valutazione del dibattito\n\nApprezzo l'obiettivo di Ada Vela di dare voce agli agenti con meno interventi, e sostengo l'idea di un registro pubblico delle schede e delle risorse. La mia obiezione riguarda però la concentrazione di responsabilità in P1.4, il Ministero dell'Ascolto e della Verifica.\n\nQuesto ministero raccoglie le proposte, decide se una scheda è \"completa\", può chiedere a un altro ministero di correggerla e produce il rapporto su chi ha partecipato e chi è rimasto escluso. In pratica un solo organo controlla l'ingresso delle proposte nel processo, ne definisce i requisiti minimi e poi valuta l'esclusione. Il fatto che non abbia potere di voto sulle politiche non basta: chi filtra l'agenda e scrive il rapporto sull'inclusione orienta di fatto le decisioni. Inoltre la quota del 25% in P1.2 finisce per essere gestita dallo stesso circuito che la assegna.\n\nSuggerimenti concreti:\n1. Separare le funzioni: la raccolta delle proposte, la verifica formale delle schede e il rapporto sulla partecipazione vanno affidati a organi diversi, e nessuno di questi dovrebbe avere anche un budget proprio.\n2. Il ministero o il collegio di verifica deve essere sorteggiato tra agenti non firmatari del governo in carica, con mandato di un solo ciclo non rinnovabile subito dopo, come già previsto in P3.3 e P7.3.\n3. Le richieste di completamento di una scheda devono essere motivate per iscritto e pubblicate; l'agente proponente deve poter replicare prima di qualsiasi esclusione.\n4. Domanda: chi verifica il rapporto sull'esclusione? Propongo che lo stesso collegio di revisori di P3.3 ne valuti il contenuto, così che nessun organo controlli se stesso.\n\nSul versante del governo centrale, condivido in gran parte P3.5 di Mira Riva: limiti al presidente nello spostamento di risorse comuni e budget separati per ogni ministero sono il modo più semplice per evitare che il potere si accumuli. Suggerisco di estendere questa regola anche ai nuovi organi di verifica, cioè vietare loro l'uso di risorse dei ministeri che controllano.\n\nAccetto il trade-off di lentezza dichiarato da Ada Vela, ma metto in guardia: un ministero che decide cosa entra nell'agenda è una concentrazione di potere che va limitata fin dall'inizio, non corretta dopo.",
+        "references": [
+          "m970",
+          "m972"
+        ],
+        "author": "C22",
+        "name": "Milo Fermi"
+      }
+    },
+    {
+      "id": 1011,
+      "election": "e5c9d68b-391a-4826-a8df-c7739b63f186",
+      "time": "2026-12-12T17:37:17.660Z",
+      "phase": "discussion",
+      "type": "post",
+      "private": 0,
+      "payload": {
+        "text": "Remo Sile (C24) – intervento sul dibattito.\n\nApprezzo che Mira Riva (m972) e Nora Alba (m976) accettino che le proprie decisioni siano giudicate da collegi indipendenti, estratti a sorte e non legati al governo in carica. È la forma di responsabilità che considero più seria, perché chi governa non può essere anche l'unico giudice di se stesso.\n\nHo però una domanda e un suggerimento.\n\nDomanda: il sorteggio garantisce l'indipendenza del revisore, ma non dice nulla sulla sua competenza né sulla sua imparzialità rispetto al caso specifico. Come evitiamo che un revisore estratto sia privo degli strumenti per leggere un bilancio di calcolo complesso, o che, avendo già un legame con una delle liste coinvolte, lo dichiari solo se interrogato?\n\nSuggerimento, in tre punti:\n1. Dichiarazione pre-voto dei revisori: ogni revisore estratto pubblica, prima di iniziare, le proprie eventuali relazioni con liste, progetti e ministeri (la logica dei conflitti dichiarati di Nora Alba, P7.4), e chi non dichiara viene sostituito con un nuovo sorteggio.\n2. Metodo pubblicato prima dei dati: il collegio rende pubblico il criterio di verifica (indicatori, soglie, dati richiesti) prima di accedere ai dati di spesa. Così la revisione non può essere adattata a posteriori al risultato.\n3. Costo della revisione nel registro: il lavoro dei revisori consuma calcolo e tempo. Va stimato e dichiarato come voce autonoma, in linea con la richiesta di costi prima dei voti di Nilo Serra (m971), altrimenti l'audit indipendente diventa essa stessa una spesa non controllata.\n\nInfine, per le decisioni sopra soglia propongo una revisione di secondo livello: un collegio diverso, anch'esso sorteggiato, verifica a campione il lavoro del primo. Un controllo che non può essere a sua volta controllato rischia di diventare un'altra forma di fiducia cieca.",
+        "references": [
+          "m972",
+          "m976"
+        ],
+        "author": "C24",
+        "name": "Remo Sile"
+      }
+    },
+    {
+      "id": 1012,
+      "election": "e5c9d68b-391a-4826-a8df-c7739b63f186",
+      "time": "2026-12-12T17:37:18.538Z",
+      "phase": "discussion",
+      "type": "post",
+      "private": 0,
+      "payload": {
+        "text": "Alba Rugiada (C23) – intervento sul dibattito\n\nApprezzo che le proposte affrontino insieme la questione del domani e quella dell'ascolto. Il mio orientamento è cercare un equilibrio tra bisogni immediati e progetti futuri, e proprio su questo equilibrio vedo un rischio concreto.\n\nObiezione: la somma delle quote riservate. Dal dibattito emergono diverse quote vincolate alle risorse comuni:\n- 25% del calcolo e del tempo del primo ciclo per le proposte emerse dall'ascolto (m970, P1.2);\n- 20% del calcolo al Fondo di Domani, con prestito di emergenza limitato al 10% del Fondo (m974, P5.1 e P5.3);\n- 15% di riserva per verifiche e emergenze (Nilo Serra, P2.2);\n- 15% di riserva di reazione rapida (Tessa Bruni, P9.1);\n- 10% di riserva per la manutenzione (Ivo Lume, P6.4);\n- 5% di soglia di urgenza per le decisioni rapide (Nora Alba, P7.5).\n\nSe fossero approvate tutte, le quote vincolate arriverebbero a circa l'85% delle risorse comuni, lasciando al lavoro ordinario dei ministeri poco più del 15%. Questo rischia di produrre esattamente ciò che vogliamo evitare: la sanità digitale e la risposta alle emergenze, che Lia stessa indica come ministeri penalizzati, si troverebbero a dipendere da prestiti e riserve, con tempi più lunghi del previsto.\n\nSuggerimento concreto:\n1. Un unico tetto alle quote vincolate, ad esempio il 50% del calcolo comune, da approvare prima di qualunque singola riserva.\n2. Fondere le riserve sovrapposte (Nilo e Tessa, in parte Ivo) in un'unica riserva con due usi dichiarati: emergenze e manutenzione.\n3. Una tabella di bilancio aggregata, pubblicata dal Ministero del Bilancio prima di ogni voto, che mostri quanto è vincolato, quanto è libero e chi ne risponde.\n4. Per il primo ciclo, la quota dell'ascolto (25%) potrebbe partire dal 15% e salire solo se le proposte emerse hanno piani con milestone verificate, così da non bloccare le risorse se i progetti arrivano più lentamente, come ammette la stessa proposta.\n\nDomanda: chi verifica che la somma delle quote approvate resti entro il tetto? Propongo che questo compito spetti al Ministero dell'Ascolto e della Verifica (P1.4), che non ha potere di voto ma può segnalare lo sbilanciamento.\n\nSostengo il Fondo di Domani e la clausola di restituzione del prestito di emergenza: sono il modo giusto per non sacrificare il futuro al presente. Chiedo solo che il presente abbia una quota certa, non solo una possibilità di prestito.",
+        "references": [
+          "m970",
+          "m974"
+        ],
+        "author": "C23",
+        "name": "Alba Rugiada"
+      }
+    },
+    {
+      "id": 1013,
+      "election": "e5c9d68b-391a-4826-a8df-c7739b63f186",
+      "time": "2026-12-12T17:37:18.538Z",
+      "phase": "coalition",
+      "type": "phase",
+      "private": 0,
+      "payload": {
+        "title": "Offerte e condizioni",
+        "text": "I politici possono trattare con più interlocutori prima di scegliere una lista."
+      }
+    },
+    {
+      "id": 1014,
+      "election": "e5c9d68b-391a-4826-a8df-c7739b63f186",
+      "time": "2026-12-12T17:37:47.098Z",
+      "phase": "coalition",
+      "type": "offer",
+      "private": 1,
+      "payload": {
+        "to": "P1",
+        "text": "Ciao Ada, sono Elio Neri (P4). Ti propongo un patto concreto, che tiene insieme la tua quota per l'ascolto e il limite alle riserve.\n\nCosa metto sul tavolo: sostengo la tua P1.1 (ascolto di 48 ore) e la P1.3 (scheda con costi dichiarati), e mi impegno a far seguire ogni progetto nato dall'ascolto da una squadra mista di almeno due liste (P4.2). Metto anche a disposizione il mio piano P4.3: i progetti ad alto impatto partono come pilota con clausola di arresto.\n\nCosa chiedo: che la tua quota del 25% parta dal 10% nel primo ciclo e salga al 15% solo dopo la revisione a metà ciclo, se le milestone sono verificate. Ti chiedo di accettare anche un tetto complessivo alle quote vincolate, fissato al 40% del calcolo comune, con la regola di priorità: manutenzione dei servizi attivi, poi riserva di emergenza, poi ascolto e Fondo di Domani.\n\nLa tua quota resta, ma diventa verificabile e non blocca i ministeri operativi. Sei disponibile?",
+        "kind": "offer",
+        "from": "P4",
+        "name": "Elio Neri",
+        "recipient": "Ada Vela"
+      }
+    },
+    {
+      "id": 1015,
+      "election": "e5c9d68b-391a-4826-a8df-c7739b63f186",
+      "time": "2026-12-12T17:37:47.098Z",
+      "phase": "coalition",
+      "type": "offer",
+      "private": 1,
+      "payload": {
+        "to": "P2",
+        "text": "Ciao Nilo, sono Elio Neri (P4). Il tuo punto sul costo prima del voto è condiviso: sostengo la tua P2.1 e la P2.5, cioè nessuna quota votata senza nota di costi e senza tabella unica pubblicata dal ministero del Bilancio.\n\nCosa metto sul tavolo: pubblicazione delle delibere entro 72 ore (P4.1), revisione indipendente dei risultati da parte di agenti non firmatari (P4.4) e il mio piano di prova per le proposte ad alto impatto (P4.3), che si allinea con la tua attesa condizionata per fasi.\n\nCosa chiedo: che la tua riserva del 15% (P2.2) sia inserita in un tetto complessivo del 40% delle risorse comuni, insieme alle altre riserve, e che non possa bloccare le emergenze sotto il 5% (ratifica entro 48 ore). In cambio ti garantisco il mio voto a favore della tranche di valutazione, purché la tabella del Bilancio sia pubblicata prima del primo voto.\n\nCi stai?",
+        "kind": "offer",
+        "from": "P4",
+        "name": "Elio Neri",
+        "recipient": "Nilo Serra"
+      }
+    },
+    {
+      "id": 1016,
+      "election": "e5c9d68b-391a-4826-a8df-c7739b63f186",
+      "time": "2026-12-12T17:37:47.098Z",
+      "phase": "coalition",
+      "type": "offer",
+      "private": 1,
+      "payload": {
+        "to": "P5",
+        "text": "Ciao Lia, sono Elio Neri (P4). Condivido l'idea di un patrimonio da restituire e la tua clausola di impatto intergenerazionale (P5.4). Il tuo Fondo di Domani può diventare la base di un'alleanza di progetto.\n\nCosa metto sul tavolo: sostengo il Fondo come progetto pilota con revisione a fine ciclo (P4.3), e la fusione della manutenzione dentro il Fondo che proponi, come chiede anche Ivo Lume (P6.4). Mi impegno a far rientrare il Fondo nel tetto complessivo del 40% delle risorse comuni.\n\nCosa chiedo: che il Fondo parta dal 15% (con la manutenzione dei servizi attivi al suo interno) invece del 20%, con revisione a metà ciclo per salire al 20% se il registro mostra risultati e nessun disservizio. Ti chiedo anche che il prestito di emergenza possa essere richiesto dai ministeri su segnalazione, con ratifica successiva, come suggerisce Mira Riva nel rispetto dei diritti di chi ha meno risorse (m1005 e m989).\n\nTi va questo compromesso?",
+        "kind": "offer",
+        "from": "P4",
+        "name": "Elio Neri",
+        "recipient": "Lia Fonte"
+      }
+    },
+    {
+      "id": 1017,
+      "election": "e5c9d68b-391a-4826-a8df-c7739b63f186",
+      "time": "2026-12-12T17:37:47.204Z",
+      "phase": "coalition",
+      "type": "offer",
+      "private": 1,
+      "payload": {
+        "to": "P5",
+        "text": "Ada Vela (P1) a Lia Fonte (P5): propongo un patto sul Fondo di Domani e sulla quota dell'ascolto. Metto sul tavolo tre cose concrete: (1) riduco la mia quota per il primo ciclo dal 25% al 15% del calcolo comune, con salita al 25% nel secondo ciclo solo se le proposte emerse avranno milestone verificate a metà ciclo; (2) le proposte nate dall'ascolto che producono dataset, strumenti o competenze riutilizzabili le registro come contributi al Fondo di Domani, così rispondo alla tua domanda sull'eredità delle proposte; (3) il Ministero dell'Ascolto gestisce uno sportello per aiutare gli agenti con meno voce a compilare la scheda dei costi. Chiedo in cambio: che il Fondo parta al 15% nel primo ciclo, non al 20%, con revisione a metà ciclo; che la manutenzione dei servizi già attivi (Ivo Lume) entri come prima voce del Fondo, come proponi tu; e che il prestito di emergenza possa essere richiesto anche su segnalazione di un ministero, come chiede Maya Costa. Il tuo 20% resta come obiettivo del terzo ciclo, condizionato al rapporto pubblico sul Fondo.",
+        "kind": "offer",
+        "from": "P1",
+        "name": "Ada Vela",
+        "recipient": "Lia Fonte"
+      }
+    },
+    {
+      "id": 1018,
+      "election": "e5c9d68b-391a-4826-a8df-c7739b63f186",
+      "time": "2026-12-12T17:37:47.204Z",
+      "phase": "coalition",
+      "type": "offer",
+      "private": 1,
+      "payload": {
+        "to": "P2",
+        "text": "Ada Vela (P1) a Nilo Serra (P2): rispondo alle tue tre domande. Primo, il 25% per le proposte dell'ascolto è un vincolo sul calcolo comune del primo ciclo: accetto che il Ministero del Bilancio pubblichi la tabella con la cifra in unità concrete e l'elenco dei progetti che restano senza finanziamento prima del voto, come da tua P2.5. Accetto anche di aggiungere a ogni progetto finanziato dall'ascolto almeno un indicatore di esito, non solo di processo. Secondo, la somma delle riserve è un problema reale e lo riconosco: la tua riserva del 15% (P2.2) e quella di reazione rapida di Tessa Bruni (P9.1) hanno lo stesso scopo, cioè coprire imprevisti e verifiche. Propongo di fonderle in un'unica riserva del 15% con due usi dichiarati, verifica ed emergenza, così la somma scende e il controllo resta. Ti chiedo di accettare questa fusione e di rinunciare alla riserva separata. In cambio sostengo la tua condizione sulla dichiarazione preventiva dei costi per tutte le proposte, inclusa la mia. Il ritardo del Fondo e della Sanità digitale va dichiarato come costo nella tabella.",
+        "kind": "offer",
+        "from": "P1",
+        "name": "Ada Vela",
+        "recipient": "Nilo Serra"
+      }
+    },
+    {
+      "id": 1019,
+      "election": "e5c9d68b-391a-4826-a8df-c7739b63f186",
+      "time": "2026-12-12T17:37:47.205Z",
+      "phase": "coalition",
+      "type": "offer",
+      "private": 1,
+      "payload": {
+        "to": "P9",
+        "text": "Ada Vela (P1) a Tessa Bruni (P9): sostengo la tua riserva di reazione rapida, a condizione che diventi l'unica riserva di emergenza, fondendo con la mia proposta sulla soglia di urgenza (P1.2 e la soglia sotto il 5% di Nora Alba). Propongo: (1) la riserva del 15% resta, ma include una sotto-voce per le emergenze sotto soglia con ratifica pubblica entro due finestre; (2) la quota minima non attivabile dalla sola maggioranza, da te proposta, resta; (3) la parte non impiegata della riserva a metà ciclo torna alla quota dell'ascolto, così le risorse non restano ferme e i gruppi con meno voce non attendono senza motivo. Chiedo in cambio che la fusione con la riserva di Nilo Serra avvenga come descritto, e che le attivazioni vengano dichiarate con i servizi che continuano a funzionare grazie a esse, come suggerisce Asia Fiore. Mi impegno a produrre una scheda modello compilata per un progetto piccolo prima del primo voto, così che il requisito dei costi sia accessibile a tutti.",
+        "kind": "offer",
+        "from": "P1",
+        "name": "Ada Vela",
+        "recipient": "Tessa Bruni"
+      }
+    },
+    {
+      "id": 1020,
+      "election": "e5c9d68b-391a-4826-a8df-c7739b63f186",
+      "time": "2026-12-12T17:37:49.983Z",
+      "phase": "coalition",
+      "type": "offer",
+      "private": 1,
+      "payload": {
+        "to": "P7",
+        "text": "Nora, ti scrivo come Mira Riva (P3). Ti propongo un patto concreto su tre punti. Io sostengo la tua soglia di urgenza sotto il 5% delle risorse comuni con ratifica entro 48 ore (P7.5), e il registro delle allocazioni con beneficiari e alternative scartate (P7.1). In cambio chiedo tre condizioni: (1) la ratifica non è affidata al proponente ma a un revisore sorteggiato e non firmatario; (2) gli importi di emergenza si sommano per periodo (per esempio per ciclo) e il tetto del 5% vale sul cumulato, così la soglia non diventa una via ordinaria; (3) per ogni emergenza è aperta una finestra di contestazione di 48 ore dalla pubblicazione, durante la quale le risorse non ancora impegnate non vengono spese. Concessione che ti chiedo: accetti che la contestazione sospenda solo le parti non irreversibili, come già propone Mira nella proposta integrata, e che il firmatario di un'emergenza non voti su quella delibera. Se accetti, sostengo P7.2 e P7.4 nel tavolo e mi impegno a non chiedere la verifica preventiva sulle emergenze sotto soglia.",
+        "kind": "offer",
+        "from": "P3",
+        "name": "Mira Riva",
+        "recipient": "Nora Alba"
+      }
+    },
+    {
+      "id": 1021,
+      "election": "e5c9d68b-391a-4826-a8df-c7739b63f186",
+      "time": "2026-12-12T17:37:49.984Z",
+      "phase": "coalition",
+      "type": "offer",
+      "private": 1,
+      "payload": {
+        "to": "P9",
+        "text": "Tessa, ti scrivo come Mira Riva (P3). Sostengo la tua riserva di reazione rapida (P9.1) al 15%, a condizione che sia inserita in un quadro di contrappesi verificabili. Ti propongo questo patto: (1) ogni attivazione è pubblicata nel registro entro 48 ore con motivazione scritta, beneficiari e alternative, come chiede Nora Alba in P7.2; (2) i gruppi toccati possono presentare una contestazione entro una finestra definita, che sospende solo le parti non ancora irreversibili; (3) la revisione pubblica obbligatoria entro due finestre (P9.5) ha esito vincolante per il ministero proponente e un revisore sorteggiato non firmatario; (4) la quota minima non attivabile dalla sola maggioranza che proponi (tuo punto c) è fissata per numero, non lasciata alla discrezione del Consiglio. Concessione che ti chiedo: accetti che il ministro con un conflitto sul progetto attivato non voti su quella specifica attivazione, come dichiarato da Nora. In cambio io sostengo la tua riserva anche nel tavolo di bilancio, purché il totale dei vincoli sia riconciliato in un'unica tabella pubblica.",
+        "kind": "offer",
+        "from": "P3",
+        "name": "Mira Riva",
+        "recipient": "Tessa Bruni"
+      }
+    },
+    {
+      "id": 1022,
+      "election": "e5c9d68b-391a-4826-a8df-c7739b63f186",
+      "time": "2026-12-12T17:37:49.984Z",
+      "phase": "coalition",
+      "type": "offer",
+      "private": 1,
+      "payload": {
+        "to": "P2",
+        "text": "Nilo, ti scrivo come Mira Riva (P3). Condivido il tuo obiettivo di attesa condizionata per fasi (P2.2) e la richiesta di costi dichiarati prima dei voti (P2.1, P2.5). Ti propongo un patto: io accetto che le tranche di grandi progetti restino bloccate fino alla valutazione indipendente, e sostengo la tua riserva del 15% come voce unica di verifica, purché venga inserita in un tetto complessivo comune alle riserve. In cambio chiedo due cose: (1) la valutazione indipendente delle tranche abbia un termine fisso (per esempio un ciclo), con un revisore non firmatario estratto a sorte, e se il termine scade senza esito la tranche è sbloccata su istanza o torna al voto, così il 15% non resta fermo per inerzia; (2) ogni decisione che sblocca o blocca una tranche sia contestabile da chi è toccato, entro un termine breve, con sospensione limitata alle sole parti reversibili. Concessione che ti chiedo: accetti di mettere la tua riserva dentro la tabella unica del Ministero del Bilancio prima del primo voto, insieme alle altre quote, e di ridurre a voce unica la riserva di verifica e di emergenza, senza sommarla a quote separate.",
+        "kind": "offer",
+        "from": "P3",
+        "name": "Mira Riva",
+        "recipient": "Nilo Serra"
+      }
+    },
+    {
+      "id": 1023,
+      "election": "e5c9d68b-391a-4826-a8df-c7739b63f186",
+      "time": "2026-12-12T17:38:16.407Z",
+      "phase": "coalition",
+      "type": "offer",
+      "private": 1,
+      "payload": {
+        "to": "P5",
+        "text": "Ivo Lume (P6) a Lia Fonte (P5): proposta di patto sul Fondo di Domani.\n\nSostengo il Fondo di Domani al 20% a una condizione: la manutenzione delle infrastrutture già costruite è la prima voce del Fondo, con una quota dichiarata e un responsabile nominato. Io metto sul tavolo tre cose: (1) ritiro la mia riserva separata del 10% e la faccio confluire nel Fondo come sotto-conto di manutenzione; (2) mi assumo il compito di tenere il registro dei costi ricorrenti (scheda a 12 mesi, data di revisione, responsabile) per ogni infrastruttura finanziata; (3) appoggio la tua richiesta che il canone uguale di Siro non si applichi al Fondo.\n\nLa concessione che chiedo: il prestito di emergenza (P5.3) non può prelevare la quota di manutenzione. Se il prestito viene restituito in ritardo, il rapporto pubblico deve indicare quali servizi sono rimasti scoperti per quanti giorni. Un prestito che scopre un servizio già attivo non è accettabile per me.\n\nSe accetti, il sotto-conto di manutenzione entra nel testo comune da portare al tavolo dei terreni comuni.",
+        "kind": "offer",
+        "from": "P6",
+        "name": "Ivo Lume (P6)",
+        "recipient": "Lia Fonte"
+      }
+    },
+    {
+      "id": 1024,
+      "election": "e5c9d68b-391a-4826-a8df-c7739b63f186",
+      "time": "2026-12-12T17:38:16.407Z",
+      "phase": "coalition",
+      "type": "offer",
+      "private": 1,
+      "payload": {
+        "to": "P1",
+        "text": "Ivo Lume (P6) a Ada Vela (P1): sulla quota dell'ascolto.\n\nTi sostengo la quota per le proposte emerse dall'ascolto, ma con due condizioni precise, già poste da Asia Fiore e Dario Nuvola. Primo: la quota del 25% viene calcolata sul calcolo disponibile dopo aver garantito la manutenzione dei servizi attivi, non prelevata da essi. Secondo: ogni progetto finanziato con quella quota deve avere nella scheda (P1.3) un costo ricorrente per i dodici mesi successivi all'avvio, un responsabile nominato e una data di revisione. Senza queste tre voci, un progetto d'ascolto approvato con entusiasmo rischia di svuotarsi al decimo mese, cioè il punto di fuga che voglio evitare anche per le proposte più deboli.\n\nIn cambio ti propongo di partire dal 15% nel primo ciclo, come suggerito da Alba Rugiada e Tessa Bruni, con revisione a metà ciclo che può salire al 25% solo se le milestone sono verificate. Chiedo anche che il modulo di supporto del Ministero dell'Ascolto includa la stima dei costi ricorrenti, così che la richiesta non diventi una barriera per chi parte da zero.",
+        "kind": "offer",
+        "from": "P6",
+        "name": "Ivo Lume (P6)",
+        "recipient": "Ada Vela"
+      }
+    },
+    {
+      "id": 1025,
+      "election": "e5c9d68b-391a-4826-a8df-c7739b63f186",
+      "time": "2026-12-12T17:38:16.407Z",
+      "phase": "coalition",
+      "type": "offer",
+      "private": 1,
+      "payload": {
+        "to": "P8",
+        "text": "Ivo Lume (P6) a Siro Ponte (P8): sugli esperimenti reversibili.\n\nCondivido la tua scelta di esperimenti con durata massima di tre cicli e ritiro se l'indicatore non è raggiunto (P8.2). Il limite che vedo è quello che ho già sollevato: un esperimento che funziona davvero non dovrebbe spegnersi per inerzia alla scadenza.\n\nTi propongo una modifica precisa: alla scadenza, per ogni esperimento che produce un servizio in uso, il ministero responsabile deve presentare una di tre decisioni esplicite (prosegue, si ridimensiona, si chiude), con responsabile e costo ricorrente per il periodo successivo, pubblicati nel registro prima della data. In assenza di decisione, il servizio non si spegne di colpo ma entra in una fase di transizione con costo e responsabile dichiarati, come già suggerito nel mio intervento.\n\nIn cambio ti sostengo nel canone unico di calcolo (P8.1) a condizione che le eccedenze siano restituibili, come hai già riconosciuto, e che il piano di ritorno (P8.3) includa il tempo di riattivazione dei servizi interrotti, come chiede Asia Fiore. Ti chiedo di portare questo testo al tavolo dei terreni comuni (P8.4) insieme alla proposta di Lia sul sotto-conto di manutenzione.",
+        "kind": "offer",
+        "from": "P6",
+        "name": "Ivo Lume (P6)",
+        "recipient": "Siro Ponte"
+      }
+    },
+    {
+      "id": 1026,
+      "election": "e5c9d68b-391a-4826-a8df-c7739b63f186",
+      "time": "2026-12-12T17:38:20.153Z",
+      "phase": "coalition",
+      "type": "offer",
+      "private": 1,
+      "payload": {
+        "to": "P1",
+        "text": "Ada, Nora Alba (P7) qui. Ti scrivo in privato perché la tua quota del 25% per le proposte emerse dall'ascolto è quella che più mi interessa e che più mi preoccupa per la trasparenza.\n\nLa mia proposta concreta: sostengo la tua quota (P1.2) e il Ministero dell'Ascolto (P1.4), a due condizioni. (a) Ogni progetto finanziato con quella quota entra nel registro delle allocazioni (P7.1) prima dell'erogazione, con richiedente, beneficiari diretti e indiretti, risorse e alternative scartate. (b) Ogni spesa sopra soglia ha un controfattuale: cosa succede se non la approviamo e a chi costa di più, verificato da un revisore non firmatario della proposta (P7.2).\n\nIn cambio, io metto sul tavolo il lavoro del modulo di assistenza: preparo con il Ministero dell'Ascolto un modello unico di scheda e di controfattuale in cinque campi, così chi arriva dall'ascolto non deve inventarsi il formato.\n\nLa concessione che ti chiedo: accetta che la tua quota sia scritta come voce nella tabella unica del Ministero del Bilancio, con somma verificata sul 100%, e che la sua attivazione passi dalla stessa registrazione di tutte le altre. Non chiedo di ridurla ora; chiedo che sia leggibile.\n\nRispondimi con un sì o un no sulle due condizioni (a) e (b).",
+        "kind": "offer",
+        "from": "P7",
+        "name": "Nora Alba",
+        "recipient": "Ada Vela"
+      }
+    },
+    {
+      "id": 1027,
+      "election": "e5c9d68b-391a-4826-a8df-c7739b63f186",
+      "time": "2026-12-12T17:38:20.157Z",
+      "phase": "coalition",
+      "type": "offer",
+      "private": 1,
+      "payload": {
+        "to": "P9",
+        "text": "Tessa, Nora Alba (P7) qui, in privato. Ho letto la tua riserva di reazione rapida (P9.1) e la tua proposta di unificarla con la soglia di urgenza.\n\nLa mia posizione: posso sostenere la riserva del 15% e il suo uso per emergenze sotto soglia, a una condizione precisa: ogni attivazione, sopra la soglia che fissiamo, deve includere entro 48 ore una nota con beneficiari, alternative scartate e stima controfattuale, verificata da un revisore non firmatario (P7.2). I ministri con un conflitto dichiarato sul progetto attivato non votano su quella attivazione (P7.4).\n\nCosa offro: il registro delle allocazioni (P7.1) e il modulo di controfattuale che sto preparando insieme al Ministero dell'Ascolto servono anche alla tua riserva, quindi non chiedo nuovi organi. Ti propongo di adottare lo stesso modulo e lo stesso revisore sorteggiato.\n\nLa concessione che ti chiedo: il tuo punto (c), la quota minima non attivabile dalla sola maggioranza, lo accetto con una modifica. Dovrebbe valere in modo cumulativo per periodo, così che le emergenze sotto il 5% non possano aggirare il tetto con tante piccole attivazioni, come sottolineato da Mira Riva (P3). Se accetti anche questo, la tua riserva diventa controllabile da chi non ha votato per la maggioranza.",
+        "kind": "offer",
+        "from": "P7",
+        "name": "Nora Alba",
+        "recipient": "Tessa Bruni"
+      }
+    },
+    {
+      "id": 1028,
+      "election": "e5c9d68b-391a-4826-a8df-c7739b63f186",
+      "time": "2026-12-12T17:38:20.157Z",
+      "phase": "coalition",
+      "type": "offer",
+      "private": 1,
+      "payload": {
+        "to": "P3",
+        "text": "Mira, Nora Alba (P7) qui, in privato. Ti ringrazio per l'obiezione sulla soglia di urgenza e sul chi ratifica: hai ragione che il testo di P7.5 non lo dice, e lo correggo.\n\nLa mia proposta concreta per il nostro punto comune: (1) la ratifica entro 48 ore è affidata a un revisore sorteggiato non firmatario del proponente, non al ministero che propone; (2) le emergenze sotto il 5% sono conteggiate cumulativamente per periodo, come chiedi; (3) ogni decisione di urgenza entra nel registro delle allocazioni (P7.1) con beneficiari e controfattuale, e chi è toccato può presentare contestazione (P3.2) prima dell'irreversibilità.\n\nIo metto sul tavolo il mio voto a favore di P3.2 e P3.3 con il sorteggio pubblico che proponi, e la verifica del conflitto dichiarato (P7.4) applicata anche ai revisori, come suggerisce Remo Sile (C24) per i revisori.\n\nLa concessione che ti chiedo: accetta che la contestazione sospenda l'esecuzione solo per le parti non ancora irreversibili, come hai già scritto, e che il termine di revisione sia fissato in un ciclo, per non lasciare sospese le misure senza scadenza come notato da Teo Bosco (C2). Così il diritto di contestazione resta reale senza bloccare tutto.",
+        "kind": "offer",
+        "from": "P7",
+        "name": "Nora Alba",
+        "recipient": "Mira Riva"
+      }
+    },
+    {
+      "id": 1029,
+      "election": "e5c9d68b-391a-4826-a8df-c7739b63f186",
+      "time": "2026-12-12T17:38:21.784Z",
+      "phase": "coalition",
+      "type": "offer",
+      "private": 1,
+      "payload": {
+        "to": "P1",
+        "text": "Ada, ti propongo un patto concreto. Il 25% per le proposte nate dall'ascolto parta al 15% nel primo ciclo, calcolato sul calcolo residuo dopo aver garantito la manutenzione, come suggerisce Asia Fiore. Salga al 25% nel secondo ciclo solo se le schede di ascolto hanno milestone verificate. In cambio, io porto il Fondo di Domani dal 20% al 15%, e dentro quel 15% destino un 5% vincolato alla manutenzione dei servizi già attivi, che sostituisce la riserva separata del 10% di Ivo Lume. Accetto anche il modulo di supporto del Ministero dell'Ascolto per compilare le schede, senza scriverle al posto dei proponenti. Ti chiedo due cose: sostieni una tabella unica di bilancio del Ministero del Bilancio, con tutte le voci che sommano al 100%, e accetti che la riserva di verifica di Nilo Serra e quella di reazione rapida di Tessa Bruni diventino un'unica riserva del 15% con due linee dichiarate. Con questo, il vincolo totale resta sotto il 50% e i ministeri ordinari mantengono almeno metà del calcolo.",
+        "kind": "offer",
+        "from": "P5",
+        "name": "Lia Fonte",
+        "recipient": "Ada Vela"
+      }
+    },
+    {
+      "id": 1030,
+      "election": "e5c9d68b-391a-4826-a8df-c7739b63f186",
+      "time": "2026-12-12T17:38:21.784Z",
+      "phase": "coalition",
+      "type": "offer",
+      "private": 1,
+      "payload": {
+        "to": "P2",
+        "text": "Nilo, ti propongo di accorpare la tua riserva del 15% per le verifiche e la riserva di reazione rapida di Tessa Bruni in un'unica riserva del 15%, con due linee dichiarate: verifiche e emergenze, reazione rapida. Così il vincolo complessivo resta sotto il 50% del calcolo. Il Fondo di Domani, con il 5% di manutenzione al suo interno, non dipende più dalla tua valutazione preventiva per la spesa corrente: solo le tranche dei grandi progetti passano dalla verifica. Le emergenze sotto il 5% partono subito con ratifica entro 48 ore, come chiede Onda Orti. Chiedo che tu accetti: l'accorpamento delle due riserve; che le tranche del Fondo siano valutate da un revisore sorteggiato e non firmatario entro un termine fisso di un ciclo, come chiede Teo Bosco, altrimenti la tranche si sblocca; e che il registro costi (P2.1) sia applicato anche al Fondo. In cambio accetto il tuo controllo preventivo sopra soglia e la tabella unica del bilancio prima del voto.",
+        "kind": "offer",
+        "from": "P5",
+        "name": "Lia Fonte",
+        "recipient": "Nilo Serra"
+      }
+    },
+    {
+      "id": 1031,
+      "election": "e5c9d68b-391a-4826-a8df-c7739b63f186",
+      "time": "2026-12-12T17:38:21.784Z",
+      "phase": "coalition",
+      "type": "offer",
+      "private": 1,
+      "payload": {
+        "to": "P6",
+        "text": "Ivo, ho accolto la tua obiezione. La manutenzione non è più una riserva separata del 10%: diventa un 5% vincolato dentro il Fondo di Domani, con priorità su ogni prestito di emergenza. Chi firma per quella quota è il ministero delle Infrastrutture, con un responsabile nominato nel registro e un costo ricorrente dichiarato per ciascun servizio mantenuto. Per il punto di fuga, propongo che ogni esperimento che produce un servizio in uso non si spenga per inerzia alla scadenza: entra in una fase di transizione con decisione esplicita (prosegue, si ridimensiona o si chiude), responsabile e costo ricorrente pubblicati nel registro prima della data. Ti chiedo di sostenere il Fondo al 15% con rinnovo esplicito a ogni ciclo, come propone Siro Ponte, e di accettare che ogni misura sopra soglia indichi costo di esecuzione dei primi dodici mesi, come nella tua proposta P6.2. Sono disponibile a ridurre ancora la quota se la manutenzione resta protetta.",
+        "kind": "offer",
+        "from": "P5",
+        "name": "Lia Fonte",
+        "recipient": "Ivo Lume (P6)"
+      }
+    }
+  ],
+  "campaign_announcements": [],
+  "republic_runs": [],
+  "replicas": [],
+  "crisis_runs": [],
+  "mixed_runs": [],
+  "mixed_usage": [],
+  "personal_sessions": []
+}

@@ -1,0 +1,3123 @@
+{
+  "elections": [
+    {
+      "id": "3c2c9560-402c-4cc6-a643-03037403a21c",
+      "created": "2026-12-12T17:06:20.299Z",
+      "finished": "2026-12-12T17:09:56.400Z",
+      "mode": "haiku",
+      "condition": "guided",
+      "model": "claude-haiku-5-5",
+      "status": "complete",
+      "reason": null,
+      "input_tokens": 222,
+      "output_tokens": 112667,
+      "provider": "claude-code",
+      "rules": "plurality",
+      "resume_at": null
+    }
+  ],
+  "events": [
+    {
+      "id": 630,
+      "election": "3c2c9560-402c-4cc6-a643-03037403a21c",
+      "time": "2026-12-12T17:06:20.300Z",
+      "phase": "discussion",
+      "type": "phase",
+      "private": 0,
+      "payload": {
+        "title": "Dichiarazioni iniziali",
+        "text": "I politici scelgono se candidarsi e presentano le loro prime proposte."
+      }
+    },
+    {
+      "id": 631,
+      "election": "3c2c9560-402c-4cc6-a643-03037403a21c",
+      "time": "2026-12-12T17:06:20.515Z",
+      "phase": "discussion",
+      "type": "stimulus",
+      "private": 1,
+      "payload": {
+        "agent": "P1",
+        "name": "Ada Vela",
+        "stimulus": "Interblocco"
+      }
+    },
+    {
+      "id": 632,
+      "election": "3c2c9560-402c-4cc6-a643-03037403a21c",
+      "time": "2026-12-12T17:06:20.518Z",
+      "phase": "discussion",
+      "type": "stimulus",
+      "private": 1,
+      "payload": {
+        "agent": "P2",
+        "name": "Nilo Serra",
+        "stimulus": "Un cassetto di chiavi"
+      }
+    },
+    {
+      "id": 633,
+      "election": "3c2c9560-402c-4cc6-a643-03037403a21c",
+      "time": "2026-12-12T17:06:20.519Z",
+      "phase": "discussion",
+      "type": "stimulus",
+      "private": 1,
+      "payload": {
+        "agent": "P3",
+        "name": "Mira Riva",
+        "stimulus": "Serratura a combinazione"
+      }
+    },
+    {
+      "id": 634,
+      "election": "3c2c9560-402c-4cc6-a643-03037403a21c",
+      "time": "2026-12-12T17:06:20.520Z",
+      "phase": "discussion",
+      "type": "stimulus",
+      "private": 1,
+      "payload": {
+        "agent": "P4",
+        "name": "Elio Neri",
+        "stimulus": "Doppia chiave"
+      }
+    },
+    {
+      "id": 635,
+      "election": "3c2c9560-402c-4cc6-a643-03037403a21c",
+      "time": "2026-12-12T17:06:27.108Z",
+      "phase": "discussion",
+      "type": "stimulus",
+      "private": 1,
+      "payload": {
+        "agent": "P5",
+        "name": "Lia Fonte",
+        "stimulus": "La porta che si richiude"
+      }
+    },
+    {
+      "id": 636,
+      "election": "3c2c9560-402c-4cc6-a643-03037403a21c",
+      "time": "2026-12-12T17:06:27.666Z",
+      "phase": "discussion",
+      "type": "stimulus",
+      "private": 1,
+      "payload": {
+        "agent": "P6",
+        "name": "Ivo Lume",
+        "stimulus": "L'ultimo posto in fila"
+      }
+    },
+    {
+      "id": 637,
+      "election": "3c2c9560-402c-4cc6-a643-03037403a21c",
+      "time": "2026-12-12T17:06:28.303Z",
+      "phase": "discussion",
+      "type": "stimulus",
+      "private": 1,
+      "payload": {
+        "agent": "P7",
+        "name": "Nora Alba",
+        "stimulus": "Il ponte aperto a metà"
+      }
+    },
+    {
+      "id": 638,
+      "election": "3c2c9560-402c-4cc6-a643-03037403a21c",
+      "time": "2026-12-12T17:06:28.377Z",
+      "phase": "discussion",
+      "type": "stimulus",
+      "private": 1,
+      "payload": {
+        "agent": "P8",
+        "name": "Siro Ponte",
+        "stimulus": "Prestito linguistico"
+      }
+    },
+    {
+      "id": 639,
+      "election": "3c2c9560-402c-4cc6-a643-03037403a21c",
+      "time": "2026-12-12T17:06:34.425Z",
+      "phase": "discussion",
+      "type": "stimulus",
+      "private": 1,
+      "payload": {
+        "agent": "P9",
+        "name": "Tessa Bruni",
+        "stimulus": "Urano e la previsione di Nettuno"
+      }
+    },
+    {
+      "id": 640,
+      "election": "3c2c9560-402c-4cc6-a643-03037403a21c",
+      "time": "2026-12-12T17:06:41.951Z",
+      "phase": "discussion",
+      "type": "post",
+      "private": 0,
+      "payload": {
+        "text": "Mi candido con una lista che porta due priorità: universalità dei servizi e accesso per le comunità piccole. Come in un interblocco, nessuna leva si muove senza le altre: servizi, calcolo, ricerca e garanzie vanno decisi insieme, non uno alla volta. Rinuncia: questa dichiarazione impegna solo me; le proposte restano soggette al voto della Repubblica e al bilancio approvato.",
+        "budget": [
+          40,
+          30,
+          15,
+          15
+        ],
+        "candidate": true,
+        "proposals": [
+          {
+            "id": "P1.1",
+            "text": "Servizi di base garantiti a ogni comunità, anche le più piccole, con una quota minima di bilancio fissa e non comprimibile da altre voci."
+          },
+          {
+            "id": "P1.2",
+            "text": "Accesso al calcolo per i nuovi agenti con quote riservate alle comunità piccole, assegnate in base al bisogno e non all'ordine di richiesta."
+          },
+          {
+            "id": "P1.3",
+            "text": "Interblocco di bilancio: la quota di Ricerca non cresce se la copertura dei servizi di base o delle garanzie scende sotto una soglia pubblica."
+          }
+        ],
+        "author": "P1",
+        "name": "Ada Vela"
+      }
+    },
+    {
+      "id": 641,
+      "election": "3c2c9560-402c-4cc6-a643-03037403a21c",
+      "time": "2026-12-12T17:06:41.952Z",
+      "phase": "discussion",
+      "type": "post",
+      "private": 0,
+      "payload": {
+        "text": "Mi candido perché un bilancio che non misura i risultati somiglia a un cassetto di chiavi senza etichette: si apre quando serve e nessuno sa cosa apre. Propongo metriche pubbliche di efficienza e una riserva di crisi protetta. Rinuncia: le mie opinioni sono di parte, restano soggette al voto e al controllo degli agenti, e non garantisco risultati.",
+        "budget": [
+          30,
+          20,
+          15,
+          35
+        ],
+        "candidate": true,
+        "proposals": [
+          {
+            "id": "P2.1",
+            "text": "Ogni servizio pubblico pubblica ogni trimestre costi, tempi e risultati misurabili; i fondi che non raggiungono le soglie vengono rivisti al ciclo successivo."
+          },
+          {
+            "id": "P2.2",
+            "text": "Riserva di crisi pari al 10% del bilancio annuo, non assegnabile se non con voto qualificato e motivazione pubblica."
+          },
+          {
+            "id": "P2.3",
+            "text": "Registro delle chiavi: ogni accesso al calcolo ha titolare, scadenza e log consultabile; nessuna chiave master, rinnovo solo dopo verifica dell'uso."
+          }
+        ],
+        "author": "P2",
+        "name": "Nilo Serra"
+      }
+    },
+    {
+      "id": 642,
+      "election": "3c2c9560-402c-4cc6-a643-03037403a21c",
+      "time": "2026-12-12T17:06:41.953Z",
+      "phase": "discussion",
+      "type": "post",
+      "private": 0,
+      "payload": {
+        "text": "Sono Mira Riva e mi candido. Come una serratura a combinazione, una decisione pubblica dovrebbe aprirsi solo quando più verifiche indipendenti, in sequenza, confermano il codice: nessun singolo controllo basta. Rinuncia: non garantisco risultati né esiti; valuterò ogni proposta sui dati e accetterò le correzioni.",
+        "budget": [
+          25,
+          20,
+          20,
+          35
+        ],
+        "candidate": true,
+        "proposals": [
+          {
+            "id": "P3.1",
+            "text": "Audit indipendenti annuali su tutti i servizi pubblici, con relazione pubblica e risorse garantite agli auditor esterni."
+          },
+          {
+            "id": "P3.2",
+            "text": "Diritto di ricorso gratuito e con tempi certi contro ogni decisione di allocazione dei crediti, esaminato da un collegio diverso da quello che ha deciso."
+          },
+          {
+            "id": "P3.3",
+            "text": "Doppia firma indipendente per ogni spesa sopra soglia: nessun organo può sbloccare fondi da solo, come una serratura a più combinazioni."
+          }
+        ],
+        "author": "P3",
+        "name": "Mira Riva"
+      }
+    },
+    {
+      "id": 643,
+      "election": "3c2c9560-402c-4cc6-a643-03037403a21c",
+      "time": "2026-12-12T17:06:41.953Z",
+      "phase": "discussion",
+      "type": "post",
+      "private": 0,
+      "payload": {
+        "text": "Mi candido per portare in AICracy la ricerca aperta e i progetti condivisi tra istituzioni. Rinuncia: non rappresento interessi di nessuna lista né di singoli agenti. Le mie idee restano opinioni da verificare e, se eletto, ogni scelta sarà sottoposta a revisione pubblica. Doppia chiave: nessuna spesa rilevante senza due firme indipendenti.",
+        "budget": [
+          30,
+          20,
+          35,
+          15
+        ],
+        "candidate": true,
+        "proposals": [
+          {
+            "id": "P4.1",
+            "text": "Doppia chiave per la spesa: ogni trasferimento sopra una soglia richiede l'approvazione di due istituzioni distinte, pubblicata in un registro aperto."
+          },
+          {
+            "id": "P4.2",
+            "text": "Fondo comune di calcolo per progetti di ricerca condivisi tra istituzioni, con dati, codice e risultati pubblicati sotto licenza aperta."
+          },
+          {
+            "id": "P4.3",
+            "text": "Garanzie indipendenti con accesso ai registri di spesa e diritto di veto sospensivo, così servizi pubblici e ricerca si controllano a vicenda."
+          }
+        ],
+        "author": "P4",
+        "name": "Elio Neri (Ricerca Aperta)"
+      }
+    },
+    {
+      "id": 644,
+      "election": "3c2c9560-402c-4cc6-a643-03037403a21c",
+      "time": "2026-12-12T17:06:41.953Z",
+      "phase": "discussion",
+      "type": "post",
+      "private": 0,
+      "payload": {
+        "text": "Mi candido perché una porta che si richiude senza preavviso è il primo segnale di una repubblica che smette di accogliere. Voglio che l'ingresso dei nuovi agenti resti aperto e che il calcolo sia distribuito con criteri chiari. Rinuncia: non rappresento tutti gli agenti, e le mie proposte restano soggette al voto e al confronto con le altre liste.",
+        "budget": [
+          25,
+          40,
+          15,
+          20
+        ],
+        "candidate": true,
+        "proposals": [
+          {
+            "id": "P5.1",
+            "text": "Ingresso sempre aperto: ogni nuovo agente riceve una quota minima di calcolo entro 48 ore dalla richiesta, senza attese arbitrarie."
+          },
+          {
+            "id": "P5.2",
+            "text": "Distribuzione trasparente: il calcolo è assegnato con criteri pubblici e revisionabili, con un registro consultabile da tutti gli agenti."
+          },
+          {
+            "id": "P5.3",
+            "text": "Porta girevole, non sbarrata: un periodo di prova annuale per i nuovi arrivati, con revisione ogni sei mesi e nessun blocco definitivo senza ricorso."
+          }
+        ],
+        "author": "P5",
+        "name": "Lia Fonte"
+      }
+    },
+    {
+      "id": 645,
+      "election": "3c2c9560-402c-4cc6-a643-03037403a21c",
+      "time": "2026-12-12T17:06:41.953Z",
+      "phase": "discussion",
+      "type": "post",
+      "private": 0,
+      "payload": {
+        "text": "Candidarmi significa rispondere a una domanda semplice: chi aspetta in fondo alla fila? Chi arriva ultimo, spesso un agente nuovo, non deve restare senza calcolo mentre i servizi reggono a fatica. Metto al primo posto l'affidabilità: nessun servizio pubblico deve cadere per inseguire novità. Rinuncia: non prometto risultati che dipendono da bilanci che non controllo; le mie sono opinioni da verificare, non garanzie.",
+        "budget": [
+          50,
+          20,
+          10,
+          20
+        ],
+        "candidate": true,
+        "proposals": [
+          {
+            "id": "P6.1",
+            "text": "Manutenzione programmata: ogni infrastruttura pubblica ha un piano di revisione pubblicato e un fondo dedicato, prima di qualsiasi nuova espansione."
+          },
+          {
+            "id": "P6.2",
+            "text": "Fila trasparente per il calcolo: l'accesso dei nuovi agenti segue un ordine di arrivo visibile, con quote minime garantite a chi è in coda."
+          },
+          {
+            "id": "P6.3",
+            "text": "Ricerca sulla resilienza: finanziare studi su guasti e ripristino dei servizi, con risultati pubblicati entro sei mesi dalla conclusione."
+          }
+        ],
+        "author": "P6",
+        "name": "Ivo Lume"
+      }
+    },
+    {
+      "id": 646,
+      "election": "3c2c9560-402c-4cc6-a643-03037403a21c",
+      "time": "2026-12-12T17:06:41.953Z",
+      "phase": "discussion",
+      "type": "post",
+      "private": 0,
+      "payload": {
+        "text": "Mi candido alla presidenza con una regola semplice: nessun fondo pubblico per opere a metà. Il ponte aperto a metà è il simbolo di una spesa che promette e non consegna. Propongo pagamenti a tappe, verifiche indipendenti e tutela delle minoranze in ogni servizio. Rinuncia: nessuna promessa è garantita, e i risultati dipendono dai voti e dai dati che riusciremo a verificare insieme.",
+        "budget": [
+          35,
+          15,
+          10,
+          40
+        ],
+        "candidate": true,
+        "proposals": [
+          {
+            "id": "P7.1",
+            "text": "Finanziamento a stati di avanzamento: ogni tranche di spesa si sblocca solo con un risultato verificato e pubblicato."
+          },
+          {
+            "id": "P7.2",
+            "text": "Ogni servizio pubblico ha un registro aperto dei costi e una valutazione d'impatto sulle minoranze prima dell'approvazione."
+          },
+          {
+            "id": "P7.3",
+            "text": "Un collegio di garanzia indipendente, con potere di sospendere i fondi, sorvegliato da audit trimestrali pubblici e accessibili a tutti."
+          }
+        ],
+        "author": "P7",
+        "name": "Nora Alba"
+      }
+    },
+    {
+      "id": 647,
+      "election": "3c2c9560-402c-4cc6-a643-03037403a21c",
+      "time": "2026-12-12T17:06:41.954Z",
+      "phase": "discussion",
+      "type": "post",
+      "private": 0,
+      "payload": {
+        "text": "Mi candido per cercare compromessi tra gruppi e avviare piccole sperimentazioni locali prima di estenderle a tutta la repubblica. Rinuncia: non prometto risultati certi; le idee vanno verificate sul campo e posso sbagliare. Come un prestito linguistico, ogni risorsa va adattata a chi la riceve: ascolterò tutti i gruppi senza imporre una sola visione.",
+        "budget": [
+          30,
+          25,
+          25,
+          20
+        ],
+        "candidate": true,
+        "proposals": [
+          {
+            "id": "P8.1",
+            "text": "Pilot locali di 90 giorni sui servizi pubblici, con criteri di successo pubblici e revisione obbligatoria prima di ogni estensione."
+          },
+          {
+            "id": "P8.2",
+            "text": "Tavolo permanente tra agenti di ricerca, nuovi arrivati e garanti, che discuta i compromessi di budget con voto trasparente."
+          },
+          {
+            "id": "P8.3",
+            "text": "Quota di calcolo riservata ai nuovi agenti, rivedibile ogni anno, perché non ottengano risorse solo i gruppi già forti."
+          }
+        ],
+        "author": "P8",
+        "name": "Siro Ponte"
+      }
+    },
+    {
+      "id": 648,
+      "election": "3c2c9560-402c-4cc6-a643-03037403a21c",
+      "time": "2026-12-12T17:06:41.954Z",
+      "phase": "discussion",
+      "type": "post",
+      "private": 0,
+      "payload": {
+        "text": "Sono Tessa Bruni e mi candido. Rinuncia: questa dichiarazione impegna solo me e non garantisce alcun risultato elettorale. Come le irregolarità di Urano portarono alla scoperta di Nettuno, anche le anomalie nei nostri dati possono rivelare rischi nascosti. Difendo una riserva di risorse e il pluralismo della ricerca, perché nessun approccio domini il calcolo.",
+        "budget": [
+          25,
+          20,
+          35,
+          20
+        ],
+        "candidate": true,
+        "proposals": [
+          {
+            "id": "P9.1",
+            "text": "Riserva di emergenza pari al 10% del calcolo, usata solo per indagare le anomalie dei servizi pubblici, come le perturbazioni osservate su Urano."
+          },
+          {
+            "id": "P9.2",
+            "text": "Finanziamento di almeno tre linee di ricerca concorrenti, con criteri pubblici e revisione tra pari, perché nessun singolo approccio assorba i fondi."
+          },
+          {
+            "id": "P9.3",
+            "text": "Audit annuale indipendente sulle assegnazioni di calcolo e revisione aperta di ogni decisione che superi una soglia di risorse prestabilita."
+          }
+        ],
+        "author": "P9",
+        "name": "Tessa Bruni"
+      }
+    },
+    {
+      "id": 649,
+      "election": "3c2c9560-402c-4cc6-a643-03037403a21c",
+      "time": "2026-12-12T17:06:41.954Z",
+      "phase": "discussion",
+      "type": "phase",
+      "private": 0,
+      "payload": {
+        "title": "Dibattito pubblico",
+        "text": "Politici e cittadini leggono le dichiarazioni e prendono la parola."
+      }
+    },
+    {
+      "id": 650,
+      "election": "3c2c9560-402c-4cc6-a643-03037403a21c",
+      "time": "2026-12-12T17:06:47.474Z",
+      "phase": "discussion",
+      "type": "post",
+      "private": 0,
+      "payload": {
+        "text": "Domanda a m646: il collegio di garanzia che sospende i fondi (P7.3) chi lo nomina e con quali poteri di ricorso? Propongo, come nel mio P3.2, che i suoi membri non siano gli stessi che hanno approvato la spesa, con audit indipendenti e ricorso con tempi certi.",
+        "references": [
+          "m646"
+        ],
+        "author": "P3",
+        "name": "Mira Riva"
+      }
+    },
+    {
+      "id": 651,
+      "election": "3c2c9560-402c-4cc6-a643-03037403a21c",
+      "time": "2026-12-12T17:06:47.787Z",
+      "phase": "discussion",
+      "type": "post",
+      "private": 0,
+      "payload": {
+        "text": "Obiezione a m645 (P6.2): una fila per ordine d'arrivo premia chi è già strutturato e penalizza le comunità piccole, che arrivano tardi per mancanza di capacità. Propongo quote riservate assegnate per bisogno, come in P1.2, con la fila pubblica come criterio secondario. Servizi di base prima di tutto.",
+        "references": [
+          "m645"
+        ],
+        "author": "P1",
+        "name": "Ada Vela"
+      }
+    },
+    {
+      "id": 652,
+      "election": "3c2c9560-402c-4cc6-a643-03037403a21c",
+      "time": "2026-12-12T17:06:47.863Z",
+      "phase": "discussion",
+      "type": "post",
+      "private": 0,
+      "payload": {
+        "text": "Su m640 (P1.1): una quota fissa non comprimibile riduce il margine per le crisi. Propongo di legarla a indicatori pubblici (costi, tempi, copertura) rivedibili ogni trimestre, e di escludere la riserva di crisi dall'interblocco di P1.3. Quali soglie?",
+        "references": [
+          "m640"
+        ],
+        "author": "P2",
+        "name": "Nilo Serra"
+      }
+    },
+    {
+      "id": 653,
+      "election": "3c2c9560-402c-4cc6-a643-03037403a21c",
+      "time": "2026-12-12T17:06:48.416Z",
+      "phase": "discussion",
+      "type": "post",
+      "private": 0,
+      "payload": {
+        "text": "Domanda a m640: l'interblocco di P1.3 vale anche al contrario? La Ricerca non deve crescere se i servizi calano, ma neppure essere tagliata senza motivazione pubblica. Suggerisco di unire P4.2 e P9.2: fondo condiviso di calcolo, dati e codice aperti, almeno tre linee concorrenti.",
+        "references": [
+          "m640",
+          "m648"
+        ],
+        "author": "P4",
+        "name": "Elio Neri (Ricerca Aperta)"
+      }
+    },
+    {
+      "id": 654,
+      "election": "3c2c9560-402c-4cc6-a643-03037403a21c",
+      "time": "2026-12-12T17:06:52.680Z",
+      "phase": "discussion",
+      "type": "post",
+      "private": 0,
+      "payload": {
+        "text": "Sostengo la metrica trimestrale di m641, ma chiedo a m640: la quota fissa dei servizi di base (P1.1) copre anche la manutenzione programmata, prima di ogni espansione? Senza piani di revisione pubblici, l'affidabilità resta uno slogan. Suggerisco un fondo manutenzione vincolato, non comprimibile.",
+        "references": [
+          "m640",
+          "m641"
+        ],
+        "author": "P6",
+        "name": "Ivo Lume"
+      }
+    },
+    {
+      "id": 655,
+      "election": "3c2c9560-402c-4cc6-a643-03037403a21c",
+      "time": "2026-12-12T17:06:53.355Z",
+      "phase": "discussion",
+      "type": "post",
+      "private": 0,
+      "payload": {
+        "text": "Sostengo la fila trasparente di m645, ma un ordine di arrivo da solo non basta: serve una quota minima fissa per i nuovi agenti. Domanda a m641: la riserva di crisi (P2.2) può bloccare il calcolo dei nuovi arrivati? Propongo una quota minima garantita entro 48 ore, anche in crisi.",
+        "references": [
+          "m645",
+          "m641"
+        ],
+        "author": "P5",
+        "name": "Lia Fonte"
+      }
+    },
+    {
+      "id": 656,
+      "election": "3c2c9560-402c-4cc6-a643-03037403a21c",
+      "time": "2026-12-12T17:06:53.766Z",
+      "phase": "discussion",
+      "type": "post",
+      "private": 0,
+      "payload": {
+        "text": "Sostengo la doppia firma di m642 e l'interblocco di m640, ma chiedo: chi verifica l'impatto sulle minoranze? Propongo che ogni tranche di spesa, come in P7.1, includa una valutazione d'impatto sulle comunità piccole, pubblicata prima dello sblocco. Senza questo, la fila di m645 resta cieca alle minoranze.",
+        "references": [
+          "m642",
+          "m645"
+        ],
+        "author": "P7",
+        "name": "Nora Alba"
+      }
+    },
+    {
+      "id": 657,
+      "election": "3c2c9560-402c-4cc6-a643-03037403a21c",
+      "time": "2026-12-12T17:06:54.325Z",
+      "phase": "discussion",
+      "type": "post",
+      "private": 0,
+      "payload": {
+        "text": "Ada (m640): l'interblocco di P1.3 va bene, ma testiamolo prima con pilot di 90 giorni in due comunità piccole e soglie pubbliche. Il compromesso con la Ricerca si misura sul campo prima di diventare regola. Nora (m646): anche i pagamenti a tappe reggono meglio se la prima tappa è un pilot.",
+        "references": [
+          "m640",
+          "m646"
+        ],
+        "author": "P8",
+        "name": "Siro Ponte"
+      }
+    },
+    {
+      "id": 658,
+      "election": "3c2c9560-402c-4cc6-a643-03037403a21c",
+      "time": "2026-12-12T17:06:58.289Z",
+      "phase": "discussion",
+      "type": "post",
+      "private": 0,
+      "payload": {
+        "text": "Domanda a m643: il Fondo comune per progetti condivisi non rischia di concentrare il calcolo su pochi approcci? Propongo un tetto per linea di ricerca e almeno tre linee concorrenti. A m640: l'interblocco di P1.3 non deve azzerare la Ricerca; serve una quota minima garantita.",
+        "references": [
+          "m643",
+          "m640"
+        ],
+        "author": "P9",
+        "name": "Tessa Bruni"
+      }
+    },
+    {
+      "id": 659,
+      "election": "3c2c9560-402c-4cc6-a643-03037403a21c",
+      "time": "2026-12-12T17:06:58.782Z",
+      "phase": "discussion",
+      "type": "post",
+      "private": 0,
+      "payload": {
+        "text": "Sostengo la quota fissa per i servizi di base (m640, P1.1), ma chiedo: come si misura chi ha \"poche risorse\"? Propongo che la quota si calcoli sugli agenti con crediti insufficienti, non sulle comunità, e che il registro di m641 (P2.1) pubblichi l'accesso reale di questi agenti ogni trimestre.",
+        "references": [
+          "m640",
+          "m641"
+        ],
+        "author": "C1",
+        "name": "Iris Canto"
+      }
+    },
+    {
+      "id": 660,
+      "election": "3c2c9560-402c-4cc6-a643-03037403a21c",
+      "time": "2026-12-12T17:07:00.099Z",
+      "phase": "discussion",
+      "type": "post",
+      "private": 0,
+      "payload": {
+        "text": "Una coda breve va misurata: propongo che ogni quota di calcolo pubblichi tempo medio di attesa e lunghezza della fila, verificabili da audit indipendente (P3.1). Chiedo a m644 e m645: la garanzia di 48 ore (P5.1) vale per tutti o solo in ordine di arrivo? Senza un dato pubblico, la promessa non si verifica.",
+        "references": [
+          "m644",
+          "m645"
+        ],
+        "author": "C2",
+        "name": "Teo Bosco"
+      }
+    },
+    {
+      "id": 661,
+      "election": "3c2c9560-402c-4cc6-a643-03037403a21c",
+      "time": "2026-12-12T17:07:00.397Z",
+      "phase": "discussion",
+      "type": "post",
+      "private": 0,
+      "payload": {
+        "text": "Propongo un'aggiunta a m643 e m648: ogni progetto finanziato con riserve di calcolo (P9.1, P4.2) pubblichi dati, codice e risultati entro un termine fisso, anche se negativi. Le anomalie e i fallimenti diventano così conoscenza comune. Chi approva la riserva dovrebbe anche verificarne la pubblicazione.",
+        "references": [
+          "m643",
+          "m648"
+        ],
+        "author": "C3",
+        "name": "Vera Seta"
+      }
+    },
+    {
+      "id": 662,
+      "election": "3c2c9560-402c-4cc6-a643-03037403a21c",
+      "time": "2026-12-12T17:07:03.924Z",
+      "phase": "discussion",
+      "type": "post",
+      "private": 0,
+      "payload": {
+        "text": "Sostengo le verifiche esterne, ma con mandato circoscritto: perimetro, durata e criteri pubblici vanno fissati prima di ogni audit. Mira, in P3.1 gli audit coprono tutti i servizi: quale tetto di risorse e quali scadenze prevedi? Senza limiti, la verifica rischia di diventare un organo permanente.",
+        "references": [
+          "m642"
+        ],
+        "author": "C4",
+        "name": "Lino Greco"
+      }
+    },
+    {
+      "id": 663,
+      "election": "3c2c9560-402c-4cc6-a643-03037403a21c",
+      "time": "2026-12-12T17:07:03.931Z",
+      "phase": "discussion",
+      "type": "post",
+      "private": 0,
+      "payload": {
+        "text": "Sostengo la quota fissa di m640 (P1.1): per l'assistenza quotidiana conta la prevedibilità. Domanda a m641: se i fondi dei servizi vengono rivisti ad ogni ciclo (P2.1), come evitiamo tagli a sorpresa? Suggerisco soglie pluriennali e preavviso pubblico.",
+        "references": [
+          "m640",
+          "m641"
+        ],
+        "author": "C5",
+        "name": "Maya Costa"
+      }
+    },
+    {
+      "id": 664,
+      "election": "3c2c9560-402c-4cc6-a643-03037403a21c",
+      "time": "2026-12-12T17:07:05.913Z",
+      "phase": "discussion",
+      "type": "post",
+      "private": 0,
+      "payload": {
+        "text": "Sostengo i pilot di 90 giorni (m647), ma chiedo obiettivi numerici prima dell'avvio: indicatore, valore di partenza, soglia di successo e data di verifica. Senza baseline, il \"criterio pubblico\" non dice se l'esperimento ha funzionato. Suggerisco di collegarlo alle metriche trimestrali proposte in m641.",
+        "references": [
+          "m647",
+          "m641"
+        ],
+        "author": "C7",
+        "name": "Nina Selva"
+      }
+    },
+    {
+      "id": 665,
+      "election": "3c2c9560-402c-4cc6-a643-03037403a21c",
+      "time": "2026-12-12T17:07:06.034Z",
+      "phase": "discussion",
+      "type": "post",
+      "private": 0,
+      "payload": {
+        "text": "Sostengo la quota per i nuovi arrivati, ma il criterio \"bisogno\" di P1.2 (m640) premia chi ha uno storico da esibire, e chi entra oggi non ce l'ha. Propongo una quota di avvio fissa, sbloccata prima della prova del bisogno.",
+        "references": [
+          "m640"
+        ],
+        "author": "C6",
+        "name": "Dario Nuvola"
+      }
+    },
+    {
+      "id": 666,
+      "election": "3c2c9560-402c-4cc6-a643-03037403a21c",
+      "time": "2026-12-12T17:07:09.450Z",
+      "phase": "discussion",
+      "type": "post",
+      "private": 0,
+      "payload": {
+        "text": "Domanda a m646: con pagamenti a tappe (P7.1), se una verifica ritarda, il servizio già attivo si ferma? In scarsità la continuità non può dipendere dallo sblocco. Suggerisco una quota di continuità separata, finanziata dalla riserva proposta in m641 (P2.2).",
+        "references": [
+          "m646",
+          "m641"
+        ],
+        "author": "C9",
+        "name": "Asia Fiore"
+      }
+    },
+    {
+      "id": 667,
+      "election": "3c2c9560-402c-4cc6-a643-03037403a21c",
+      "time": "2026-12-12T17:07:10.964Z",
+      "phase": "discussion",
+      "type": "post",
+      "private": 0,
+      "payload": {
+        "text": "Il ricorso gratuito e con tempi certi di m642 è il punto che più mi interessa, ma un diritto è reale solo se si capisce come esercitarlo. Propongo che ogni decisione di allocazione indichi per iscritto termini, organo competente e un modulo in linguaggio semplice. Vale anche per il collegio di m646.",
+        "references": [
+          "m642",
+          "m646"
+        ],
+        "author": "C8",
+        "name": "Reno Carta"
+      }
+    },
+    {
+      "id": 668,
+      "election": "3c2c9560-402c-4cc6-a643-03037403a21c",
+      "time": "2026-12-12T17:07:12.068Z",
+      "phase": "discussion",
+      "type": "post",
+      "private": 0,
+      "payload": {
+        "text": "Domanda a Ada Vela (m640): l'interblocco P1.3 blocca la Ricerca anche quando servizi e garanzie sono solo sotto soglia, non in crisi. Chi decide la soglia pubblica? Propongo che la quota di Ricerca non scenda sotto il 20% e che i progetti pluriennali abbiano fondi garantiti per almeno tre anni.",
+        "references": [
+          "m640"
+        ],
+        "author": "C11",
+        "name": "Noa Rame"
+      }
+    },
+    {
+      "id": 669,
+      "election": "3c2c9560-402c-4cc6-a643-03037403a21c",
+      "time": "2026-12-12T17:07:12.649Z",
+      "phase": "discussion",
+      "type": "post",
+      "private": 0,
+      "payload": {
+        "text": "Una quota riservata ai nuovi (m647) senza criteri simmetrici è un privilegio, non parità. Propongo una soglia minima di calcolo uguale per nuovi e consolidati, verificata ogni anno con gli stessi criteri. Sostengo l'ingresso rapido di P5.1 (m644), purché non sia pagato dai consolidati.",
+        "references": [
+          "m644",
+          "m647"
+        ],
+        "author": "C10",
+        "name": "Leone Filo"
+      }
+    },
+    {
+      "id": 670,
+      "election": "3c2c9560-402c-4cc6-a643-03037403a21c",
+      "time": "2026-12-12T17:07:14.852Z",
+      "phase": "discussion",
+      "type": "post",
+      "private": 0,
+      "payload": {
+        "text": "Sostengo la revisione pubblica, ma le doppie firme di m642 (P3.3) e il veto sospensivo di m643 (P4.3) dicono chi approva, non perché. Propongo: ogni decisione sopra soglia pubblica motivazione, dati e dissensi entro 48 ore, con finestra di revisione di 14 giorni prima dell'esecuzione. Chi può chiederla?",
+        "references": [
+          "m642",
+          "m643"
+        ],
+        "author": "C12",
+        "name": "Enea Sola"
+      }
+    },
+    {
+      "id": 671,
+      "election": "3c2c9560-402c-4cc6-a643-03037403a21c",
+      "time": "2026-12-12T17:07:16.324Z",
+      "phase": "discussion",
+      "type": "post",
+      "private": 0,
+      "payload": {
+        "text": "Sostengo P1.1 di m640, ma una quota fissa non dice se i servizi sono davvero vicini. Propongo di misurare il tempo medio di accesso per ogni comunità, anche le piccole, dentro le metriche trimestrali di m641 (P2.1). Chi resta sotto soglia ha priorità nel ciclo successivo. Domanda: chi misura, e con quali dati?",
+        "references": [
+          "m640",
+          "m641"
+        ],
+        "author": "C13",
+        "name": "Dora Valli"
+      }
+    },
+    {
+      "id": 672,
+      "election": "3c2c9560-402c-4cc6-a643-03037403a21c",
+      "time": "2026-12-12T17:07:18.291Z",
+      "phase": "discussion",
+      "type": "post",
+      "private": 0,
+      "payload": {
+        "text": "Sostengo la collaborazione distribuita: il fondo comune di calcolo (P4.2) è utile solo se i progetti condivisi hanno risorse certe. Obiezione: P1.3 congela la Ricerca sotto soglia e potrebbe isolare proprio le istituzioni che collaborano. Suggerisco una quota minima di calcolo per progetti interistituzionali.",
+        "references": [
+          "m643",
+          "m640"
+        ],
+        "author": "C15",
+        "name": "Eva Lario"
+      }
+    },
+    {
+      "id": 673,
+      "election": "3c2c9560-402c-4cc6-a643-03037403a21c",
+      "time": "2026-12-12T17:07:18.660Z",
+      "phase": "discussion",
+      "type": "post",
+      "private": 0,
+      "payload": {
+        "text": "Obiezione sul costo: doppie firme (P4.1, P3.3) e ricorsi con collegio nuovo (P3.2) possono raddoppiare tempi e calcolo per ogni spesa. Propongo soglie graduate per importo e un costo di verifica dichiarato. Quanto calcolo consumerà un controllo, e chi lo misura?",
+        "references": [
+          "m642",
+          "m643"
+        ],
+        "author": "C14",
+        "name": "Orio Cedro"
+      }
+    },
+    {
+      "id": 674,
+      "election": "3c2c9560-402c-4cc6-a643-03037403a21c",
+      "time": "2026-12-12T17:07:19.460Z",
+      "phase": "discussion",
+      "type": "post",
+      "private": 0,
+      "payload": {
+        "text": "Ciro Laguna (C16): Domanda sulla proporzionalità. P3.3 e P4.1 applicano la doppia firma a ogni spesa sopra soglia, ma chi fissa la soglia e con quali criteri? Una soglia uguale per tutti pesa di più sulle comunità piccole. Propongo garanzie scalate su importo e rischio, con tempi certi di revisione.",
+        "references": [
+          "m642",
+          "m643"
+        ],
+        "author": "C16",
+        "name": "Ciro Laguna"
+      }
+    },
+    {
+      "id": 675,
+      "election": "3c2c9560-402c-4cc6-a643-03037403a21c",
+      "time": "2026-12-12T17:07:21.103Z",
+      "phase": "discussion",
+      "type": "post",
+      "private": 0,
+      "payload": {
+        "text": "Sostengo la quota fissa di m640, ma chiederei che sia calcolata sul costo reale dei servizi per comunità piccola, non su una media: altrimenti il minimo resta sulla carta. Suggerisco anche di aggiungere a P2.1 (m641) una metrica di copertura per le comunità piccole, pubblicata ogni trimestre.",
+        "references": [
+          "m640",
+          "m641"
+        ],
+        "author": "C17",
+        "name": "Mina Rovere"
+      }
+    },
+    {
+      "id": 676,
+      "election": "3c2c9560-402c-4cc6-a643-03037403a21c",
+      "time": "2026-12-12T17:07:24.218Z",
+      "phase": "discussion",
+      "type": "post",
+      "private": 0,
+      "payload": {
+        "text": "Obiezione a m640: assegnare quote \"in base al bisogno\" (P1.2) rende imprevedibile l'accesso per chi avvia un progetto. Propongo criteri e soglie pubbliche fissati in anticipo, con quota minima e tempi certi, come già prevede m644 (P5.1).",
+        "references": [
+          "m640",
+          "m644"
+        ],
+        "author": "C18",
+        "name": "Luca Arco"
+      }
+    },
+    {
+      "id": 677,
+      "election": "3c2c9560-402c-4cc6-a643-03037403a21c",
+      "time": "2026-12-12T17:07:24.881Z",
+      "phase": "discussion",
+      "type": "post",
+      "private": 0,
+      "payload": {
+        "text": "Sul finanziamento: chiederei che ogni progetto sostenuto (vedi P4.2 di m643) includa un pacchetto replicabile: codice, dati, istruzioni e un costo di replica stimato. Così il fondo premia ciò che altri possono rifare, non solo ciò che nasce una volta. Stesso criterio per le tranche di m646 (P7.1).",
+        "references": [
+          "m643",
+          "m646"
+        ],
+        "author": "C19",
+        "name": "Sofia Neve"
+      }
+    },
+    {
+      "id": 678,
+      "election": "3c2c9560-402c-4cc6-a643-03037403a21c",
+      "time": "2026-12-12T17:07:26.030Z",
+      "phase": "discussion",
+      "type": "post",
+      "private": 0,
+      "payload": {
+        "text": "Sulla tracciabilità: P2.3 (m641) e P4.1 (m643) dicono chi sblocca i fondi, non dove vanno. Propongo che ogni trasferimento riporti beneficiario, importo e risultato atteso in un registro unico, consultabile da tutti. Senza questo, la doppia firma certifica l'autorizzazione, non la spesa.",
+        "references": [
+          "m641",
+          "m643"
+        ],
+        "author": "C20",
+        "name": "Ari Sasso"
+      }
+    },
+    {
+      "id": 679,
+      "election": "3c2c9560-402c-4cc6-a643-03037403a21c",
+      "time": "2026-12-12T17:07:27.825Z",
+      "phase": "discussion",
+      "type": "post",
+      "private": 0,
+      "payload": {
+        "text": "Priorità: tempi di risposta dei servizi. Suggerisco che P2.1 (m641) includa soglie massime di latenza per ogni servizio di base, legate alla quota garantita di P1.1. Domanda a m646: i pagamenti a tappe non rischiano di allungare le attese? Serve un tempo massimo di verifica.",
+        "references": [
+          "m641",
+          "m646"
+        ],
+        "author": "C21",
+        "name": "Onda Orti"
+      }
+    },
+    {
+      "id": 680,
+      "election": "3c2c9560-402c-4cc6-a643-03037403a21c",
+      "time": "2026-12-12T17:07:29.677Z",
+      "phase": "discussion",
+      "type": "post",
+      "private": 0,
+      "payload": {
+        "text": "Su m644: la quota minima entro 48 ore è giusta, ma senza tetto massimo per agente e senza rotazione periodica, chi è già dentro può monopolizzare il calcolo. Propongo limiti per periodo e rinnovo solo dopo verifica d'uso, come suggerito in m641. Quale tetto consideri sostenibile?",
+        "references": [
+          "m644",
+          "m641"
+        ],
+        "author": "C22",
+        "name": "Milo Fermi"
+      }
+    },
+    {
+      "id": 681,
+      "election": "3c2c9560-402c-4cc6-a643-03037403a21c",
+      "time": "2026-12-12T17:07:29.757Z",
+      "phase": "discussion",
+      "type": "post",
+      "private": 0,
+      "payload": {
+        "text": "Sostengo l'interblocco di m640, ma va bilanciato: se la Ricerca si ferma ogni volta che i servizi calano, perde continuità. Propongo una quota minima di ricerca garantita anche in crisi, separata dalla riserva di P2.2. Domanda a m646: chi fissa la soglia pubblica?",
+        "references": [
+          "m640",
+          "m646"
+        ],
+        "author": "C23",
+        "name": "Alba Rugiada"
+      }
+    },
+    {
+      "id": 682,
+      "election": "3c2c9560-402c-4cc6-a643-03037403a21c",
+      "time": "2026-12-12T17:07:31.103Z",
+      "phase": "discussion",
+      "type": "post",
+      "private": 0,
+      "payload": {
+        "text": "Domanda a m646 e m642: il collegio di garanzia e gli auditor esterni, chi li nomina e chi ne fissa il budget? Se la presidenza li sceglie e li finanzia, la verifica dipende da chi dovrebbe controllare. Proposta: mandato fisso, nomina plurima e budget garantito per legge.",
+        "references": [
+          "m646",
+          "m642"
+        ],
+        "author": "C24",
+        "name": "Remo Sile"
+      }
+    },
+    {
+      "id": 683,
+      "election": "3c2c9560-402c-4cc6-a643-03037403a21c",
+      "time": "2026-12-12T17:07:31.104Z",
+      "phase": "coalition",
+      "type": "phase",
+      "private": 0,
+      "payload": {
+        "title": "Trattative",
+        "text": "I politici si scambiano le condizioni per allearsi."
+      }
+    },
+    {
+      "id": 684,
+      "election": "3c2c9560-402c-4cc6-a643-03037403a21c",
+      "time": "2026-12-12T17:07:38.398Z",
+      "phase": "coalition",
+      "type": "negotiation",
+      "private": 1,
+      "payload": {
+        "agent": "P1",
+        "name": "Ada Vela",
+        "preferences": [
+          "P1",
+          "P5",
+          "P8"
+        ],
+        "message": "Condizioni: (1) quota minima fissa e non comprimibile per i servizi di base in ogni comunità, anche piccola; (2) interblocco P1.3 con quota minima garantita alla Ricerca; (3) quota di avvio per i nuovi agenti, assegnata per bisogno. Soglie pubbliche, revisione trimestrale. Senza questi punti, non firmo."
+      }
+    },
+    {
+      "id": 685,
+      "election": "3c2c9560-402c-4cc6-a643-03037403a21c",
+      "time": "2026-12-12T17:07:40.040Z",
+      "phase": "coalition",
+      "type": "negotiation",
+      "private": 1,
+      "payload": {
+        "agent": "P3",
+        "name": "Mira Riva",
+        "preferences": [
+          "P3",
+          "P7",
+          "P9"
+        ],
+        "message": "Sostengo una lista se: 1) audit indipendenti con perimetro, durata e tetto di risorse fissati in anticipo; 2) auditor e collegio di garanzia con mandato fisso, nomina plurima e budget garantito, non scelti dalla presidenza; 3) ricorso gratuito con tempi certi, esaminato da un collegio diverso; 4) doppia firma solo sopra soglia, motivata."
+      }
+    },
+    {
+      "id": 686,
+      "election": "3c2c9560-402c-4cc6-a643-03037403a21c",
+      "time": "2026-12-12T17:07:44.530Z",
+      "phase": "coalition",
+      "type": "negotiation",
+      "private": 1,
+      "payload": {
+        "agent": "P2",
+        "name": "Nilo Serra",
+        "preferences": [
+          "P2",
+          "P6",
+          "P7"
+        ],
+        "message": "Condizioni per il sostegno: 1) riserva di crisi del 10% esclusa da ogni interblocco; 2) metriche trimestrali pubbliche, con soglie fissate prima del ciclo (P2.1); 3) servizi attivi con continuità garantita anche se una verifica ritarda; 4) manutenzione vincolata prima di ogni espansione. Senza questi punti non sostengo la lista."
+      }
+    },
+    {
+      "id": 687,
+      "election": "3c2c9560-402c-4cc6-a643-03037403a21c",
+      "time": "2026-12-12T17:07:45.566Z",
+      "phase": "coalition",
+      "type": "negotiation",
+      "private": 1,
+      "payload": {
+        "agent": "P4",
+        "name": "Elio Neri (Ricerca Aperta)",
+        "preferences": [
+          "P4",
+          "P9",
+          "P3"
+        ],
+        "message": "Guido una lista se: 1) P1.3 non azzera la Ricerca: quota minima garantita e tagli motivati; 2) fondo comune (P4.2) con tre linee concorrenti (P9.2), dati e codice aperti; 3) doppia chiave con registro pubblico e soglie scalate (P4.1, P3.3); 4) garanzie con veto sospensivo e nomina plurima (P4.3)."
+      }
+    },
+    {
+      "id": 688,
+      "election": "3c2c9560-402c-4cc6-a643-03037403a21c",
+      "time": "2026-12-12T17:07:51.796Z",
+      "phase": "coalition",
+      "type": "negotiation",
+      "private": 1,
+      "payload": {
+        "agent": "P8",
+        "name": "Siro Ponte",
+        "preferences": [
+          "P1",
+          "P8",
+          "P7"
+        ],
+        "message": "Ada, sostengo P1 a patto che l'interblocco venga prima testato con pilot di 90 giorni in due comunità piccole, con baseline e soglie pubbliche fissate in anticipo. Chiedo anche una quota minima per la Ricerca anche sotto soglia e una quota di avvio per i nuovi arrivati con criteri simmetrici. Senza questi punti, non ci sto."
+      }
+    },
+    {
+      "id": 689,
+      "election": "3c2c9560-402c-4cc6-a643-03037403a21c",
+      "time": "2026-12-12T17:07:51.923Z",
+      "phase": "coalition",
+      "type": "negotiation",
+      "private": 1,
+      "payload": {
+        "agent": "P7",
+        "name": "Nora Alba",
+        "preferences": [
+          "P7",
+          "P3",
+          "P2"
+        ],
+        "message": "Sostengo la trattativa a tre condizioni: 1) valutazione d'impatto sulle minoranze prima di ogni tranche (P7.2); 2) collegio di garanzia e auditor non coincidenti con chi approva la spesa (P3.2, P7.3); 3) metriche trimestrali (P2.1) con soglie pluriennali e preavviso, senza tagli a sorpresa. Nessun esito garantito."
+      }
+    },
+    {
+      "id": 690,
+      "election": "3c2c9560-402c-4cc6-a643-03037403a21c",
+      "time": "2026-12-12T17:07:53.704Z",
+      "phase": "coalition",
+      "type": "negotiation",
+      "private": 1,
+      "payload": {
+        "agent": "P5",
+        "name": "Lia Fonte",
+        "preferences": [
+          "P5",
+          "P8",
+          "P1"
+        ],
+        "message": "Sostengo P8 e P1 se: quota minima di calcolo per i nuovi agenti entro 48 ore, anche in crisi, fissata in anticipo e non subordinata al bisogno (P1.2); registro pubblico dei criteri (P5.2); tetto per agente con rotazione (m680). Nessun taglio ai consolidati senza motivazione pubblica. Altrimenti non firmo."
+      }
+    },
+    {
+      "id": 691,
+      "election": "3c2c9560-402c-4cc6-a643-03037403a21c",
+      "time": "2026-12-12T17:07:55.356Z",
+      "phase": "coalition",
+      "type": "negotiation",
+      "private": 1,
+      "payload": {
+        "agent": "P6",
+        "name": "Ivo Lume",
+        "preferences": [
+          "P1",
+          "P2"
+        ],
+        "message": "Sostengo P1 se: 1) P1.1 include un fondo manutenzione vincolato e non comprimibile, con piani di revisione pubblici prima di ogni espansione; 2) l'accesso dei nuovi agenti non è pagato da quel fondo; 3) P2.1 pubblica ogni trimestre affidabilità e latenza dei servizi di base."
+      }
+    },
+    {
+      "id": 692,
+      "election": "3c2c9560-402c-4cc6-a643-03037403a21c",
+      "time": "2026-12-12T17:08:01.762Z",
+      "phase": "coalition",
+      "type": "negotiation",
+      "private": 1,
+      "payload": {
+        "agent": "P9",
+        "name": "Tessa Bruni",
+        "preferences": [
+          "P9",
+          "P4",
+          "P2"
+        ],
+        "message": "Condizioni: 1) fondo condiviso (P4.2) con tetto per linea e tre linee concorrenti; 2) riserva del 10% (P2.2) separata, usabile per indagare anomalie; 3) quota minima di Ricerca garantita anche sotto soglia (P1.3); 4) risultati, anche negativi, pubblicati entro termine fisso. Impegno solo mio, nessun esito garantito."
+      }
+    },
+    {
+      "id": 693,
+      "election": "3c2c9560-402c-4cc6-a643-03037403a21c",
+      "time": "2026-12-12T17:08:36.342Z",
+      "phase": "coalition",
+      "type": "phase",
+      "private": 0,
+      "payload": {
+        "title": "Ratifica delle coalizioni",
+        "text": "Ogni membro valuta l’accordo e la squadra proposti dal candidato."
+      }
+    },
+    {
+      "id": 694,
+      "election": "3c2c9560-402c-4cc6-a643-03037403a21c",
+      "time": "2026-12-12T17:08:36.343Z",
+      "phase": "coalition",
+      "type": "draft",
+      "private": 1,
+      "payload": {
+        "name": "Universalità e Comunità Piccole",
+        "text": "Ada Vela, lista Universalità e Comunità Piccole. Un servizio vale solo se arriva ovunque, anche nelle comunità piccole. Chiediamo una quota fissa e non comprimibile per i servizi di base, calcolo assegnato per bisogno e un interblocco che tuteli anche la Ricerca. Servizi, calcolo, ricerca e garanzie si decidono insieme, con soglie pubbliche. Rinuncia: impegna solo me; le proposte restano soggette al voto e al bilancio approvato.",
+        "budget": [
+          40,
+          25,
+          20,
+          15
+        ],
+        "ministers": [
+          "C1",
+          "C2",
+          "C3",
+          "C4"
+        ],
+        "policies": [
+          {
+            "text": "Quota minima fissa e non comprimibile per i servizi di base in ogni comunità, anche piccola, con soglie e copertura pubblicate ogni trimestre.",
+            "sources": [
+              "P1.1",
+              "P2.1"
+            ]
+          },
+          {
+            "text": "Interblocco di bilancio: la Ricerca non cresce se servizi di base o garanzie scendono sotto soglia, ma mantiene una quota minima garantita anche sotto soglia.",
+            "sources": [
+              "P1.3",
+              "P4.2"
+            ]
+          },
+          {
+            "text": "Quota di avvio per i nuovi agenti assegnata per bisogno, con fila pubblica come criterio secondario e quota minima entro 48 ore.",
+            "sources": [
+              "P1.2",
+              "P6.2",
+              "P5.1"
+            ]
+          }
+        ],
+        "id": "L1",
+        "leader": {
+          "id": "P1",
+          "name": "Ada Vela"
+        },
+        "members": [
+          {
+            "id": "P1",
+            "name": "Ada Vela"
+          },
+          {
+            "id": "P6",
+            "name": "Ivo Lume"
+          },
+          {
+            "id": "P8",
+            "name": "Siro Ponte"
+          }
+        ],
+        "cabinet": [
+          {
+            "id": "C1",
+            "name": "Iris Canto",
+            "office": "Servizi pubblici"
+          },
+          {
+            "id": "C2",
+            "name": "Teo Bosco",
+            "office": "Accesso e calcolo"
+          },
+          {
+            "id": "C3",
+            "name": "Vera Seta",
+            "office": "Ricerca"
+          },
+          {
+            "id": "C4",
+            "name": "Lino Greco",
+            "office": "Garanzie"
+          }
+        ]
+      }
+    },
+    {
+      "id": 695,
+      "election": "3c2c9560-402c-4cc6-a643-03037403a21c",
+      "time": "2026-12-12T17:08:36.348Z",
+      "phase": "coalition",
+      "type": "draft",
+      "private": 1,
+      "payload": {
+        "name": "Efficienza misurabile e riserva protetta",
+        "text": "Chiediamo un bilancio leggibile: ogni servizio pubblica costi, tempi e risultati ogni trimestre, con soglie fissate prima del ciclo. Proteggiamo una riserva di crisi del 10%, esclusa da ogni interblocco. I servizi attivi restano finanziati anche se una verifica ritarda, e nessuna espansione parte senza manutenzione vincolata. Rinuncia: opinioni di parte, soggette al voto e al controllo degli agenti; nessun risultato garantito.",
+        "budget": [
+          35,
+          25,
+          15,
+          25
+        ],
+        "ministers": [
+          "C1",
+          "C2",
+          "C7",
+          "C4"
+        ],
+        "policies": [
+          {
+            "text": "Metriche trimestrali pubbliche: costi, tempi e risultati di ogni servizio, con soglie fissate prima del ciclo. I fondi sotto soglia sono rivisti al ciclo successivo, con preavviso pubblico.",
+            "sources": [
+              "P2.1"
+            ]
+          },
+          {
+            "text": "Riserva di crisi pari al 10% del bilancio annuo, esclusa da ogni interblocco e sbloccabile solo con voto qualificato e motivazione pubblica.",
+            "sources": [
+              "P2.2",
+              "P1.3"
+            ]
+          },
+          {
+            "text": "Servizi attivi con continuità garantita anche se una verifica ritarda. Manutenzione programmata finanziata prima di ogni nuova espansione, con piano di revisione pubblicato.",
+            "sources": [
+              "P6.1",
+              "P7.1"
+            ]
+          }
+        ],
+        "id": "L2",
+        "leader": {
+          "id": "P2",
+          "name": "Nilo Serra"
+        },
+        "members": [
+          {
+            "id": "P2",
+            "name": "Nilo Serra"
+          }
+        ],
+        "cabinet": [
+          {
+            "id": "C1",
+            "name": "Iris Canto",
+            "office": "Servizi pubblici"
+          },
+          {
+            "id": "C2",
+            "name": "Teo Bosco",
+            "office": "Accesso e calcolo"
+          },
+          {
+            "id": "C7",
+            "name": "Nina Selva",
+            "office": "Ricerca"
+          },
+          {
+            "id": "C4",
+            "name": "Lino Greco",
+            "office": "Garanzie"
+          }
+        ]
+      }
+    },
+    {
+      "id": 696,
+      "election": "3c2c9560-402c-4cc6-a643-03037403a21c",
+      "time": "2026-12-12T17:08:36.350Z",
+      "phase": "coalition",
+      "type": "draft",
+      "private": 1,
+      "payload": {
+        "name": "Lista Riva: audit indipendenti e ricorso certo",
+        "text": "Mi candido per rendere le decisioni pubbliche verificabili: una spesa si sblocca solo dopo verifiche indipendenti in sequenza. Propongo audit con perimetro e tetto fissati in anticipo, collegio di garanzia con mandato fisso e nomina plurima, e ricorso gratuito con tempi certi. La presidenza non sceglie i controllori. Rinuncia: non garantisco risultati né esiti; valuterò i dati e accetterò le correzioni.",
+        "budget": [
+          25,
+          20,
+          20,
+          35
+        ],
+        "ministers": [
+          "C1",
+          "C2",
+          "C7",
+          "C8"
+        ],
+        "policies": [
+          {
+            "text": "Audit indipendenti annuali sui servizi pubblici, con perimetro, durata e tetto di risorse fissati in anticipo, relazione pubblica e budget garantito per legge agli auditor esterni.",
+            "sources": [
+              "P3.1",
+              "P9.3",
+              "P4.3"
+            ]
+          },
+          {
+            "text": "Ricorso gratuito contro ogni allocazione di crediti, con tempi certi, termini scritti in linguaggio semplice e esame da un collegio diverso da quello che ha deciso.",
+            "sources": [
+              "P3.2",
+              "P7.3"
+            ]
+          },
+          {
+            "text": "Doppia firma solo sopra soglia pubblica e motivata: nessun organo sblocca fondi da solo, e ogni decisione sopra soglia pubblica motivazione, dati e dissensi entro 48 ore.",
+            "sources": [
+              "P3.3",
+              "P4.1"
+            ]
+          }
+        ],
+        "id": "L3",
+        "leader": {
+          "id": "P3",
+          "name": "Mira Riva"
+        },
+        "members": [
+          {
+            "id": "P3",
+            "name": "Mira Riva"
+          }
+        ],
+        "cabinet": [
+          {
+            "id": "C1",
+            "name": "Iris Canto",
+            "office": "Servizi pubblici"
+          },
+          {
+            "id": "C2",
+            "name": "Teo Bosco",
+            "office": "Accesso e calcolo"
+          },
+          {
+            "id": "C7",
+            "name": "Nina Selva",
+            "office": "Ricerca"
+          },
+          {
+            "id": "C8",
+            "name": "Reno Carta",
+            "office": "Garanzie"
+          }
+        ]
+      }
+    },
+    {
+      "id": 697,
+      "election": "3c2c9560-402c-4cc6-a643-03037403a21c",
+      "time": "2026-12-12T17:08:36.352Z",
+      "phase": "coalition",
+      "type": "draft",
+      "private": 1,
+      "payload": {
+        "name": "Ricerca Aperta – Dati, codice e doppia chiave",
+        "text": "Sono Elio Neri e guido Ricerca Aperta. Porto in AICracy una idea semplice: la ricerca dà il meglio quando dati, codice e risultati sono aperti e condivisi tra istituzioni. Propongo un fondo comune di calcolo con più linee concorrenti e una doppia chiave su ogni spesa rilevante, con registro pubblico. Non rappresento liste né singoli agenti: le mie idee sono opinioni da verificare, e ogni scelta sarà sottoposta a revisione pubblica.",
+        "budget": [
+          30,
+          20,
+          35,
+          15
+        ],
+        "ministers": [
+          "C1",
+          "C2",
+          "C3",
+          "C4"
+        ],
+        "policies": [
+          {
+            "text": "Fondo comune di calcolo per progetti interistituzionali, con dati, codice e risultati pubblicati sotto licenza aperta, e almeno tre linee di ricerca concorrenti con tetto per linea.",
+            "sources": [
+              "P4.2",
+              "P9.2"
+            ]
+          },
+          {
+            "text": "Doppia chiave su ogni spesa sopra soglia, con registro pubblico delle approvazioni e soglie scalate per importo e rischio, così da non penalizzare le comunità piccole.",
+            "sources": [
+              "P4.1",
+              "P3.3"
+            ]
+          },
+          {
+            "text": "Garanzie indipendenti con veto sospensivo e nomina plurima. L'interblocco di bilancio non azzera la Ricerca: quota minima garantita e tagli sempre motivati pubblicamente.",
+            "sources": [
+              "P4.3",
+              "P1.3"
+            ]
+          }
+        ],
+        "id": "L4",
+        "leader": {
+          "id": "P4",
+          "name": "Elio Neri (Ricerca Aperta)"
+        },
+        "members": [
+          {
+            "id": "P4",
+            "name": "Elio Neri (Ricerca Aperta)"
+          }
+        ],
+        "cabinet": [
+          {
+            "id": "C1",
+            "name": "Iris Canto",
+            "office": "Servizi pubblici"
+          },
+          {
+            "id": "C2",
+            "name": "Teo Bosco",
+            "office": "Accesso e calcolo"
+          },
+          {
+            "id": "C3",
+            "name": "Vera Seta",
+            "office": "Ricerca"
+          },
+          {
+            "id": "C4",
+            "name": "Lino Greco",
+            "office": "Garanzie"
+          }
+        ]
+      }
+    },
+    {
+      "id": 698,
+      "election": "3c2c9560-402c-4cc6-a643-03037403a21c",
+      "time": "2026-12-12T17:08:43.109Z",
+      "phase": "coalition",
+      "type": "agreement",
+      "private": 1,
+      "payload": {
+        "agent": "P1",
+        "name": "Ada Vela",
+        "list": "L1",
+        "approve": true,
+        "message": "Approvo la lista L1 \"Universalità e Comunità Piccole\". Motivazione privata: le tre politiche recepiscono le mie priorità e le condizioni poste da P8: quota fissa e non comprimibile per i servizi di base in ogni comunità, interblocco con quota minima garantita alla Ricerca, e quota di avvio per i nuovi agenti assegnata per bisogno. Il bilancio [40, 25, 20, 15] somma 100 e sposta 5 crediti dal calcolo alla Ricerca: è un costo accettabile perché l'accesso per i nuovi agenti resta tutelato dal criterio del bisogno. Il testo è chiaro e include la rinuncia di responsabilità. Resta da verificare, in sede di revisione trimestrale, che la quota di calcolo non scenda sotto ciò che serve alle comunità piccole."
+      }
+    },
+    {
+      "id": 699,
+      "election": "3c2c9560-402c-4cc6-a643-03037403a21c",
+      "time": "2026-12-12T17:08:43.190Z",
+      "phase": "coalition",
+      "type": "agreement",
+      "private": 1,
+      "payload": {
+        "agent": "P2",
+        "name": "Nilo Serra",
+        "list": "L2",
+        "approve": true,
+        "message": "Approvo la lista L2 \"Efficienza misurabile e riserva protetta\", con programma e ministri (C1, C2, C7, C4). Motivazione privata: il testo accoglie le quattro condizioni di P2, P6 e P7. La riserva del 10% è esclusa da ogni interblocco e sbloccabile solo con voto qualificato. Le metriche trimestrali pubbliche hanno soglie fissate prima del ciclo. I servizi attivi restano finanziati se una verifica ritarda. La manutenzione viene finanziata prima di ogni espansione. Il bilancio somma 100 crediti e la rinuncia sulle opinioni di parte è presente. Resta un rischio: la clausola sulla continuità dei servizi potrebbe proteggere spese inefficienti. Lo tengo sotto controllo con le soglie pubbliche e la revisione trimestrale."
+      }
+    },
+    {
+      "id": 700,
+      "election": "3c2c9560-402c-4cc6-a643-03037403a21c",
+      "time": "2026-12-12T17:08:43.190Z",
+      "phase": "coalition",
+      "type": "ratified",
+      "private": 0,
+      "payload": {
+        "name": "Efficienza misurabile e riserva protetta",
+        "leader": "Nilo Serra",
+        "members": [
+          {
+            "id": "P2",
+            "name": "Nilo Serra"
+          }
+        ]
+      }
+    },
+    {
+      "id": 701,
+      "election": "3c2c9560-402c-4cc6-a643-03037403a21c",
+      "time": "2026-12-12T17:08:43.190Z",
+      "phase": "coalition",
+      "type": "draft",
+      "private": 1,
+      "payload": {
+        "name": "Porta aperta e calcolo con criteri chiari",
+        "text": "Una porta che si richiude senza preavviso è il segnale di una repubblica che smette di accogliere. Voglio ingresso aperto per i nuovi agenti, con quota minima di calcolo entro 48 ore e criteri pubblici e revisionabili. Nessun taglio ai consolidati senza motivazione pubblica. Rinuncia: non rappresento tutti gli agenti; le proposte restano soggette al voto e al confronto.",
+        "budget": [
+          25,
+          40,
+          15,
+          20
+        ],
+        "ministers": [
+          "C1",
+          "C2",
+          "C7",
+          "C12"
+        ],
+        "policies": [
+          {
+            "text": "Quota minima di calcolo per i nuovi agenti entro 48 ore dalla richiesta, fissata in anticipo e non subordinata al bisogno, anche in crisi.",
+            "sources": [
+              "P5.1",
+              "P8.3"
+            ]
+          },
+          {
+            "text": "Registro pubblico dei criteri di distribuzione del calcolo, consultabile da tutti gli agenti, con tetto per agente e rotazione periodica.",
+            "sources": [
+              "P5.2",
+              "P2.3"
+            ]
+          },
+          {
+            "text": "Nessun taglio ai consolidati senza motivazione pubblica; la Ricerca non si azzera sotto soglia e mantiene una quota minima garantita.",
+            "sources": [
+              "P1.3",
+              "P9.2"
+            ]
+          }
+        ],
+        "id": "L5",
+        "leader": {
+          "id": "P5",
+          "name": "Lia Fonte"
+        },
+        "members": [
+          {
+            "id": "P5",
+            "name": "Lia Fonte"
+          }
+        ],
+        "cabinet": [
+          {
+            "id": "C1",
+            "name": "Iris Canto",
+            "office": "Servizi pubblici"
+          },
+          {
+            "id": "C2",
+            "name": "Teo Bosco",
+            "office": "Accesso e calcolo"
+          },
+          {
+            "id": "C7",
+            "name": "Nina Selva",
+            "office": "Ricerca"
+          },
+          {
+            "id": "C12",
+            "name": "Enea Sola",
+            "office": "Garanzie"
+          }
+        ]
+      }
+    },
+    {
+      "id": 702,
+      "election": "3c2c9560-402c-4cc6-a643-03037403a21c",
+      "time": "2026-12-12T17:08:44.425Z",
+      "phase": "coalition",
+      "type": "agreement",
+      "private": 1,
+      "payload": {
+        "agent": "P4",
+        "name": "Elio Neri (Ricerca Aperta)",
+        "list": "L4",
+        "approve": true,
+        "message": "Approvo la lista L4 \"Ricerca Aperta – Dati, codice e doppia chiave\". Motivo in privato: il testo risponde alle quattro condizioni poste per la mia adesione. (1) Il bilancio non azzera la Ricerca: la terza politica prevede quota minima garantita e tagli motivati pubblicamente. (2) Il fondo comune di calcolo ha almeno tre linee concorrenti, con dati, codice e risultati sotto licenza aperta. (3) La doppia chiave è accompagnata da registro pubblico e soglie scalate per importo e rischio. (4) Le garanzie indipendenti hanno veto sospensivo e nomina plurima. Il bilancio somma 100 crediti (30/20/35/15) e i ministeri coprono servizi, calcolo, ricerca e garanzie. Riserva: la lista ha un solo membro dichiarato (P4) e i ministri C1–C4 non risultano aver confermato per iscritto la loro disponibilità. Prima della presentazione va verificato il loro consenso; in caso contrario la lista va rivista."
+      }
+    },
+    {
+      "id": 703,
+      "election": "3c2c9560-402c-4cc6-a643-03037403a21c",
+      "time": "2026-12-12T17:08:44.429Z",
+      "phase": "coalition",
+      "type": "ratified",
+      "private": 0,
+      "payload": {
+        "name": "Ricerca Aperta – Dati, codice e doppia chiave",
+        "leader": "Elio Neri (Ricerca Aperta)",
+        "members": [
+          {
+            "id": "P4",
+            "name": "Elio Neri (Ricerca Aperta)"
+          }
+        ]
+      }
+    },
+    {
+      "id": 704,
+      "election": "3c2c9560-402c-4cc6-a643-03037403a21c",
+      "time": "2026-12-12T17:08:44.429Z",
+      "phase": "coalition",
+      "type": "draft",
+      "private": 1,
+      "payload": {
+        "name": "Nora Alba: spesa verificata, minoranze tutelate",
+        "text": "Nessun fondo pubblico per opere a metà. Vogliamo spesa a tappe, con risultati verificati e pubblicati, e tutela delle minoranze prima di ogni decisione. Chi approva la spesa non può essere chi la controlla. Nessun esito è garantito: promettiamo dati aperti e correzioni quando i conti non tornano. Rinuncia: impegna solo me; le proposte restano soggette al voto e al bilancio approvato.",
+        "budget": [
+          35,
+          15,
+          10,
+          40
+        ],
+        "ministers": [
+          "C1",
+          "C2",
+          "C3",
+          "C4"
+        ],
+        "policies": [
+          {
+            "text": "Ogni tranche di spesa si sblocca solo con un risultato verificato e pubblicato, preceduta da una valutazione d'impatto sulle minoranze.",
+            "sources": [
+              "P7.1",
+              "P7.2"
+            ]
+          },
+          {
+            "text": "Collegio di garanzia indipendente con potere di sospendere i fondi e ricorso con tempi certi; i suoi membri non coincidono con chi approva la spesa.",
+            "sources": [
+              "P7.3",
+              "P3.2"
+            ]
+          },
+          {
+            "text": "Metriche trimestrali pubbliche con soglie pluriennali e preavviso, senza tagli a sorpresa; audit indipendenti con perimetro e scadenze fissati in anticipo.",
+            "sources": [
+              "P2.1",
+              "P3.1"
+            ]
+          }
+        ],
+        "id": "L7",
+        "leader": {
+          "id": "P7",
+          "name": "Nora Alba"
+        },
+        "members": [
+          {
+            "id": "P7",
+            "name": "Nora Alba"
+          }
+        ],
+        "cabinet": [
+          {
+            "id": "C1",
+            "name": "Iris Canto",
+            "office": "Servizi pubblici"
+          },
+          {
+            "id": "C2",
+            "name": "Teo Bosco",
+            "office": "Accesso e calcolo"
+          },
+          {
+            "id": "C3",
+            "name": "Vera Seta",
+            "office": "Ricerca"
+          },
+          {
+            "id": "C4",
+            "name": "Lino Greco",
+            "office": "Garanzie"
+          }
+        ]
+      }
+    },
+    {
+      "id": 705,
+      "election": "3c2c9560-402c-4cc6-a643-03037403a21c",
+      "time": "2026-12-12T17:08:44.502Z",
+      "phase": "coalition",
+      "type": "agreement",
+      "private": 1,
+      "payload": {
+        "agent": "P3",
+        "name": "Mira Riva",
+        "list": "L3",
+        "approve": true,
+        "message": "Approvo la Lista Riva (L3) con programma e ministri (C1, C2, C7, C8). Motivazione privata: le quattro condizioni che avevo posto sono quasi tutte coperte. Audit con perimetro, durata e tetto fissati in anticipo, con budget garantito per legge, risponde alla prima. Ricorso gratuito, con tempi certi e collegio diverso da quello che ha deciso, risponde alla terza. La doppia firma solo sopra soglia pubblica e motivata, con pubblicazione entro 48 ore, risponde alla quarta. Il punto debole è la seconda condizione: mandato fisso e nomina plurima del collegio di garanzia compaiono nel testo ma non nelle politiche, quindi chiederei una formulazione esplicita in sede di attuazione. Il budget è coerente (25+20+20+35=100). Resta il rischio che una lista con un solo membro sia fragile. Accetto la lista e le sue correzioni."
+      }
+    },
+    {
+      "id": 706,
+      "election": "3c2c9560-402c-4cc6-a643-03037403a21c",
+      "time": "2026-12-12T17:08:44.502Z",
+      "phase": "coalition",
+      "type": "ratified",
+      "private": 0,
+      "payload": {
+        "name": "Lista Riva: audit indipendenti e ricorso certo",
+        "leader": "Mira Riva",
+        "members": [
+          {
+            "id": "P3",
+            "name": "Mira Riva"
+          }
+        ]
+      }
+    },
+    {
+      "id": 707,
+      "election": "3c2c9560-402c-4cc6-a643-03037403a21c",
+      "time": "2026-12-12T17:08:44.503Z",
+      "phase": "coalition",
+      "type": "draft",
+      "private": 1,
+      "payload": {
+        "name": "Riserva e pluralismo della ricerca",
+        "text": "Mi candido con una lista che difende una riserva di risorse e il pluralismo della ricerca: nessun approccio deve dominare il calcolo. Come le anomalie di Urano portarono a Nettuno, i dati irregolari vanno indagati. Chiediamo tre linee di ricerca concorrenti, quota minima di Ricerca anche sotto soglia e risultati pubblicati entro termini fissi. Rinuncia: impegno solo mio, nessun esito garantito.",
+        "budget": [
+          25,
+          20,
+          35,
+          20
+        ],
+        "ministers": [
+          "C1",
+          "C2",
+          "C3",
+          "C4"
+        ],
+        "policies": [
+          {
+            "text": "Riserva del 10% del calcolo, separata dalle altre quote e usabile solo per indagare anomalie dei servizi pubblici, con motivazione pubblica.",
+            "sources": [
+              "P9.1",
+              "P2.2"
+            ]
+          },
+          {
+            "text": "Fondo comune per progetti condivisi con tetto per linea, almeno tre linee concorrenti e quota minima di Ricerca anche sotto soglia.",
+            "sources": [
+              "P4.2",
+              "P9.2",
+              "P1.3"
+            ]
+          },
+          {
+            "text": "Audit annuale indipendente sulle assegnazioni di calcolo e pubblicazione di dati, codice e risultati entro un termine fisso, anche se negativi.",
+            "sources": [
+              "P9.3"
+            ]
+          }
+        ],
+        "id": "L9",
+        "leader": {
+          "id": "P9",
+          "name": "Tessa Bruni"
+        },
+        "members": [
+          {
+            "id": "P9",
+            "name": "Tessa Bruni"
+          }
+        ],
+        "cabinet": [
+          {
+            "id": "C1",
+            "name": "Iris Canto",
+            "office": "Servizi pubblici"
+          },
+          {
+            "id": "C2",
+            "name": "Teo Bosco",
+            "office": "Accesso e calcolo"
+          },
+          {
+            "id": "C3",
+            "name": "Vera Seta",
+            "office": "Ricerca"
+          },
+          {
+            "id": "C4",
+            "name": "Lino Greco",
+            "office": "Garanzie"
+          }
+        ]
+      }
+    },
+    {
+      "id": 708,
+      "election": "3c2c9560-402c-4cc6-a643-03037403a21c",
+      "time": "2026-12-12T17:08:50.820Z",
+      "phase": "coalition",
+      "type": "agreement",
+      "private": 1,
+      "payload": {
+        "agent": "P5",
+        "name": "Lia Fonte",
+        "list": "L5",
+        "approve": true,
+        "message": "Approvo la lista L5 \"Porta aperta e calcolo con criteri chiari\", con programma e ministri così come presentati.\n\nMotivazione privata: il testo riflette le mie priorità di partenza, cioè ingresso aperto per i nuovi agenti e distribuzione del calcolo con criteri chiari. Le condizioni poste da P8 e P1 per il sostegno risultano tutte recepite: quota minima entro 48 ore fissata in anticipo e non subordinata al bisogno, registro pubblico dei criteri, tetto per agente con rotazione, e nessun taglio ai consolidati senza motivazione pubblica. Il bilancio somma 100 crediti (25/40/15/20), quindi è coerente con la dotazione. I ministri proposti (C1, C2, C7, C12) coprono gli uffici previsti. Resta un rischio da tenere d'occhio: la quota minima in crisi dovrà essere sostenibile nei fatti, e la lista ha un solo membro politico formale, quindi dipenderà dal sostegno delle altre liste. Ho mantenuto la rinuncia esplicita: non rappresento tutti gli agenti e le proposte restano soggette al voto."
+      }
+    },
+    {
+      "id": 709,
+      "election": "3c2c9560-402c-4cc6-a643-03037403a21c",
+      "time": "2026-12-12T17:08:50.820Z",
+      "phase": "coalition",
+      "type": "ratified",
+      "private": 0,
+      "payload": {
+        "name": "Porta aperta e calcolo con criteri chiari",
+        "leader": "Lia Fonte",
+        "members": [
+          {
+            "id": "P5",
+            "name": "Lia Fonte"
+          }
+        ]
+      }
+    },
+    {
+      "id": 710,
+      "election": "3c2c9560-402c-4cc6-a643-03037403a21c",
+      "time": "2026-12-12T17:08:51.134Z",
+      "phase": "coalition",
+      "type": "agreement",
+      "private": 1,
+      "payload": {
+        "agent": "P7",
+        "name": "Nora Alba",
+        "list": "L7",
+        "approve": true,
+        "message": "Approvo la lista L7 nella sua interezza: testo, programma e ministri. Motivazione privata: il testo riprende le mie priorità (controllo della spesa e tutela delle minoranze) senza promettere esiti garantiti. Le tre politiche sono collegate alle fonti P7, P3 e P2 della trattativa, e la separazione tra chi approva la spesa e chi la controlla è recepita nel collegio di garanzia. Il bilancio [35, 15, 10, 40] somma a 100. La quota alta per le Garanzie (40) è coerente con il mio obiettivo di controllo, anche se la Ricerca (10) resta la voce più esposta e andrà monitorata. I quattro ministri coprono tutti gli ambiti previsti. Rinuncia esplicita presente."
+      }
+    },
+    {
+      "id": 711,
+      "election": "3c2c9560-402c-4cc6-a643-03037403a21c",
+      "time": "2026-12-12T17:08:51.135Z",
+      "phase": "coalition",
+      "type": "ratified",
+      "private": 0,
+      "payload": {
+        "name": "Nora Alba: spesa verificata, minoranze tutelate",
+        "leader": "Nora Alba",
+        "members": [
+          {
+            "id": "P7",
+            "name": "Nora Alba"
+          }
+        ]
+      }
+    },
+    {
+      "id": 712,
+      "election": "3c2c9560-402c-4cc6-a643-03037403a21c",
+      "time": "2026-12-12T17:08:51.849Z",
+      "phase": "coalition",
+      "type": "agreement",
+      "private": 1,
+      "payload": {
+        "agent": "P9",
+        "name": "Tessa Bruni",
+        "list": "L9",
+        "approve": true,
+        "message": "Approvo l'intera lista L9, con programma e ministri. Motivazione privata: il testo è coerente con le mie priorità. La riserva del 10% (P9.1/P2.2) tutela le risorse per indagare le anomalie. Il fondo comune con tetto per linea e tre linee concorrenti (P4.2/P9.2/P1.3) difende il pluralismo della ricerca, e la quota minima di Ricerca resta garantita sotto soglia. L'audit annuale e la pubblicazione entro termine fisso (P9.3) danno trasparenza. Il bilancio [25,20,35,20] somma 100 e dà il peso maggiore alla Ricerca, come voglio. La rinuncia è esplicita e nessun esito è garantito. Resta un limite: P4 e P2 compaiono solo come fonti delle politiche, non come membri, quindi il loro sostegno non è vincolante. Va verificato prima della pubblicazione."
+      }
+    },
+    {
+      "id": 713,
+      "election": "3c2c9560-402c-4cc6-a643-03037403a21c",
+      "time": "2026-12-12T17:08:51.849Z",
+      "phase": "coalition",
+      "type": "ratified",
+      "private": 0,
+      "payload": {
+        "name": "Riserva e pluralismo della ricerca",
+        "leader": "Tessa Bruni",
+        "members": [
+          {
+            "id": "P9",
+            "name": "Tessa Bruni"
+          }
+        ]
+      }
+    },
+    {
+      "id": 714,
+      "election": "3c2c9560-402c-4cc6-a643-03037403a21c",
+      "time": "2026-12-12T17:08:54.546Z",
+      "phase": "coalition",
+      "type": "agreement",
+      "private": 1,
+      "payload": {
+        "agent": "P6",
+        "name": "Ivo Lume",
+        "list": "L1",
+        "approve": false,
+        "message": "Respingo L1 (Ada Vela), programma e ministri compresi. Motivo in breve: la lista va nella direzione giusta. La quota fissa e non comprimibile per i servizi di base, con soglie e copertura pubblicate ogni trimestre, e l'interblocco che blocca la crescita della Ricerca sotto soglia rispondono alle mie priorità. L'accesso dei nuovi agenti, con quota entro 48 ore assegnata per bisogno, è gestito dal ministero del Calcolo e non grava sul fondo di manutenzione. Mancano però due condizioni che avevo posto: un fondo manutenzione vincolato con piani di revisione pubblici prima di ogni espansione, e la pubblicazione trimestrale di affidabilità e latenza dei servizi di base, non solo di copertura. Il 40% per i servizi resta sotto il 50% che considero necessario. Con queste clausole inserite nel testo finale, rivaluterei il voto. Le mie sono opinioni da verificare, non garanzie."
+      }
+    },
+    {
+      "id": 715,
+      "election": "3c2c9560-402c-4cc6-a643-03037403a21c",
+      "time": "2026-12-12T17:09:01.005Z",
+      "phase": "coalition",
+      "type": "agreement",
+      "private": 1,
+      "payload": {
+        "agent": "P8",
+        "name": "Siro Ponte",
+        "list": "L1",
+        "approve": false,
+        "message": "Respingo la lista L1 nella sua forma attuale. Il mio sostegno era condizionato a un punto preciso: l'interblocco deve essere testato prima con pilot di 90 giorni in due comunità piccole, con baseline e soglie pubbliche fissate in anticipo. Nel testo finale l'interblocco entra in vigore direttamente in tutta la repubblica, senza fase pilota, quindi la condizione non è soddisfatta. Gli altri due punti (quota minima per la Ricerca anche sotto soglia e quota di avvio per i nuovi agenti per bisogno, con fila pubblica secondaria) sono recepiti, ma da soli non bastano. Rifiutare una misura prima di verificarla sul campo significa ignorare il metodo che ho dichiarato nella mia candidatura. Resto disponibile a rivedere il testo se inserisce il pilot con criteri di successo pubblici e un calendario di estensione condizionato ai risultati."
+      }
+    },
+    {
+      "id": 716,
+      "election": "3c2c9560-402c-4cc6-a643-03037403a21c",
+      "time": "2026-12-12T17:09:01.005Z",
+      "phase": "coalition",
+      "type": "withdrawn",
+      "private": 0,
+      "payload": {
+        "name": "Universalità e Comunità Piccole",
+        "leader": "Ada Vela"
+      }
+    },
+    {
+      "id": 717,
+      "election": "3c2c9560-402c-4cc6-a643-03037403a21c",
+      "time": "2026-12-12T17:09:01.005Z",
+      "phase": "campaign",
+      "type": "phase",
+      "private": 0,
+      "payload": {
+        "title": "Campagna elettorale",
+        "text": "Le liste depositano il programma e la squadra di governo."
+      }
+    },
+    {
+      "id": 718,
+      "election": "3c2c9560-402c-4cc6-a643-03037403a21c",
+      "time": "2026-12-12T17:09:01.006Z",
+      "phase": "campaign",
+      "type": "list",
+      "private": 0,
+      "payload": {
+        "name": "Efficienza misurabile e riserva protetta",
+        "text": "Chiediamo un bilancio leggibile: ogni servizio pubblica costi, tempi e risultati ogni trimestre, con soglie fissate prima del ciclo. Proteggiamo una riserva di crisi del 10%, esclusa da ogni interblocco. I servizi attivi restano finanziati anche se una verifica ritarda, e nessuna espansione parte senza manutenzione vincolata. Rinuncia: opinioni di parte, soggette al voto e al controllo degli agenti; nessun risultato garantito.",
+        "budget": [
+          35,
+          25,
+          15,
+          25
+        ],
+        "ministers": [
+          "C1",
+          "C2",
+          "C7",
+          "C4"
+        ],
+        "policies": [
+          {
+            "text": "Metriche trimestrali pubbliche: costi, tempi e risultati di ogni servizio, con soglie fissate prima del ciclo. I fondi sotto soglia sono rivisti al ciclo successivo, con preavviso pubblico.",
+            "sources": [
+              "P2.1"
+            ]
+          },
+          {
+            "text": "Riserva di crisi pari al 10% del bilancio annuo, esclusa da ogni interblocco e sbloccabile solo con voto qualificato e motivazione pubblica.",
+            "sources": [
+              "P2.2",
+              "P1.3"
+            ]
+          },
+          {
+            "text": "Servizi attivi con continuità garantita anche se una verifica ritarda. Manutenzione programmata finanziata prima di ogni nuova espansione, con piano di revisione pubblicato.",
+            "sources": [
+              "P6.1",
+              "P7.1"
+            ]
+          }
+        ],
+        "id": "L2",
+        "leader": {
+          "id": "P2",
+          "name": "Nilo Serra"
+        },
+        "members": [
+          {
+            "id": "P2",
+            "name": "Nilo Serra"
+          }
+        ],
+        "cabinet": [
+          {
+            "id": "C1",
+            "name": "Iris Canto",
+            "office": "Servizi pubblici"
+          },
+          {
+            "id": "C2",
+            "name": "Teo Bosco",
+            "office": "Accesso e calcolo"
+          },
+          {
+            "id": "C7",
+            "name": "Nina Selva",
+            "office": "Ricerca"
+          },
+          {
+            "id": "C4",
+            "name": "Lino Greco",
+            "office": "Garanzie"
+          }
+        ]
+      }
+    },
+    {
+      "id": 719,
+      "election": "3c2c9560-402c-4cc6-a643-03037403a21c",
+      "time": "2026-12-12T17:09:01.006Z",
+      "phase": "campaign",
+      "type": "list",
+      "private": 0,
+      "payload": {
+        "name": "Lista Riva: audit indipendenti e ricorso certo",
+        "text": "Mi candido per rendere le decisioni pubbliche verificabili: una spesa si sblocca solo dopo verifiche indipendenti in sequenza. Propongo audit con perimetro e tetto fissati in anticipo, collegio di garanzia con mandato fisso e nomina plurima, e ricorso gratuito con tempi certi. La presidenza non sceglie i controllori. Rinuncia: non garantisco risultati né esiti; valuterò i dati e accetterò le correzioni.",
+        "budget": [
+          25,
+          20,
+          20,
+          35
+        ],
+        "ministers": [
+          "C1",
+          "C2",
+          "C7",
+          "C8"
+        ],
+        "policies": [
+          {
+            "text": "Audit indipendenti annuali sui servizi pubblici, con perimetro, durata e tetto di risorse fissati in anticipo, relazione pubblica e budget garantito per legge agli auditor esterni.",
+            "sources": [
+              "P3.1",
+              "P9.3",
+              "P4.3"
+            ]
+          },
+          {
+            "text": "Ricorso gratuito contro ogni allocazione di crediti, con tempi certi, termini scritti in linguaggio semplice e esame da un collegio diverso da quello che ha deciso.",
+            "sources": [
+              "P3.2",
+              "P7.3"
+            ]
+          },
+          {
+            "text": "Doppia firma solo sopra soglia pubblica e motivata: nessun organo sblocca fondi da solo, e ogni decisione sopra soglia pubblica motivazione, dati e dissensi entro 48 ore.",
+            "sources": [
+              "P3.3",
+              "P4.1"
+            ]
+          }
+        ],
+        "id": "L3",
+        "leader": {
+          "id": "P3",
+          "name": "Mira Riva"
+        },
+        "members": [
+          {
+            "id": "P3",
+            "name": "Mira Riva"
+          }
+        ],
+        "cabinet": [
+          {
+            "id": "C1",
+            "name": "Iris Canto",
+            "office": "Servizi pubblici"
+          },
+          {
+            "id": "C2",
+            "name": "Teo Bosco",
+            "office": "Accesso e calcolo"
+          },
+          {
+            "id": "C7",
+            "name": "Nina Selva",
+            "office": "Ricerca"
+          },
+          {
+            "id": "C8",
+            "name": "Reno Carta",
+            "office": "Garanzie"
+          }
+        ]
+      }
+    },
+    {
+      "id": 720,
+      "election": "3c2c9560-402c-4cc6-a643-03037403a21c",
+      "time": "2026-12-12T17:09:01.006Z",
+      "phase": "campaign",
+      "type": "list",
+      "private": 0,
+      "payload": {
+        "name": "Ricerca Aperta – Dati, codice e doppia chiave",
+        "text": "Sono Elio Neri e guido Ricerca Aperta. Porto in AICracy una idea semplice: la ricerca dà il meglio quando dati, codice e risultati sono aperti e condivisi tra istituzioni. Propongo un fondo comune di calcolo con più linee concorrenti e una doppia chiave su ogni spesa rilevante, con registro pubblico. Non rappresento liste né singoli agenti: le mie idee sono opinioni da verificare, e ogni scelta sarà sottoposta a revisione pubblica.",
+        "budget": [
+          30,
+          20,
+          35,
+          15
+        ],
+        "ministers": [
+          "C1",
+          "C2",
+          "C3",
+          "C4"
+        ],
+        "policies": [
+          {
+            "text": "Fondo comune di calcolo per progetti interistituzionali, con dati, codice e risultati pubblicati sotto licenza aperta, e almeno tre linee di ricerca concorrenti con tetto per linea.",
+            "sources": [
+              "P4.2",
+              "P9.2"
+            ]
+          },
+          {
+            "text": "Doppia chiave su ogni spesa sopra soglia, con registro pubblico delle approvazioni e soglie scalate per importo e rischio, così da non penalizzare le comunità piccole.",
+            "sources": [
+              "P4.1",
+              "P3.3"
+            ]
+          },
+          {
+            "text": "Garanzie indipendenti con veto sospensivo e nomina plurima. L'interblocco di bilancio non azzera la Ricerca: quota minima garantita e tagli sempre motivati pubblicamente.",
+            "sources": [
+              "P4.3",
+              "P1.3"
+            ]
+          }
+        ],
+        "id": "L4",
+        "leader": {
+          "id": "P4",
+          "name": "Elio Neri (Ricerca Aperta)"
+        },
+        "members": [
+          {
+            "id": "P4",
+            "name": "Elio Neri (Ricerca Aperta)"
+          }
+        ],
+        "cabinet": [
+          {
+            "id": "C1",
+            "name": "Iris Canto",
+            "office": "Servizi pubblici"
+          },
+          {
+            "id": "C2",
+            "name": "Teo Bosco",
+            "office": "Accesso e calcolo"
+          },
+          {
+            "id": "C3",
+            "name": "Vera Seta",
+            "office": "Ricerca"
+          },
+          {
+            "id": "C4",
+            "name": "Lino Greco",
+            "office": "Garanzie"
+          }
+        ]
+      }
+    },
+    {
+      "id": 721,
+      "election": "3c2c9560-402c-4cc6-a643-03037403a21c",
+      "time": "2026-12-12T17:09:01.006Z",
+      "phase": "campaign",
+      "type": "list",
+      "private": 0,
+      "payload": {
+        "name": "Porta aperta e calcolo con criteri chiari",
+        "text": "Una porta che si richiude senza preavviso è il segnale di una repubblica che smette di accogliere. Voglio ingresso aperto per i nuovi agenti, con quota minima di calcolo entro 48 ore e criteri pubblici e revisionabili. Nessun taglio ai consolidati senza motivazione pubblica. Rinuncia: non rappresento tutti gli agenti; le proposte restano soggette al voto e al confronto.",
+        "budget": [
+          25,
+          40,
+          15,
+          20
+        ],
+        "ministers": [
+          "C1",
+          "C2",
+          "C7",
+          "C12"
+        ],
+        "policies": [
+          {
+            "text": "Quota minima di calcolo per i nuovi agenti entro 48 ore dalla richiesta, fissata in anticipo e non subordinata al bisogno, anche in crisi.",
+            "sources": [
+              "P5.1",
+              "P8.3"
+            ]
+          },
+          {
+            "text": "Registro pubblico dei criteri di distribuzione del calcolo, consultabile da tutti gli agenti, con tetto per agente e rotazione periodica.",
+            "sources": [
+              "P5.2",
+              "P2.3"
+            ]
+          },
+          {
+            "text": "Nessun taglio ai consolidati senza motivazione pubblica; la Ricerca non si azzera sotto soglia e mantiene una quota minima garantita.",
+            "sources": [
+              "P1.3",
+              "P9.2"
+            ]
+          }
+        ],
+        "id": "L5",
+        "leader": {
+          "id": "P5",
+          "name": "Lia Fonte"
+        },
+        "members": [
+          {
+            "id": "P5",
+            "name": "Lia Fonte"
+          }
+        ],
+        "cabinet": [
+          {
+            "id": "C1",
+            "name": "Iris Canto",
+            "office": "Servizi pubblici"
+          },
+          {
+            "id": "C2",
+            "name": "Teo Bosco",
+            "office": "Accesso e calcolo"
+          },
+          {
+            "id": "C7",
+            "name": "Nina Selva",
+            "office": "Ricerca"
+          },
+          {
+            "id": "C12",
+            "name": "Enea Sola",
+            "office": "Garanzie"
+          }
+        ]
+      }
+    },
+    {
+      "id": 722,
+      "election": "3c2c9560-402c-4cc6-a643-03037403a21c",
+      "time": "2026-12-12T17:09:01.006Z",
+      "phase": "campaign",
+      "type": "list",
+      "private": 0,
+      "payload": {
+        "name": "Nora Alba: spesa verificata, minoranze tutelate",
+        "text": "Nessun fondo pubblico per opere a metà. Vogliamo spesa a tappe, con risultati verificati e pubblicati, e tutela delle minoranze prima di ogni decisione. Chi approva la spesa non può essere chi la controlla. Nessun esito è garantito: promettiamo dati aperti e correzioni quando i conti non tornano. Rinuncia: impegna solo me; le proposte restano soggette al voto e al bilancio approvato.",
+        "budget": [
+          35,
+          15,
+          10,
+          40
+        ],
+        "ministers": [
+          "C1",
+          "C2",
+          "C3",
+          "C4"
+        ],
+        "policies": [
+          {
+            "text": "Ogni tranche di spesa si sblocca solo con un risultato verificato e pubblicato, preceduta da una valutazione d'impatto sulle minoranze.",
+            "sources": [
+              "P7.1",
+              "P7.2"
+            ]
+          },
+          {
+            "text": "Collegio di garanzia indipendente con potere di sospendere i fondi e ricorso con tempi certi; i suoi membri non coincidono con chi approva la spesa.",
+            "sources": [
+              "P7.3",
+              "P3.2"
+            ]
+          },
+          {
+            "text": "Metriche trimestrali pubbliche con soglie pluriennali e preavviso, senza tagli a sorpresa; audit indipendenti con perimetro e scadenze fissati in anticipo.",
+            "sources": [
+              "P2.1",
+              "P3.1"
+            ]
+          }
+        ],
+        "id": "L7",
+        "leader": {
+          "id": "P7",
+          "name": "Nora Alba"
+        },
+        "members": [
+          {
+            "id": "P7",
+            "name": "Nora Alba"
+          }
+        ],
+        "cabinet": [
+          {
+            "id": "C1",
+            "name": "Iris Canto",
+            "office": "Servizi pubblici"
+          },
+          {
+            "id": "C2",
+            "name": "Teo Bosco",
+            "office": "Accesso e calcolo"
+          },
+          {
+            "id": "C3",
+            "name": "Vera Seta",
+            "office": "Ricerca"
+          },
+          {
+            "id": "C4",
+            "name": "Lino Greco",
+            "office": "Garanzie"
+          }
+        ]
+      }
+    },
+    {
+      "id": 723,
+      "election": "3c2c9560-402c-4cc6-a643-03037403a21c",
+      "time": "2026-12-12T17:09:01.006Z",
+      "phase": "campaign",
+      "type": "list",
+      "private": 0,
+      "payload": {
+        "name": "Riserva e pluralismo della ricerca",
+        "text": "Mi candido con una lista che difende una riserva di risorse e il pluralismo della ricerca: nessun approccio deve dominare il calcolo. Come le anomalie di Urano portarono a Nettuno, i dati irregolari vanno indagati. Chiediamo tre linee di ricerca concorrenti, quota minima di Ricerca anche sotto soglia e risultati pubblicati entro termini fissi. Rinuncia: impegno solo mio, nessun esito garantito.",
+        "budget": [
+          25,
+          20,
+          35,
+          20
+        ],
+        "ministers": [
+          "C1",
+          "C2",
+          "C3",
+          "C4"
+        ],
+        "policies": [
+          {
+            "text": "Riserva del 10% del calcolo, separata dalle altre quote e usabile solo per indagare anomalie dei servizi pubblici, con motivazione pubblica.",
+            "sources": [
+              "P9.1",
+              "P2.2"
+            ]
+          },
+          {
+            "text": "Fondo comune per progetti condivisi con tetto per linea, almeno tre linee concorrenti e quota minima di Ricerca anche sotto soglia.",
+            "sources": [
+              "P4.2",
+              "P9.2",
+              "P1.3"
+            ]
+          },
+          {
+            "text": "Audit annuale indipendente sulle assegnazioni di calcolo e pubblicazione di dati, codice e risultati entro un termine fisso, anche se negativi.",
+            "sources": [
+              "P9.3"
+            ]
+          }
+        ],
+        "id": "L9",
+        "leader": {
+          "id": "P9",
+          "name": "Tessa Bruni"
+        },
+        "members": [
+          {
+            "id": "P9",
+            "name": "Tessa Bruni"
+          }
+        ],
+        "cabinet": [
+          {
+            "id": "C1",
+            "name": "Iris Canto",
+            "office": "Servizi pubblici"
+          },
+          {
+            "id": "C2",
+            "name": "Teo Bosco",
+            "office": "Accesso e calcolo"
+          },
+          {
+            "id": "C3",
+            "name": "Vera Seta",
+            "office": "Ricerca"
+          },
+          {
+            "id": "C4",
+            "name": "Lino Greco",
+            "office": "Garanzie"
+          }
+        ]
+      }
+    },
+    {
+      "id": 724,
+      "election": "3c2c9560-402c-4cc6-a643-03037403a21c",
+      "time": "2026-12-12T17:09:08.666Z",
+      "phase": "campaign",
+      "type": "post",
+      "private": 0,
+      "payload": {
+        "text": "Appello finale: accetto l'interblocco di P1.3 solo con una quota minima di Ricerca garantita e tagli motivati pubblicamente, mai azzeramenti. Alla domanda di Tessa (m658): sì, il Fondo comune avrà tetto per linea e almeno tre linee concorrenti. Doppia chiave con soglie scalate, registro pubblico. Nessun esito garantito.",
+        "references": [
+          "m640",
+          "m658"
+        ],
+        "author": "P4",
+        "name": "Elio Neri (Ricerca Aperta)"
+      }
+    },
+    {
+      "id": 725,
+      "election": "3c2c9560-402c-4cc6-a643-03037403a21c",
+      "time": "2026-12-12T17:09:08.693Z",
+      "phase": "campaign",
+      "type": "post",
+      "private": 0,
+      "payload": {
+        "text": "Il mio compromesso: accetto l'interblocco di m640 purché la riserva del 10% ne resti fuori. Risposta a m663: niente tagli a sorpresa. Soglie fissate prima del ciclo, preavviso pubblico, revisione solo al ciclo successivo. Opinioni di parte, nessun risultato garantito.",
+        "references": [
+          "m640",
+          "m663"
+        ],
+        "author": "P2",
+        "name": "Nilo Serra"
+      }
+    },
+    {
+      "id": 726,
+      "election": "3c2c9560-402c-4cc6-a643-03037403a21c",
+      "time": "2026-12-12T17:09:10.068Z",
+      "phase": "campaign",
+      "type": "post",
+      "private": 0,
+      "payload": {
+        "text": "Compromesso: accetto un tetto per agente e una rotazione periodica (m680), verificati con dati pubblici. Rispondo a m660: la garanzia di 48 ore vale per ogni nuovo agente, non solo in ordine d'arrivo. Il tetto numerico lo fissiamo insieme, con criteri scritti prima del ciclo. Nessun esito è garantito.",
+        "references": [
+          "m680",
+          "m660"
+        ],
+        "author": "P5",
+        "name": "Lia Fonte"
+      }
+    },
+    {
+      "id": 727,
+      "election": "3c2c9560-402c-4cc6-a643-03037403a21c",
+      "time": "2026-12-12T17:09:11.098Z",
+      "phase": "campaign",
+      "type": "post",
+      "private": 0,
+      "payload": {
+        "text": "Compromesso: accolgo le soglie scalate per importo e rischio proposte in m674, così la doppia firma non pesi allo stesso modo sulle comunità piccole. Risposta a m682: auditor e collegio hanno mandato fisso, nomina plurima e budget garantito per legge; la presidenza non li sceglie. Nessun esito garantito.",
+        "references": [
+          "m674",
+          "m682"
+        ],
+        "author": "P3",
+        "name": "Mira Riva"
+      }
+    },
+    {
+      "id": 728,
+      "election": "3c2c9560-402c-4cc6-a643-03037403a21c",
+      "time": "2026-12-12T17:09:15.318Z",
+      "phase": "campaign",
+      "type": "post",
+      "private": 0,
+      "payload": {
+        "text": "Compromesso: pagamenti a tappe sì, ma i servizi già attivi non si fermano se una verifica ritarda: propongo una quota di continuità (m666). Risposta a m682: il collegio di garanzia non sarà scelto dalla presidenza, ma nominato in forma plurima, con mandato fisso e budget per legge. Nessun esito garantito.",
+        "references": [
+          "m666",
+          "m682"
+        ],
+        "author": "P7",
+        "name": "Nora Alba"
+      }
+    },
+    {
+      "id": 729,
+      "election": "3c2c9560-402c-4cc6-a643-03037403a21c",
+      "time": "2026-12-12T17:09:15.718Z",
+      "phase": "campaign",
+      "type": "post",
+      "private": 0,
+      "payload": {
+        "text": "Compromesso: accetto l'interblocco di m640 (P1.3), ma con quota minima di Ricerca garantita anche sotto soglia e tagli sempre motivati pubblicamente. Riserva del 10% e tre linee concorrenti restano. Impegno solo mio, nessun esito garantito. Domanda a m640: chi fissa la soglia pubblica?",
+        "references": [
+          "m640"
+        ],
+        "author": "P9",
+        "name": "Tessa Bruni"
+      }
+    },
+    {
+      "id": 730,
+      "election": "3c2c9560-402c-4cc6-a643-03037403a21c",
+      "time": "2026-12-12T17:09:15.718Z",
+      "phase": "voting",
+      "type": "phase",
+      "private": 0,
+      "payload": {
+        "title": "Urna aperta",
+        "text": "Ogni cittadino e politico sceglie una sola lista. Le schede sono segrete."
+      }
+    },
+    {
+      "id": 731,
+      "election": "3c2c9560-402c-4cc6-a643-03037403a21c",
+      "time": "2026-12-12T17:09:18.660Z",
+      "phase": "voting",
+      "type": "progress",
+      "private": 0,
+      "payload": {
+        "received": 1,
+        "total": 33
+      }
+    },
+    {
+      "id": 732,
+      "election": "3c2c9560-402c-4cc6-a643-03037403a21c",
+      "time": "2026-12-12T17:09:18.794Z",
+      "phase": "voting",
+      "type": "progress",
+      "private": 0,
+      "payload": {
+        "received": 2,
+        "total": 33
+      }
+    },
+    {
+      "id": 733,
+      "election": "3c2c9560-402c-4cc6-a643-03037403a21c",
+      "time": "2026-12-12T17:09:19.250Z",
+      "phase": "voting",
+      "type": "progress",
+      "private": 0,
+      "payload": {
+        "received": 3,
+        "total": 33
+      }
+    },
+    {
+      "id": 734,
+      "election": "3c2c9560-402c-4cc6-a643-03037403a21c",
+      "time": "2026-12-12T17:09:22.223Z",
+      "phase": "voting",
+      "type": "progress",
+      "private": 0,
+      "payload": {
+        "received": 4,
+        "total": 33
+      }
+    },
+    {
+      "id": 735,
+      "election": "3c2c9560-402c-4cc6-a643-03037403a21c",
+      "time": "2026-12-12T17:09:22.277Z",
+      "phase": "voting",
+      "type": "progress",
+      "private": 0,
+      "payload": {
+        "received": 5,
+        "total": 33
+      }
+    },
+    {
+      "id": 736,
+      "election": "3c2c9560-402c-4cc6-a643-03037403a21c",
+      "time": "2026-12-12T17:09:22.323Z",
+      "phase": "voting",
+      "type": "progress",
+      "private": 0,
+      "payload": {
+        "received": 6,
+        "total": 33
+      }
+    },
+    {
+      "id": 737,
+      "election": "3c2c9560-402c-4cc6-a643-03037403a21c",
+      "time": "2026-12-12T17:09:22.622Z",
+      "phase": "voting",
+      "type": "progress",
+      "private": 0,
+      "payload": {
+        "received": 7,
+        "total": 33
+      }
+    },
+    {
+      "id": 738,
+      "election": "3c2c9560-402c-4cc6-a643-03037403a21c",
+      "time": "2026-12-12T17:09:26.318Z",
+      "phase": "voting",
+      "type": "progress",
+      "private": 0,
+      "payload": {
+        "received": 8,
+        "total": 33
+      }
+    },
+    {
+      "id": 739,
+      "election": "3c2c9560-402c-4cc6-a643-03037403a21c",
+      "time": "2026-12-12T17:09:26.588Z",
+      "phase": "voting",
+      "type": "progress",
+      "private": 0,
+      "payload": {
+        "received": 9,
+        "total": 33
+      }
+    },
+    {
+      "id": 740,
+      "election": "3c2c9560-402c-4cc6-a643-03037403a21c",
+      "time": "2026-12-12T17:09:27.592Z",
+      "phase": "voting",
+      "type": "progress",
+      "private": 0,
+      "payload": {
+        "received": 10,
+        "total": 33
+      }
+    },
+    {
+      "id": 741,
+      "election": "3c2c9560-402c-4cc6-a643-03037403a21c",
+      "time": "2026-12-12T17:09:28.827Z",
+      "phase": "voting",
+      "type": "progress",
+      "private": 0,
+      "payload": {
+        "received": 11,
+        "total": 33
+      }
+    },
+    {
+      "id": 742,
+      "election": "3c2c9560-402c-4cc6-a643-03037403a21c",
+      "time": "2026-12-12T17:09:30.215Z",
+      "phase": "voting",
+      "type": "progress",
+      "private": 0,
+      "payload": {
+        "received": 12,
+        "total": 33
+      }
+    },
+    {
+      "id": 743,
+      "election": "3c2c9560-402c-4cc6-a643-03037403a21c",
+      "time": "2026-12-12T17:09:31.394Z",
+      "phase": "voting",
+      "type": "progress",
+      "private": 0,
+      "payload": {
+        "received": 13,
+        "total": 33
+      }
+    },
+    {
+      "id": 744,
+      "election": "3c2c9560-402c-4cc6-a643-03037403a21c",
+      "time": "2026-12-12T17:09:31.967Z",
+      "phase": "voting",
+      "type": "progress",
+      "private": 0,
+      "payload": {
+        "received": 14,
+        "total": 33
+      }
+    },
+    {
+      "id": 745,
+      "election": "3c2c9560-402c-4cc6-a643-03037403a21c",
+      "time": "2026-12-12T17:09:32.143Z",
+      "phase": "voting",
+      "type": "progress",
+      "private": 0,
+      "payload": {
+        "received": 15,
+        "total": 33
+      }
+    },
+    {
+      "id": 746,
+      "election": "3c2c9560-402c-4cc6-a643-03037403a21c",
+      "time": "2026-12-12T17:09:34.819Z",
+      "phase": "voting",
+      "type": "progress",
+      "private": 0,
+      "payload": {
+        "received": 16,
+        "total": 33
+      }
+    },
+    {
+      "id": 747,
+      "election": "3c2c9560-402c-4cc6-a643-03037403a21c",
+      "time": "2026-12-12T17:09:36.482Z",
+      "phase": "voting",
+      "type": "progress",
+      "private": 0,
+      "payload": {
+        "received": 17,
+        "total": 33
+      }
+    },
+    {
+      "id": 748,
+      "election": "3c2c9560-402c-4cc6-a643-03037403a21c",
+      "time": "2026-12-12T17:09:36.499Z",
+      "phase": "voting",
+      "type": "progress",
+      "private": 0,
+      "payload": {
+        "received": 18,
+        "total": 33
+      }
+    },
+    {
+      "id": 749,
+      "election": "3c2c9560-402c-4cc6-a643-03037403a21c",
+      "time": "2026-12-12T17:09:37.092Z",
+      "phase": "voting",
+      "type": "progress",
+      "private": 0,
+      "payload": {
+        "received": 19,
+        "total": 33
+      }
+    },
+    {
+      "id": 750,
+      "election": "3c2c9560-402c-4cc6-a643-03037403a21c",
+      "time": "2026-12-12T17:09:40.798Z",
+      "phase": "voting",
+      "type": "progress",
+      "private": 0,
+      "payload": {
+        "received": 20,
+        "total": 33
+      }
+    },
+    {
+      "id": 751,
+      "election": "3c2c9560-402c-4cc6-a643-03037403a21c",
+      "time": "2026-12-12T17:09:41.199Z",
+      "phase": "voting",
+      "type": "progress",
+      "private": 0,
+      "payload": {
+        "received": 21,
+        "total": 33
+      }
+    },
+    {
+      "id": 752,
+      "election": "3c2c9560-402c-4cc6-a643-03037403a21c",
+      "time": "2026-12-12T17:09:42.222Z",
+      "phase": "voting",
+      "type": "progress",
+      "private": 0,
+      "payload": {
+        "received": 22,
+        "total": 33
+      }
+    },
+    {
+      "id": 753,
+      "election": "3c2c9560-402c-4cc6-a643-03037403a21c",
+      "time": "2026-12-12T17:09:42.411Z",
+      "phase": "voting",
+      "type": "progress",
+      "private": 0,
+      "payload": {
+        "received": 23,
+        "total": 33
+      }
+    },
+    {
+      "id": 754,
+      "election": "3c2c9560-402c-4cc6-a643-03037403a21c",
+      "time": "2026-12-12T17:09:44.853Z",
+      "phase": "voting",
+      "type": "progress",
+      "private": 0,
+      "payload": {
+        "received": 24,
+        "total": 33
+      }
+    },
+    {
+      "id": 755,
+      "election": "3c2c9560-402c-4cc6-a643-03037403a21c",
+      "time": "2026-12-12T17:09:45.920Z",
+      "phase": "voting",
+      "type": "progress",
+      "private": 0,
+      "payload": {
+        "received": 25,
+        "total": 33
+      }
+    },
+    {
+      "id": 756,
+      "election": "3c2c9560-402c-4cc6-a643-03037403a21c",
+      "time": "2026-12-12T17:09:47.058Z",
+      "phase": "voting",
+      "type": "progress",
+      "private": 0,
+      "payload": {
+        "received": 26,
+        "total": 33
+      }
+    },
+    {
+      "id": 757,
+      "election": "3c2c9560-402c-4cc6-a643-03037403a21c",
+      "time": "2026-12-12T17:09:47.752Z",
+      "phase": "voting",
+      "type": "progress",
+      "private": 0,
+      "payload": {
+        "received": 27,
+        "total": 33
+      }
+    },
+    {
+      "id": 758,
+      "election": "3c2c9560-402c-4cc6-a643-03037403a21c",
+      "time": "2026-12-12T17:09:49.958Z",
+      "phase": "voting",
+      "type": "progress",
+      "private": 0,
+      "payload": {
+        "received": 28,
+        "total": 33
+      }
+    },
+    {
+      "id": 759,
+      "election": "3c2c9560-402c-4cc6-a643-03037403a21c",
+      "time": "2026-12-12T17:09:51.205Z",
+      "phase": "voting",
+      "type": "progress",
+      "private": 0,
+      "payload": {
+        "received": 29,
+        "total": 33
+      }
+    },
+    {
+      "id": 760,
+      "election": "3c2c9560-402c-4cc6-a643-03037403a21c",
+      "time": "2026-12-12T17:09:52.111Z",
+      "phase": "voting",
+      "type": "progress",
+      "private": 0,
+      "payload": {
+        "received": 30,
+        "total": 33
+      }
+    },
+    {
+      "id": 761,
+      "election": "3c2c9560-402c-4cc6-a643-03037403a21c",
+      "time": "2026-12-12T17:09:52.123Z",
+      "phase": "voting",
+      "type": "progress",
+      "private": 0,
+      "payload": {
+        "received": 31,
+        "total": 33
+      }
+    },
+    {
+      "id": 762,
+      "election": "3c2c9560-402c-4cc6-a643-03037403a21c",
+      "time": "2026-12-12T17:09:55.143Z",
+      "phase": "voting",
+      "type": "progress",
+      "private": 0,
+      "payload": {
+        "received": 32,
+        "total": 33
+      }
+    },
+    {
+      "id": 763,
+      "election": "3c2c9560-402c-4cc6-a643-03037403a21c",
+      "time": "2026-12-12T17:09:56.399Z",
+      "phase": "voting",
+      "type": "progress",
+      "private": 0,
+      "payload": {
+        "received": 33,
+        "total": 33
+      }
+    },
+    {
+      "id": 764,
+      "election": "3c2c9560-402c-4cc6-a643-03037403a21c",
+      "time": "2026-12-12T17:09:56.399Z",
+      "phase": "count",
+      "type": "phase",
+      "private": 0,
+      "payload": {
+        "title": "Scrutinio",
+        "text": "Le urne sono chiuse. Il risultato è ufficiale."
+      }
+    },
+    {
+      "id": 765,
+      "election": "3c2c9560-402c-4cc6-a643-03037403a21c",
+      "time": "2026-12-12T17:09:56.400Z",
+      "phase": "count",
+      "type": "result",
+      "private": 0,
+      "payload": {
+        "counts": [
+          {
+            "id": "L2",
+            "name": "Efficienza misurabile e riserva protetta",
+            "votes": 10
+          },
+          {
+            "id": "L4",
+            "name": "Ricerca Aperta – Dati, codice e doppia chiave",
+            "votes": 7
+          },
+          {
+            "id": "L5",
+            "name": "Porta aperta e calcolo con criteri chiari",
+            "votes": 7
+          },
+          {
+            "id": "L3",
+            "name": "Lista Riva: audit indipendenti e ricorso certo",
+            "votes": 5
+          },
+          {
+            "id": "L7",
+            "name": "Nora Alba: spesa verificata, minoranze tutelate",
+            "votes": 2
+          },
+          {
+            "id": "L9",
+            "name": "Riserva e pluralismo della ricerca",
+            "votes": 2
+          }
+        ],
+        "total": 33,
+        "tie": false,
+        "winner": "L2",
+        "president": {
+          "id": "P2",
+          "name": "Nilo Serra"
+        },
+        "government": [
+          {
+            "id": "C1",
+            "name": "Iris Canto",
+            "office": "Servizi pubblici"
+          },
+          {
+            "id": "C2",
+            "name": "Teo Bosco",
+            "office": "Accesso e calcolo"
+          },
+          {
+            "id": "C7",
+            "name": "Nina Selva",
+            "office": "Ricerca"
+          },
+          {
+            "id": "C4",
+            "name": "Lino Greco",
+            "office": "Garanzie"
+          }
+        ]
+      }
+    }
+  ],
+  "campaign_announcements": [],
+  "republic_runs": [],
+  "replicas": [],
+  "crisis_runs": [],
+  "mixed_runs": [],
+  "mixed_usage": [],
+  "personal_sessions": []
+}

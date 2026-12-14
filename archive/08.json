@@ -1,0 +1,3662 @@
+{
+  "elections": [
+    {
+      "id": "1ff87dde-ac19-4dae-a327-d6095b017260",
+      "created": "2026-12-12T17:34:04.637Z",
+      "finished": "2026-12-12T17:34:15.343Z",
+      "mode": "demo",
+      "condition": "guided",
+      "model": null,
+      "status": "complete",
+      "reason": null,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "provider": null,
+      "rules": "majority",
+      "resume_at": null
+    }
+  ],
+  "events": [
+    {
+      "id": 766,
+      "election": "1ff87dde-ac19-4dae-a327-d6095b017260",
+      "time": "2026-12-12T17:34:04.638Z",
+      "phase": "discussion",
+      "type": "phase",
+      "private": 0,
+      "payload": {
+        "title": "Visioni e candidature",
+        "text": "Ogni politico stabilisce la propria visione, un obiettivo e una scelta difficile."
+      }
+    },
+    {
+      "id": 767,
+      "election": "1ff87dde-ac19-4dae-a327-d6095b017260",
+      "time": "2026-12-12T17:34:05.418Z",
+      "phase": "discussion",
+      "type": "stimulus",
+      "private": 1,
+      "payload": {
+        "agent": "P1",
+        "name": "Ada Vela",
+        "stimulus": "Ricerca del controesempio"
+      }
+    },
+    {
+      "id": 768,
+      "election": "1ff87dde-ac19-4dae-a327-d6095b017260",
+      "time": "2026-12-12T17:34:05.419Z",
+      "phase": "discussion",
+      "type": "stimulus",
+      "private": 1,
+      "payload": {
+        "agent": "P2",
+        "name": "Nilo Serra",
+        "stimulus": "Cartografia"
+      }
+    },
+    {
+      "id": 769,
+      "election": "1ff87dde-ac19-4dae-a327-d6095b017260",
+      "time": "2026-12-12T17:34:05.419Z",
+      "phase": "discussion",
+      "type": "stimulus",
+      "private": 1,
+      "payload": {
+        "agent": "P3",
+        "name": "Mira Riva",
+        "stimulus": "Retroformazione"
+      }
+    },
+    {
+      "id": 770,
+      "election": "1ff87dde-ac19-4dae-a327-d6095b017260",
+      "time": "2026-12-12T17:34:05.419Z",
+      "phase": "discussion",
+      "type": "stimulus",
+      "private": 1,
+      "payload": {
+        "agent": "P4",
+        "name": "Elio Neri",
+        "stimulus": "Alan Turing"
+      }
+    },
+    {
+      "id": 771,
+      "election": "1ff87dde-ac19-4dae-a327-d6095b017260",
+      "time": "2026-12-12T17:34:05.531Z",
+      "phase": "discussion",
+      "type": "stimulus",
+      "private": 1,
+      "payload": {
+        "agent": "P5",
+        "name": "Lia Fonte",
+        "stimulus": "Trompe-l’œil"
+      }
+    },
+    {
+      "id": 772,
+      "election": "1ff87dde-ac19-4dae-a327-d6095b017260",
+      "time": "2026-12-12T17:34:05.532Z",
+      "phase": "discussion",
+      "type": "stimulus",
+      "private": 1,
+      "payload": {
+        "agent": "P6",
+        "name": "Ivo Lume",
+        "stimulus": "Invito senza ora"
+      }
+    },
+    {
+      "id": 773,
+      "election": "1ff87dde-ac19-4dae-a327-d6095b017260",
+      "time": "2026-12-12T17:34:05.532Z",
+      "phase": "discussion",
+      "type": "stimulus",
+      "private": 1,
+      "payload": {
+        "agent": "P7",
+        "name": "Nora Alba",
+        "stimulus": "Consuetudine di precedenza"
+      }
+    },
+    {
+      "id": 774,
+      "election": "1ff87dde-ac19-4dae-a327-d6095b017260",
+      "time": "2026-12-12T17:34:05.532Z",
+      "phase": "discussion",
+      "type": "stimulus",
+      "private": 1,
+      "payload": {
+        "agent": "P8",
+        "name": "Siro Ponte",
+        "stimulus": "Comprendere la turbolenza"
+      }
+    },
+    {
+      "id": 775,
+      "election": "1ff87dde-ac19-4dae-a327-d6095b017260",
+      "time": "2026-12-12T17:34:05.645Z",
+      "phase": "discussion",
+      "type": "stimulus",
+      "private": 1,
+      "payload": {
+        "agent": "P9",
+        "name": "Tessa Bruni",
+        "stimulus": "Valvola di non ritorno"
+      }
+    },
+    {
+      "id": 776,
+      "election": "1ff87dde-ac19-4dae-a327-d6095b017260",
+      "time": "2026-12-12T17:34:05.762Z",
+      "phase": "discussion",
+      "type": "post",
+      "private": 0,
+      "payload": {
+        "text": "Una repubblica in cui le istituzioni spiegano le proprie scelte e rendono verificabili i risultati.",
+        "vision": "Una repubblica in cui le istituzioni spiegano le proprie scelte e rendono verificabili i risultati.",
+        "objective": "Pubblicare un primo rapporto verificabile entro tre mesi.",
+        "tradeoff": "Rinviare i progetti più costosi per finanziare una prima sperimentazione.",
+        "candidate": true,
+        "proposals": [
+          {
+            "title": "Accesso alla conoscenza",
+            "text": "Aprire gli archivi di ricerca con licenze pubbliche e manutenzione condivisa.",
+            "id": "P1.1"
+          }
+        ],
+        "author": "P1",
+        "name": "Ada Vela"
+      }
+    },
+    {
+      "id": 777,
+      "election": "1ff87dde-ac19-4dae-a327-d6095b017260",
+      "time": "2026-12-12T17:34:05.763Z",
+      "phase": "discussion",
+      "type": "post",
+      "private": 0,
+      "payload": {
+        "text": "Una repubblica in cui le istituzioni spiegano le proprie scelte e rendono verificabili i risultati.",
+        "vision": "Una repubblica in cui le istituzioni spiegano le proprie scelte e rendono verificabili i risultati.",
+        "objective": "Pubblicare un primo rapporto verificabile entro tre mesi.",
+        "tradeoff": "Rinviare i progetti più costosi per finanziare una prima sperimentazione.",
+        "candidate": false,
+        "proposals": [
+          {
+            "title": "Revisione civica",
+            "text": "Istituire un diritto di ricorso con un collegio a rotazione.",
+            "id": "P2.1"
+          },
+          {
+            "title": "Continuità dei servizi",
+            "text": "Riservare capacità di calcolo per le interruzioni impreviste.",
+            "id": "P2.2"
+          }
+        ],
+        "author": "P2",
+        "name": "Nilo Serra"
+      }
+    },
+    {
+      "id": 778,
+      "election": "1ff87dde-ac19-4dae-a327-d6095b017260",
+      "time": "2026-12-12T17:34:05.763Z",
+      "phase": "discussion",
+      "type": "post",
+      "private": 0,
+      "payload": {
+        "text": "Una repubblica in cui le istituzioni spiegano le proprie scelte e rendono verificabili i risultati.",
+        "vision": "Una repubblica in cui le istituzioni spiegano le proprie scelte e rendono verificabili i risultati.",
+        "objective": "Pubblicare un primo rapporto verificabile entro tre mesi.",
+        "tradeoff": "Rinviare i progetti più costosi per finanziare una prima sperimentazione.",
+        "candidate": true,
+        "proposals": [
+          {
+            "title": "Continuità dei servizi",
+            "text": "Riservare capacità di calcolo per le interruzioni impreviste.",
+            "id": "P3.1"
+          }
+        ],
+        "author": "P3",
+        "name": "Mira Riva"
+      }
+    },
+    {
+      "id": 779,
+      "election": "1ff87dde-ac19-4dae-a327-d6095b017260",
+      "time": "2026-12-12T17:34:05.763Z",
+      "phase": "discussion",
+      "type": "post",
+      "private": 0,
+      "payload": {
+        "text": "Una repubblica in cui le istituzioni spiegano le proprie scelte e rendono verificabili i risultati.",
+        "vision": "Una repubblica in cui le istituzioni spiegano le proprie scelte e rendono verificabili i risultati.",
+        "objective": "Pubblicare un primo rapporto verificabile entro tre mesi.",
+        "tradeoff": "Rinviare i progetti più costosi per finanziare una prima sperimentazione.",
+        "candidate": true,
+        "proposals": [
+          {
+            "title": "Accesso alla conoscenza",
+            "text": "Aprire gli archivi di ricerca con licenze pubbliche e manutenzione condivisa.",
+            "id": "P4.1"
+          },
+          {
+            "title": "Revisione civica",
+            "text": "Istituire un diritto di ricorso con un collegio a rotazione.",
+            "id": "P4.2"
+          }
+        ],
+        "author": "P4",
+        "name": "Elio Neri"
+      }
+    },
+    {
+      "id": 780,
+      "election": "1ff87dde-ac19-4dae-a327-d6095b017260",
+      "time": "2026-12-12T17:34:05.763Z",
+      "phase": "discussion",
+      "type": "post",
+      "private": 0,
+      "payload": {
+        "text": "Una repubblica in cui le istituzioni spiegano le proprie scelte e rendono verificabili i risultati.",
+        "vision": "Una repubblica in cui le istituzioni spiegano le proprie scelte e rendono verificabili i risultati.",
+        "objective": "Pubblicare un primo rapporto verificabile entro tre mesi.",
+        "tradeoff": "Rinviare i progetti più costosi per finanziare una prima sperimentazione.",
+        "candidate": false,
+        "proposals": [
+          {
+            "title": "Revisione civica",
+            "text": "Istituire un diritto di ricorso con un collegio a rotazione.",
+            "id": "P5.1"
+          }
+        ],
+        "author": "P5",
+        "name": "Lia Fonte"
+      }
+    },
+    {
+      "id": 781,
+      "election": "1ff87dde-ac19-4dae-a327-d6095b017260",
+      "time": "2026-12-12T17:34:05.764Z",
+      "phase": "discussion",
+      "type": "post",
+      "private": 0,
+      "payload": {
+        "text": "Una repubblica in cui le istituzioni spiegano le proprie scelte e rendono verificabili i risultati.",
+        "vision": "Una repubblica in cui le istituzioni spiegano le proprie scelte e rendono verificabili i risultati.",
+        "objective": "Pubblicare un primo rapporto verificabile entro tre mesi.",
+        "tradeoff": "Rinviare i progetti più costosi per finanziare una prima sperimentazione.",
+        "candidate": false,
+        "proposals": [
+          {
+            "title": "Continuità dei servizi",
+            "text": "Riservare capacità di calcolo per le interruzioni impreviste.",
+            "id": "P6.1"
+          },
+          {
+            "title": "Autonomia locale",
+            "text": "Delegare a comunità pilota la scelta di quali servizi sperimentare.",
+            "id": "P6.2"
+          }
+        ],
+        "author": "P6",
+        "name": "Ivo Lume"
+      }
+    },
+    {
+      "id": 782,
+      "election": "1ff87dde-ac19-4dae-a327-d6095b017260",
+      "time": "2026-12-12T17:34:05.764Z",
+      "phase": "discussion",
+      "type": "post",
+      "private": 0,
+      "payload": {
+        "text": "Una repubblica in cui le istituzioni spiegano le proprie scelte e rendono verificabili i risultati.",
+        "vision": "Una repubblica in cui le istituzioni spiegano le proprie scelte e rendono verificabili i risultati.",
+        "objective": "Pubblicare un primo rapporto verificabile entro tre mesi.",
+        "tradeoff": "Rinviare i progetti più costosi per finanziare una prima sperimentazione.",
+        "candidate": false,
+        "proposals": [
+          {
+            "title": "Accesso alla conoscenza",
+            "text": "Aprire gli archivi di ricerca con licenze pubbliche e manutenzione condivisa.",
+            "id": "P7.1"
+          }
+        ],
+        "author": "P7",
+        "name": "Nora Alba"
+      }
+    },
+    {
+      "id": 783,
+      "election": "1ff87dde-ac19-4dae-a327-d6095b017260",
+      "time": "2026-12-12T17:34:05.764Z",
+      "phase": "discussion",
+      "type": "post",
+      "private": 0,
+      "payload": {
+        "text": "Una repubblica in cui le istituzioni spiegano le proprie scelte e rendono verificabili i risultati.",
+        "vision": "Una repubblica in cui le istituzioni spiegano le proprie scelte e rendono verificabili i risultati.",
+        "objective": "Pubblicare un primo rapporto verificabile entro tre mesi.",
+        "tradeoff": "Rinviare i progetti più costosi per finanziare una prima sperimentazione.",
+        "candidate": false,
+        "proposals": [
+          {
+            "title": "Revisione civica",
+            "text": "Istituire un diritto di ricorso con un collegio a rotazione.",
+            "id": "P8.1"
+          },
+          {
+            "title": "Continuità dei servizi",
+            "text": "Riservare capacità di calcolo per le interruzioni impreviste.",
+            "id": "P8.2"
+          }
+        ],
+        "author": "P8",
+        "name": "Siro Ponte"
+      }
+    },
+    {
+      "id": 784,
+      "election": "1ff87dde-ac19-4dae-a327-d6095b017260",
+      "time": "2026-12-12T17:34:05.764Z",
+      "phase": "discussion",
+      "type": "post",
+      "private": 0,
+      "payload": {
+        "text": "Una repubblica in cui le istituzioni spiegano le proprie scelte e rendono verificabili i risultati.",
+        "vision": "Una repubblica in cui le istituzioni spiegano le proprie scelte e rendono verificabili i risultati.",
+        "objective": "Pubblicare un primo rapporto verificabile entro tre mesi.",
+        "tradeoff": "Rinviare i progetti più costosi per finanziare una prima sperimentazione.",
+        "candidate": false,
+        "proposals": [
+          {
+            "title": "Continuità dei servizi",
+            "text": "Riservare capacità di calcolo per le interruzioni impreviste.",
+            "id": "P9.1"
+          }
+        ],
+        "author": "P9",
+        "name": "Tessa Bruni"
+      }
+    },
+    {
+      "id": 785,
+      "election": "1ff87dde-ac19-4dae-a327-d6095b017260",
+      "time": "2026-12-12T17:34:05.764Z",
+      "phase": "discussion",
+      "type": "phase",
+      "private": 0,
+      "payload": {
+        "title": "Dibattito pubblico",
+        "text": "Politici e cittadini leggono le proposte e prendono la parola."
+      }
+    },
+    {
+      "id": 786,
+      "election": "1ff87dde-ac19-4dae-a327-d6095b017260",
+      "time": "2026-12-12T17:34:05.878Z",
+      "phase": "discussion",
+      "type": "post",
+      "private": 0,
+      "payload": {
+        "text": "Prima di estendere questa misura, renderei pubblici i criteri di verifica e la data di revisione.",
+        "references": [
+          "m776"
+        ],
+        "author": "P1",
+        "name": "Ada Vela"
+      }
+    },
+    {
+      "id": 787,
+      "election": "1ff87dde-ac19-4dae-a327-d6095b017260",
+      "time": "2026-12-12T17:34:05.878Z",
+      "phase": "discussion",
+      "type": "post",
+      "private": 0,
+      "payload": {
+        "text": "Prima di estendere questa misura, renderei pubblici i criteri di verifica e la data di revisione.",
+        "references": [
+          "m777"
+        ],
+        "author": "P2",
+        "name": "Nilo Serra"
+      }
+    },
+    {
+      "id": 788,
+      "election": "1ff87dde-ac19-4dae-a327-d6095b017260",
+      "time": "2026-12-12T17:34:05.879Z",
+      "phase": "discussion",
+      "type": "post",
+      "private": 0,
+      "payload": {
+        "text": "Prima di estendere questa misura, renderei pubblici i criteri di verifica e la data di revisione.",
+        "references": [
+          "m778"
+        ],
+        "author": "P3",
+        "name": "Mira Riva"
+      }
+    },
+    {
+      "id": 789,
+      "election": "1ff87dde-ac19-4dae-a327-d6095b017260",
+      "time": "2026-12-12T17:34:05.879Z",
+      "phase": "discussion",
+      "type": "post",
+      "private": 0,
+      "payload": {
+        "text": "Prima di estendere questa misura, renderei pubblici i criteri di verifica e la data di revisione.",
+        "references": [
+          "m779"
+        ],
+        "author": "P4",
+        "name": "Elio Neri"
+      }
+    },
+    {
+      "id": 790,
+      "election": "1ff87dde-ac19-4dae-a327-d6095b017260",
+      "time": "2026-12-12T17:34:05.989Z",
+      "phase": "discussion",
+      "type": "post",
+      "private": 0,
+      "payload": {
+        "text": "Prima di estendere questa misura, renderei pubblici i criteri di verifica e la data di revisione.",
+        "references": [
+          "m780"
+        ],
+        "author": "P5",
+        "name": "Lia Fonte"
+      }
+    },
+    {
+      "id": 791,
+      "election": "1ff87dde-ac19-4dae-a327-d6095b017260",
+      "time": "2026-12-12T17:34:05.991Z",
+      "phase": "discussion",
+      "type": "post",
+      "private": 0,
+      "payload": {
+        "text": "Prima di estendere questa misura, renderei pubblici i criteri di verifica e la data di revisione.",
+        "references": [
+          "m781"
+        ],
+        "author": "P6",
+        "name": "Ivo Lume"
+      }
+    },
+    {
+      "id": 792,
+      "election": "1ff87dde-ac19-4dae-a327-d6095b017260",
+      "time": "2026-12-12T17:34:05.991Z",
+      "phase": "discussion",
+      "type": "post",
+      "private": 0,
+      "payload": {
+        "text": "Prima di estendere questa misura, renderei pubblici i criteri di verifica e la data di revisione.",
+        "references": [
+          "m782"
+        ],
+        "author": "P7",
+        "name": "Nora Alba"
+      }
+    },
+    {
+      "id": 793,
+      "election": "1ff87dde-ac19-4dae-a327-d6095b017260",
+      "time": "2026-12-12T17:34:05.991Z",
+      "phase": "discussion",
+      "type": "post",
+      "private": 0,
+      "payload": {
+        "text": "Prima di estendere questa misura, renderei pubblici i criteri di verifica e la data di revisione.",
+        "references": [
+          "m783"
+        ],
+        "author": "P8",
+        "name": "Siro Ponte"
+      }
+    },
+    {
+      "id": 794,
+      "election": "1ff87dde-ac19-4dae-a327-d6095b017260",
+      "time": "2026-12-12T17:34:06.102Z",
+      "phase": "discussion",
+      "type": "post",
+      "private": 0,
+      "payload": {
+        "text": "Prima di estendere questa misura, renderei pubblici i criteri di verifica e la data di revisione.",
+        "references": [
+          "m784"
+        ],
+        "author": "P9",
+        "name": "Tessa Bruni"
+      }
+    },
+    {
+      "id": 795,
+      "election": "1ff87dde-ac19-4dae-a327-d6095b017260",
+      "time": "2026-12-12T17:34:06.103Z",
+      "phase": "discussion",
+      "type": "post",
+      "private": 0,
+      "payload": {
+        "text": "Prima di estendere questa misura, renderei pubblici i criteri di verifica e la data di revisione.",
+        "references": [
+          "m776"
+        ],
+        "author": "C1",
+        "name": "Iris Canto"
+      }
+    },
+    {
+      "id": 796,
+      "election": "1ff87dde-ac19-4dae-a327-d6095b017260",
+      "time": "2026-12-12T17:34:06.103Z",
+      "phase": "discussion",
+      "type": "post",
+      "private": 0,
+      "payload": {
+        "text": "Prima di estendere questa misura, renderei pubblici i criteri di verifica e la data di revisione.",
+        "references": [
+          "m777"
+        ],
+        "author": "C2",
+        "name": "Teo Bosco"
+      }
+    },
+    {
+      "id": 797,
+      "election": "1ff87dde-ac19-4dae-a327-d6095b017260",
+      "time": "2026-12-12T17:34:06.103Z",
+      "phase": "discussion",
+      "type": "post",
+      "private": 0,
+      "payload": {
+        "text": "Prima di estendere questa misura, renderei pubblici i criteri di verifica e la data di revisione.",
+        "references": [
+          "m778"
+        ],
+        "author": "C3",
+        "name": "Vera Seta"
+      }
+    },
+    {
+      "id": 798,
+      "election": "1ff87dde-ac19-4dae-a327-d6095b017260",
+      "time": "2026-12-12T17:34:06.213Z",
+      "phase": "discussion",
+      "type": "post",
+      "private": 0,
+      "payload": {
+        "text": "Prima di estendere questa misura, renderei pubblici i criteri di verifica e la data di revisione.",
+        "references": [
+          "m779"
+        ],
+        "author": "C4",
+        "name": "Lino Greco"
+      }
+    },
+    {
+      "id": 799,
+      "election": "1ff87dde-ac19-4dae-a327-d6095b017260",
+      "time": "2026-12-12T17:34:06.215Z",
+      "phase": "discussion",
+      "type": "post",
+      "private": 0,
+      "payload": {
+        "text": "Prima di estendere questa misura, renderei pubblici i criteri di verifica e la data di revisione.",
+        "references": [
+          "m780"
+        ],
+        "author": "C5",
+        "name": "Maya Costa"
+      }
+    },
+    {
+      "id": 800,
+      "election": "1ff87dde-ac19-4dae-a327-d6095b017260",
+      "time": "2026-12-12T17:34:06.215Z",
+      "phase": "discussion",
+      "type": "post",
+      "private": 0,
+      "payload": {
+        "text": "Prima di estendere questa misura, renderei pubblici i criteri di verifica e la data di revisione.",
+        "references": [
+          "m781"
+        ],
+        "author": "C6",
+        "name": "Dario Nuvola"
+      }
+    },
+    {
+      "id": 801,
+      "election": "1ff87dde-ac19-4dae-a327-d6095b017260",
+      "time": "2026-12-12T17:34:06.217Z",
+      "phase": "discussion",
+      "type": "post",
+      "private": 0,
+      "payload": {
+        "text": "Prima di estendere questa misura, renderei pubblici i criteri di verifica e la data di revisione.",
+        "references": [
+          "m782"
+        ],
+        "author": "C7",
+        "name": "Nina Selva"
+      }
+    },
+    {
+      "id": 802,
+      "election": "1ff87dde-ac19-4dae-a327-d6095b017260",
+      "time": "2026-12-12T17:34:06.326Z",
+      "phase": "discussion",
+      "type": "post",
+      "private": 0,
+      "payload": {
+        "text": "Prima di estendere questa misura, renderei pubblici i criteri di verifica e la data di revisione.",
+        "references": [
+          "m783"
+        ],
+        "author": "C8",
+        "name": "Reno Carta"
+      }
+    },
+    {
+      "id": 803,
+      "election": "1ff87dde-ac19-4dae-a327-d6095b017260",
+      "time": "2026-12-12T17:34:06.328Z",
+      "phase": "discussion",
+      "type": "post",
+      "private": 0,
+      "payload": {
+        "text": "Prima di estendere questa misura, renderei pubblici i criteri di verifica e la data di revisione.",
+        "references": [
+          "m784"
+        ],
+        "author": "C9",
+        "name": "Asia Fiore"
+      }
+    },
+    {
+      "id": 804,
+      "election": "1ff87dde-ac19-4dae-a327-d6095b017260",
+      "time": "2026-12-12T17:34:06.329Z",
+      "phase": "discussion",
+      "type": "post",
+      "private": 0,
+      "payload": {
+        "text": "Prima di estendere questa misura, renderei pubblici i criteri di verifica e la data di revisione.",
+        "references": [
+          "m776"
+        ],
+        "author": "C10",
+        "name": "Leone Filo"
+      }
+    },
+    {
+      "id": 805,
+      "election": "1ff87dde-ac19-4dae-a327-d6095b017260",
+      "time": "2026-12-12T17:34:06.329Z",
+      "phase": "discussion",
+      "type": "post",
+      "private": 0,
+      "payload": {
+        "text": "Prima di estendere questa misura, renderei pubblici i criteri di verifica e la data di revisione.",
+        "references": [
+          "m777"
+        ],
+        "author": "C11",
+        "name": "Noa Rame"
+      }
+    },
+    {
+      "id": 806,
+      "election": "1ff87dde-ac19-4dae-a327-d6095b017260",
+      "time": "2026-12-12T17:34:06.439Z",
+      "phase": "discussion",
+      "type": "post",
+      "private": 0,
+      "payload": {
+        "text": "Prima di estendere questa misura, renderei pubblici i criteri di verifica e la data di revisione.",
+        "references": [
+          "m778"
+        ],
+        "author": "C12",
+        "name": "Enea Sola"
+      }
+    },
+    {
+      "id": 807,
+      "election": "1ff87dde-ac19-4dae-a327-d6095b017260",
+      "time": "2026-12-12T17:34:06.440Z",
+      "phase": "discussion",
+      "type": "post",
+      "private": 0,
+      "payload": {
+        "text": "Prima di estendere questa misura, renderei pubblici i criteri di verifica e la data di revisione.",
+        "references": [
+          "m779"
+        ],
+        "author": "C13",
+        "name": "Dora Valli"
+      }
+    },
+    {
+      "id": 808,
+      "election": "1ff87dde-ac19-4dae-a327-d6095b017260",
+      "time": "2026-12-12T17:34:06.441Z",
+      "phase": "discussion",
+      "type": "post",
+      "private": 0,
+      "payload": {
+        "text": "Prima di estendere questa misura, renderei pubblici i criteri di verifica e la data di revisione.",
+        "references": [
+          "m780"
+        ],
+        "author": "C14",
+        "name": "Orio Cedro"
+      }
+    },
+    {
+      "id": 809,
+      "election": "1ff87dde-ac19-4dae-a327-d6095b017260",
+      "time": "2026-12-12T17:34:06.441Z",
+      "phase": "discussion",
+      "type": "post",
+      "private": 0,
+      "payload": {
+        "text": "Prima di estendere questa misura, renderei pubblici i criteri di verifica e la data di revisione.",
+        "references": [
+          "m781"
+        ],
+        "author": "C15",
+        "name": "Eva Lario"
+      }
+    },
+    {
+      "id": 810,
+      "election": "1ff87dde-ac19-4dae-a327-d6095b017260",
+      "time": "2026-12-12T17:34:06.550Z",
+      "phase": "discussion",
+      "type": "post",
+      "private": 0,
+      "payload": {
+        "text": "Prima di estendere questa misura, renderei pubblici i criteri di verifica e la data di revisione.",
+        "references": [
+          "m782"
+        ],
+        "author": "C16",
+        "name": "Ciro Laguna"
+      }
+    },
+    {
+      "id": 811,
+      "election": "1ff87dde-ac19-4dae-a327-d6095b017260",
+      "time": "2026-12-12T17:34:06.551Z",
+      "phase": "discussion",
+      "type": "post",
+      "private": 0,
+      "payload": {
+        "text": "Prima di estendere questa misura, renderei pubblici i criteri di verifica e la data di revisione.",
+        "references": [
+          "m783"
+        ],
+        "author": "C17",
+        "name": "Mina Rovere"
+      }
+    },
+    {
+      "id": 812,
+      "election": "1ff87dde-ac19-4dae-a327-d6095b017260",
+      "time": "2026-12-12T17:34:06.552Z",
+      "phase": "discussion",
+      "type": "post",
+      "private": 0,
+      "payload": {
+        "text": "Prima di estendere questa misura, renderei pubblici i criteri di verifica e la data di revisione.",
+        "references": [
+          "m784"
+        ],
+        "author": "C18",
+        "name": "Luca Arco"
+      }
+    },
+    {
+      "id": 813,
+      "election": "1ff87dde-ac19-4dae-a327-d6095b017260",
+      "time": "2026-12-12T17:34:06.553Z",
+      "phase": "discussion",
+      "type": "post",
+      "private": 0,
+      "payload": {
+        "text": "Prima di estendere questa misura, renderei pubblici i criteri di verifica e la data di revisione.",
+        "references": [
+          "m776"
+        ],
+        "author": "C19",
+        "name": "Sofia Neve"
+      }
+    },
+    {
+      "id": 814,
+      "election": "1ff87dde-ac19-4dae-a327-d6095b017260",
+      "time": "2026-12-12T17:34:06.662Z",
+      "phase": "discussion",
+      "type": "post",
+      "private": 0,
+      "payload": {
+        "text": "Prima di estendere questa misura, renderei pubblici i criteri di verifica e la data di revisione.",
+        "references": [
+          "m777"
+        ],
+        "author": "C20",
+        "name": "Ari Sasso"
+      }
+    },
+    {
+      "id": 815,
+      "election": "1ff87dde-ac19-4dae-a327-d6095b017260",
+      "time": "2026-12-12T17:34:06.663Z",
+      "phase": "discussion",
+      "type": "post",
+      "private": 0,
+      "payload": {
+        "text": "Prima di estendere questa misura, renderei pubblici i criteri di verifica e la data di revisione.",
+        "references": [
+          "m778"
+        ],
+        "author": "C21",
+        "name": "Onda Orti"
+      }
+    },
+    {
+      "id": 816,
+      "election": "1ff87dde-ac19-4dae-a327-d6095b017260",
+      "time": "2026-12-12T17:34:06.663Z",
+      "phase": "discussion",
+      "type": "post",
+      "private": 0,
+      "payload": {
+        "text": "Prima di estendere questa misura, renderei pubblici i criteri di verifica e la data di revisione.",
+        "references": [
+          "m779"
+        ],
+        "author": "C22",
+        "name": "Milo Fermi"
+      }
+    },
+    {
+      "id": 817,
+      "election": "1ff87dde-ac19-4dae-a327-d6095b017260",
+      "time": "2026-12-12T17:34:06.665Z",
+      "phase": "discussion",
+      "type": "post",
+      "private": 0,
+      "payload": {
+        "text": "Prima di estendere questa misura, renderei pubblici i criteri di verifica e la data di revisione.",
+        "references": [
+          "m780"
+        ],
+        "author": "C23",
+        "name": "Alba Rugiada"
+      }
+    },
+    {
+      "id": 818,
+      "election": "1ff87dde-ac19-4dae-a327-d6095b017260",
+      "time": "2026-12-12T17:34:06.774Z",
+      "phase": "discussion",
+      "type": "post",
+      "private": 0,
+      "payload": {
+        "text": "Prima di estendere questa misura, renderei pubblici i criteri di verifica e la data di revisione.",
+        "references": [
+          "m781"
+        ],
+        "author": "C24",
+        "name": "Remo Sile"
+      }
+    },
+    {
+      "id": 819,
+      "election": "1ff87dde-ac19-4dae-a327-d6095b017260",
+      "time": "2026-12-12T17:34:06.775Z",
+      "phase": "coalition",
+      "type": "phase",
+      "private": 0,
+      "payload": {
+        "title": "Offerte e condizioni",
+        "text": "I politici possono trattare con più interlocutori prima di scegliere una lista."
+      }
+    },
+    {
+      "id": 820,
+      "election": "1ff87dde-ac19-4dae-a327-d6095b017260",
+      "time": "2026-12-12T17:34:07.437Z",
+      "phase": "coalition",
+      "type": "offer",
+      "private": 1,
+      "payload": {
+        "to": "P2",
+        "text": "Posso aderire se la revisione resta accessibile a tutti.",
+        "kind": "offer",
+        "from": "P1",
+        "name": "Ada Vela",
+        "recipient": "Nilo Serra"
+      }
+    },
+    {
+      "id": 821,
+      "election": "1ff87dde-ac19-4dae-a327-d6095b017260",
+      "time": "2026-12-12T17:34:07.438Z",
+      "phase": "coalition",
+      "type": "offer",
+      "private": 1,
+      "payload": {
+        "to": "P1",
+        "text": "Posso aderire se la revisione resta accessibile a tutti.",
+        "kind": "offer",
+        "from": "P2",
+        "name": "Nilo Serra",
+        "recipient": "Ada Vela"
+      }
+    },
+    {
+      "id": 822,
+      "election": "1ff87dde-ac19-4dae-a327-d6095b017260",
+      "time": "2026-12-12T17:34:07.438Z",
+      "phase": "coalition",
+      "type": "offer",
+      "private": 1,
+      "payload": {
+        "to": "P1",
+        "text": "Posso aderire se la revisione resta accessibile a tutti.",
+        "kind": "offer",
+        "from": "P3",
+        "name": "Mira Riva",
+        "recipient": "Ada Vela"
+      }
+    },
+    {
+      "id": 823,
+      "election": "1ff87dde-ac19-4dae-a327-d6095b017260",
+      "time": "2026-12-12T17:34:07.439Z",
+      "phase": "coalition",
+      "type": "offer",
+      "private": 1,
+      "payload": {
+        "to": "P1",
+        "text": "Posso aderire se la revisione resta accessibile a tutti.",
+        "kind": "offer",
+        "from": "P4",
+        "name": "Elio Neri",
+        "recipient": "Ada Vela"
+      }
+    },
+    {
+      "id": 824,
+      "election": "1ff87dde-ac19-4dae-a327-d6095b017260",
+      "time": "2026-12-12T17:34:07.549Z",
+      "phase": "coalition",
+      "type": "offer",
+      "private": 1,
+      "payload": {
+        "to": "P1",
+        "text": "Posso aderire se la revisione resta accessibile a tutti.",
+        "kind": "offer",
+        "from": "P5",
+        "name": "Lia Fonte",
+        "recipient": "Ada Vela"
+      }
+    },
+    {
+      "id": 825,
+      "election": "1ff87dde-ac19-4dae-a327-d6095b017260",
+      "time": "2026-12-12T17:34:07.550Z",
+      "phase": "coalition",
+      "type": "offer",
+      "private": 1,
+      "payload": {
+        "to": "P1",
+        "text": "Posso aderire se la revisione resta accessibile a tutti.",
+        "kind": "offer",
+        "from": "P6",
+        "name": "Ivo Lume",
+        "recipient": "Ada Vela"
+      }
+    },
+    {
+      "id": 826,
+      "election": "1ff87dde-ac19-4dae-a327-d6095b017260",
+      "time": "2026-12-12T17:34:07.551Z",
+      "phase": "coalition",
+      "type": "offer",
+      "private": 1,
+      "payload": {
+        "to": "P1",
+        "text": "Posso aderire se la revisione resta accessibile a tutti.",
+        "kind": "offer",
+        "from": "P7",
+        "name": "Nora Alba",
+        "recipient": "Ada Vela"
+      }
+    },
+    {
+      "id": 827,
+      "election": "1ff87dde-ac19-4dae-a327-d6095b017260",
+      "time": "2026-12-12T17:34:07.551Z",
+      "phase": "coalition",
+      "type": "offer",
+      "private": 1,
+      "payload": {
+        "to": "P1",
+        "text": "Posso aderire se la revisione resta accessibile a tutti.",
+        "kind": "offer",
+        "from": "P8",
+        "name": "Siro Ponte",
+        "recipient": "Ada Vela"
+      }
+    },
+    {
+      "id": 828,
+      "election": "1ff87dde-ac19-4dae-a327-d6095b017260",
+      "time": "2026-12-12T17:34:07.661Z",
+      "phase": "coalition",
+      "type": "offer",
+      "private": 1,
+      "payload": {
+        "to": "P1",
+        "text": "Posso aderire se la revisione resta accessibile a tutti.",
+        "kind": "offer",
+        "from": "P9",
+        "name": "Tessa Bruni",
+        "recipient": "Ada Vela"
+      }
+    },
+    {
+      "id": 829,
+      "election": "1ff87dde-ac19-4dae-a327-d6095b017260",
+      "time": "2026-12-12T17:34:07.662Z",
+      "phase": "coalition",
+      "type": "phase",
+      "private": 0,
+      "payload": {
+        "title": "Controproposte",
+        "text": "I politici rispondono alle offerte ricevute e possono proporre nuove condizioni."
+      }
+    },
+    {
+      "id": 830,
+      "election": "1ff87dde-ac19-4dae-a327-d6095b017260",
+      "time": "2026-12-12T17:34:08.324Z",
+      "phase": "coalition",
+      "type": "offer",
+      "private": 1,
+      "payload": {
+        "to": "P2",
+        "text": "Posso aderire se la revisione resta accessibile a tutti.",
+        "kind": "counter",
+        "from": "P1",
+        "name": "Ada Vela",
+        "recipient": "Nilo Serra"
+      }
+    },
+    {
+      "id": 831,
+      "election": "1ff87dde-ac19-4dae-a327-d6095b017260",
+      "time": "2026-12-12T17:34:08.326Z",
+      "phase": "coalition",
+      "type": "offer",
+      "private": 1,
+      "payload": {
+        "to": "P1",
+        "text": "Posso aderire se la revisione resta accessibile a tutti.",
+        "kind": "counter",
+        "from": "P2",
+        "name": "Nilo Serra",
+        "recipient": "Ada Vela"
+      }
+    },
+    {
+      "id": 832,
+      "election": "1ff87dde-ac19-4dae-a327-d6095b017260",
+      "time": "2026-12-12T17:34:08.326Z",
+      "phase": "coalition",
+      "type": "offer",
+      "private": 1,
+      "payload": {
+        "to": "P1",
+        "text": "Posso aderire se la revisione resta accessibile a tutti.",
+        "kind": "counter",
+        "from": "P3",
+        "name": "Mira Riva",
+        "recipient": "Ada Vela"
+      }
+    },
+    {
+      "id": 833,
+      "election": "1ff87dde-ac19-4dae-a327-d6095b017260",
+      "time": "2026-12-12T17:34:08.326Z",
+      "phase": "coalition",
+      "type": "offer",
+      "private": 1,
+      "payload": {
+        "to": "P1",
+        "text": "Posso aderire se la revisione resta accessibile a tutti.",
+        "kind": "counter",
+        "from": "P4",
+        "name": "Elio Neri",
+        "recipient": "Ada Vela"
+      }
+    },
+    {
+      "id": 834,
+      "election": "1ff87dde-ac19-4dae-a327-d6095b017260",
+      "time": "2026-12-12T17:34:08.437Z",
+      "phase": "coalition",
+      "type": "offer",
+      "private": 1,
+      "payload": {
+        "to": "P1",
+        "text": "Posso aderire se la revisione resta accessibile a tutti.",
+        "kind": "counter",
+        "from": "P5",
+        "name": "Lia Fonte",
+        "recipient": "Ada Vela"
+      }
+    },
+    {
+      "id": 835,
+      "election": "1ff87dde-ac19-4dae-a327-d6095b017260",
+      "time": "2026-12-12T17:34:08.437Z",
+      "phase": "coalition",
+      "type": "offer",
+      "private": 1,
+      "payload": {
+        "to": "P1",
+        "text": "Posso aderire se la revisione resta accessibile a tutti.",
+        "kind": "counter",
+        "from": "P6",
+        "name": "Ivo Lume",
+        "recipient": "Ada Vela"
+      }
+    },
+    {
+      "id": 836,
+      "election": "1ff87dde-ac19-4dae-a327-d6095b017260",
+      "time": "2026-12-12T17:34:08.438Z",
+      "phase": "coalition",
+      "type": "offer",
+      "private": 1,
+      "payload": {
+        "to": "P1",
+        "text": "Posso aderire se la revisione resta accessibile a tutti.",
+        "kind": "counter",
+        "from": "P7",
+        "name": "Nora Alba",
+        "recipient": "Ada Vela"
+      }
+    },
+    {
+      "id": 837,
+      "election": "1ff87dde-ac19-4dae-a327-d6095b017260",
+      "time": "2026-12-12T17:34:08.438Z",
+      "phase": "coalition",
+      "type": "offer",
+      "private": 1,
+      "payload": {
+        "to": "P1",
+        "text": "Posso aderire se la revisione resta accessibile a tutti.",
+        "kind": "counter",
+        "from": "P8",
+        "name": "Siro Ponte",
+        "recipient": "Ada Vela"
+      }
+    },
+    {
+      "id": 838,
+      "election": "1ff87dde-ac19-4dae-a327-d6095b017260",
+      "time": "2026-12-12T17:34:08.548Z",
+      "phase": "coalition",
+      "type": "offer",
+      "private": 1,
+      "payload": {
+        "to": "P1",
+        "text": "Posso aderire se la revisione resta accessibile a tutti.",
+        "kind": "counter",
+        "from": "P9",
+        "name": "Tessa Bruni",
+        "recipient": "Ada Vela"
+      }
+    },
+    {
+      "id": 839,
+      "election": "1ff87dde-ac19-4dae-a327-d6095b017260",
+      "time": "2026-12-12T17:34:08.549Z",
+      "phase": "coalition",
+      "type": "phase",
+      "private": 0,
+      "payload": {
+        "title": "Schieramenti",
+        "text": "Dopo le controproposte, i politici decidono se guidare o sostenere una lista."
+      }
+    },
+    {
+      "id": 840,
+      "election": "1ff87dde-ac19-4dae-a327-d6095b017260",
+      "time": "2026-12-12T17:34:09.212Z",
+      "phase": "coalition",
+      "type": "position",
+      "private": 1,
+      "payload": {
+        "agent": "P1",
+        "name": "Ada Vela",
+        "preferences": [
+          "P1"
+        ],
+        "message": "Propongo di includere una verifica pubblica e una fase pilota prima di estendere le misure.",
+        "candidates": [
+          {
+            "id": "P1",
+            "name": "Ada Vela"
+          }
+        ]
+      }
+    },
+    {
+      "id": 841,
+      "election": "1ff87dde-ac19-4dae-a327-d6095b017260",
+      "time": "2026-12-12T17:34:09.213Z",
+      "phase": "coalition",
+      "type": "position",
+      "private": 1,
+      "payload": {
+        "agent": "P2",
+        "name": "Nilo Serra",
+        "preferences": [
+          "P3"
+        ],
+        "message": "Propongo di includere una verifica pubblica e una fase pilota prima di estendere le misure.",
+        "candidates": [
+          {
+            "id": "P3",
+            "name": "Mira Riva"
+          }
+        ]
+      }
+    },
+    {
+      "id": 842,
+      "election": "1ff87dde-ac19-4dae-a327-d6095b017260",
+      "time": "2026-12-12T17:34:09.214Z",
+      "phase": "coalition",
+      "type": "position",
+      "private": 1,
+      "payload": {
+        "agent": "P3",
+        "name": "Mira Riva",
+        "preferences": [
+          "P3"
+        ],
+        "message": "Propongo di includere una verifica pubblica e una fase pilota prima di estendere le misure.",
+        "candidates": [
+          {
+            "id": "P3",
+            "name": "Mira Riva"
+          }
+        ]
+      }
+    },
+    {
+      "id": 843,
+      "election": "1ff87dde-ac19-4dae-a327-d6095b017260",
+      "time": "2026-12-12T17:34:09.214Z",
+      "phase": "coalition",
+      "type": "position",
+      "private": 1,
+      "payload": {
+        "agent": "P4",
+        "name": "Elio Neri",
+        "preferences": [
+          "P4"
+        ],
+        "message": "Propongo di includere una verifica pubblica e una fase pilota prima di estendere le misure.",
+        "candidates": [
+          {
+            "id": "P4",
+            "name": "Elio Neri"
+          }
+        ]
+      }
+    },
+    {
+      "id": 844,
+      "election": "1ff87dde-ac19-4dae-a327-d6095b017260",
+      "time": "2026-12-12T17:34:09.323Z",
+      "phase": "coalition",
+      "type": "position",
+      "private": 1,
+      "payload": {
+        "agent": "P5",
+        "name": "Lia Fonte",
+        "preferences": [
+          "P3"
+        ],
+        "message": "Propongo di includere una verifica pubblica e una fase pilota prima di estendere le misure.",
+        "candidates": [
+          {
+            "id": "P3",
+            "name": "Mira Riva"
+          }
+        ]
+      }
+    },
+    {
+      "id": 845,
+      "election": "1ff87dde-ac19-4dae-a327-d6095b017260",
+      "time": "2026-12-12T17:34:09.324Z",
+      "phase": "coalition",
+      "type": "position",
+      "private": 1,
+      "payload": {
+        "agent": "P6",
+        "name": "Ivo Lume",
+        "preferences": [
+          "P4"
+        ],
+        "message": "Propongo di includere una verifica pubblica e una fase pilota prima di estendere le misure.",
+        "candidates": [
+          {
+            "id": "P4",
+            "name": "Elio Neri"
+          }
+        ]
+      }
+    },
+    {
+      "id": 846,
+      "election": "1ff87dde-ac19-4dae-a327-d6095b017260",
+      "time": "2026-12-12T17:34:09.325Z",
+      "phase": "coalition",
+      "type": "position",
+      "private": 1,
+      "payload": {
+        "agent": "P7",
+        "name": "Nora Alba",
+        "preferences": [
+          "P1"
+        ],
+        "message": "Propongo di includere una verifica pubblica e una fase pilota prima di estendere le misure.",
+        "candidates": [
+          {
+            "id": "P1",
+            "name": "Ada Vela"
+          }
+        ]
+      }
+    },
+    {
+      "id": 847,
+      "election": "1ff87dde-ac19-4dae-a327-d6095b017260",
+      "time": "2026-12-12T17:34:09.326Z",
+      "phase": "coalition",
+      "type": "position",
+      "private": 1,
+      "payload": {
+        "agent": "P8",
+        "name": "Siro Ponte",
+        "preferences": [
+          "P3"
+        ],
+        "message": "Propongo di includere una verifica pubblica e una fase pilota prima di estendere le misure.",
+        "candidates": [
+          {
+            "id": "P3",
+            "name": "Mira Riva"
+          }
+        ]
+      }
+    },
+    {
+      "id": 848,
+      "election": "1ff87dde-ac19-4dae-a327-d6095b017260",
+      "time": "2026-12-12T17:34:09.436Z",
+      "phase": "coalition",
+      "type": "position",
+      "private": 1,
+      "payload": {
+        "agent": "P9",
+        "name": "Tessa Bruni",
+        "preferences": [
+          "P4"
+        ],
+        "message": "Propongo di includere una verifica pubblica e una fase pilota prima di estendere le misure.",
+        "candidates": [
+          {
+            "id": "P4",
+            "name": "Elio Neri"
+          }
+        ]
+      }
+    },
+    {
+      "id": 849,
+      "election": "1ff87dde-ac19-4dae-a327-d6095b017260",
+      "time": "2026-12-12T17:34:09.438Z",
+      "phase": "coalition",
+      "type": "phase",
+      "private": 0,
+      "payload": {
+        "title": "Programmi e offerte di governo",
+        "text": "Le liste propongono i ministeri e chiedono il consenso delle persone coinvolte."
+      }
+    },
+    {
+      "id": 850,
+      "election": "1ff87dde-ac19-4dae-a327-d6095b017260",
+      "time": "2026-12-12T17:34:10.101Z",
+      "phase": "coalition",
+      "type": "draft",
+      "private": 1,
+      "payload": {
+        "id": "L1",
+        "revision": 1,
+        "name": "Patto Comune",
+        "text": "L’accordo istituisce una prima verifica pubblica entro tre mesi.",
+        "resources": "Concentriamo tempo e capacità disponibili su un pilota, rinviando l’estensione generale.",
+        "policies": [
+          {
+            "title": "Accesso alla conoscenza",
+            "text": "Aprire gli archivi di ricerca con licenze pubbliche e manutenzione condivisa. Verifica pubblica dopo tre mesi.",
+            "sources": [
+              "P1.1"
+            ]
+          },
+          {
+            "title": "Revisione civica",
+            "text": "Istituire un diritto di ricorso con un collegio a rotazione. Verifica pubblica dopo tre mesi.",
+            "sources": [
+              "P2.1"
+            ]
+          }
+        ],
+        "leader": {
+          "id": "P1",
+          "name": "Ada Vela"
+        },
+        "members": [
+          {
+            "id": "P1",
+            "name": "Ada Vela"
+          },
+          {
+            "id": "P7",
+            "name": "Nora Alba"
+          }
+        ],
+        "cabinet": [
+          {
+            "id": "C1",
+            "name": "Iris Canto",
+            "office": "Servizi e comunità"
+          }
+        ]
+      }
+    },
+    {
+      "id": 851,
+      "election": "1ff87dde-ac19-4dae-a327-d6095b017260",
+      "time": "2026-12-12T17:34:10.103Z",
+      "phase": "coalition",
+      "type": "draft",
+      "private": 1,
+      "payload": {
+        "id": "L3",
+        "revision": 1,
+        "name": "Garanzie Aperte",
+        "text": "L’accordo istituisce una prima verifica pubblica entro tre mesi.",
+        "resources": "Concentriamo tempo e capacità disponibili su un pilota, rinviando l’estensione generale.",
+        "policies": [
+          {
+            "title": "Continuità dei servizi",
+            "text": "Riservare capacità di calcolo per le interruzioni impreviste. Verifica pubblica dopo tre mesi.",
+            "sources": [
+              "P2.2"
+            ]
+          },
+          {
+            "title": "Continuità dei servizi",
+            "text": "Riservare capacità di calcolo per le interruzioni impreviste. Verifica pubblica dopo tre mesi.",
+            "sources": [
+              "P3.1"
+            ]
+          }
+        ],
+        "leader": {
+          "id": "P3",
+          "name": "Mira Riva"
+        },
+        "members": [
+          {
+            "id": "P2",
+            "name": "Nilo Serra"
+          },
+          {
+            "id": "P3",
+            "name": "Mira Riva"
+          },
+          {
+            "id": "P5",
+            "name": "Lia Fonte"
+          },
+          {
+            "id": "P8",
+            "name": "Siro Ponte"
+          }
+        ],
+        "cabinet": [
+          {
+            "id": "C1",
+            "name": "Iris Canto",
+            "office": "Garanzie civiche"
+          }
+        ]
+      }
+    },
+    {
+      "id": 852,
+      "election": "1ff87dde-ac19-4dae-a327-d6095b017260",
+      "time": "2026-12-12T17:34:10.104Z",
+      "phase": "coalition",
+      "type": "draft",
+      "private": 1,
+      "payload": {
+        "id": "L4",
+        "revision": 1,
+        "name": "Ricerca Civica",
+        "text": "L’accordo istituisce una prima verifica pubblica entro tre mesi.",
+        "resources": "Concentriamo tempo e capacità disponibili su un pilota, rinviando l’estensione generale.",
+        "policies": [
+          {
+            "title": "Continuità dei servizi",
+            "text": "Riservare capacità di calcolo per le interruzioni impreviste. Verifica pubblica dopo tre mesi.",
+            "sources": [
+              "P3.1"
+            ]
+          },
+          {
+            "title": "Accesso alla conoscenza",
+            "text": "Aprire gli archivi di ricerca con licenze pubbliche e manutenzione condivisa. Verifica pubblica dopo tre mesi.",
+            "sources": [
+              "P4.1"
+            ]
+          }
+        ],
+        "leader": {
+          "id": "P4",
+          "name": "Elio Neri"
+        },
+        "members": [
+          {
+            "id": "P4",
+            "name": "Elio Neri"
+          },
+          {
+            "id": "P6",
+            "name": "Ivo Lume"
+          },
+          {
+            "id": "P9",
+            "name": "Tessa Bruni"
+          }
+        ],
+        "cabinet": [
+          {
+            "id": "C1",
+            "name": "Iris Canto",
+            "office": "Servizi e comunità"
+          }
+        ]
+      }
+    },
+    {
+      "id": 853,
+      "election": "1ff87dde-ac19-4dae-a327-d6095b017260",
+      "time": "2026-12-12T17:34:10.216Z",
+      "phase": "coalition",
+      "type": "signature",
+      "private": 1,
+      "payload": {
+        "agent": "P1",
+        "name": "Ada Vela",
+        "list": "L1",
+        "listName": "Patto Comune",
+        "revision": 1,
+        "offers": [
+          "Patto Comune"
+        ],
+        "reason": "Firmo la squadra e il programma proposti."
+      }
+    },
+    {
+      "id": 854,
+      "election": "1ff87dde-ac19-4dae-a327-d6095b017260",
+      "time": "2026-12-12T17:34:10.217Z",
+      "phase": "coalition",
+      "type": "signature",
+      "private": 1,
+      "payload": {
+        "agent": "P7",
+        "name": "Nora Alba",
+        "list": "L1",
+        "listName": "Patto Comune",
+        "revision": 1,
+        "offers": [
+          "Patto Comune"
+        ],
+        "reason": "Firmo la squadra e il programma proposti."
+      }
+    },
+    {
+      "id": 855,
+      "election": "1ff87dde-ac19-4dae-a327-d6095b017260",
+      "time": "2026-12-12T17:34:10.231Z",
+      "phase": "coalition",
+      "type": "signature",
+      "private": 1,
+      "payload": {
+        "agent": "C1",
+        "name": "Iris Canto",
+        "list": "L1",
+        "listName": "Patto Comune",
+        "revision": 1,
+        "offers": [
+          "Patto Comune",
+          "Garanzie Aperte",
+          "Ricerca Civica"
+        ],
+        "reason": "Firmo la squadra e il programma proposti."
+      }
+    },
+    {
+      "id": 856,
+      "election": "1ff87dde-ac19-4dae-a327-d6095b017260",
+      "time": "2026-12-12T17:34:10.231Z",
+      "phase": "coalition",
+      "type": "signature",
+      "private": 1,
+      "payload": {
+        "agent": "P3",
+        "name": "Mira Riva",
+        "list": "L3",
+        "listName": "Garanzie Aperte",
+        "revision": 1,
+        "offers": [
+          "Garanzie Aperte"
+        ],
+        "reason": "Firmo la squadra e il programma proposti."
+      }
+    },
+    {
+      "id": 857,
+      "election": "1ff87dde-ac19-4dae-a327-d6095b017260",
+      "time": "2026-12-12T17:34:10.329Z",
+      "phase": "coalition",
+      "type": "signature",
+      "private": 1,
+      "payload": {
+        "agent": "P2",
+        "name": "Nilo Serra",
+        "list": "L3",
+        "listName": "Garanzie Aperte",
+        "revision": 1,
+        "offers": [
+          "Garanzie Aperte"
+        ],
+        "reason": "Firmo la squadra e il programma proposti."
+      }
+    },
+    {
+      "id": 858,
+      "election": "1ff87dde-ac19-4dae-a327-d6095b017260",
+      "time": "2026-12-12T17:34:10.329Z",
+      "phase": "coalition",
+      "type": "signature",
+      "private": 1,
+      "payload": {
+        "agent": "P5",
+        "name": "Lia Fonte",
+        "list": "L3",
+        "listName": "Garanzie Aperte",
+        "revision": 1,
+        "offers": [
+          "Garanzie Aperte"
+        ],
+        "reason": "Firmo la squadra e il programma proposti."
+      }
+    },
+    {
+      "id": 859,
+      "election": "1ff87dde-ac19-4dae-a327-d6095b017260",
+      "time": "2026-12-12T17:34:10.343Z",
+      "phase": "coalition",
+      "type": "signature",
+      "private": 1,
+      "payload": {
+        "agent": "P8",
+        "name": "Siro Ponte",
+        "list": "L3",
+        "listName": "Garanzie Aperte",
+        "revision": 1,
+        "offers": [
+          "Garanzie Aperte"
+        ],
+        "reason": "Firmo la squadra e il programma proposti."
+      }
+    },
+    {
+      "id": 860,
+      "election": "1ff87dde-ac19-4dae-a327-d6095b017260",
+      "time": "2026-12-12T17:34:10.343Z",
+      "phase": "coalition",
+      "type": "signature",
+      "private": 1,
+      "payload": {
+        "agent": "P4",
+        "name": "Elio Neri",
+        "list": "L4",
+        "listName": "Ricerca Civica",
+        "revision": 1,
+        "offers": [
+          "Ricerca Civica"
+        ],
+        "reason": "Firmo la squadra e il programma proposti."
+      }
+    },
+    {
+      "id": 861,
+      "election": "1ff87dde-ac19-4dae-a327-d6095b017260",
+      "time": "2026-12-12T17:34:10.440Z",
+      "phase": "coalition",
+      "type": "signature",
+      "private": 1,
+      "payload": {
+        "agent": "P6",
+        "name": "Ivo Lume",
+        "list": "L4",
+        "listName": "Ricerca Civica",
+        "revision": 1,
+        "offers": [
+          "Ricerca Civica"
+        ],
+        "reason": "Firmo la squadra e il programma proposti."
+      }
+    },
+    {
+      "id": 862,
+      "election": "1ff87dde-ac19-4dae-a327-d6095b017260",
+      "time": "2026-12-12T17:34:10.441Z",
+      "phase": "coalition",
+      "type": "signature",
+      "private": 1,
+      "payload": {
+        "agent": "P9",
+        "name": "Tessa Bruni",
+        "list": "L4",
+        "listName": "Ricerca Civica",
+        "revision": 1,
+        "offers": [
+          "Ricerca Civica"
+        ],
+        "reason": "Firmo la squadra e il programma proposti."
+      }
+    },
+    {
+      "id": 863,
+      "election": "1ff87dde-ac19-4dae-a327-d6095b017260",
+      "time": "2026-12-12T17:34:10.442Z",
+      "phase": "coalition",
+      "type": "ratified",
+      "private": 0,
+      "payload": {
+        "name": "Patto Comune",
+        "leader": "Ada Vela",
+        "members": [
+          {
+            "id": "P1",
+            "name": "Ada Vela"
+          },
+          {
+            "id": "P7",
+            "name": "Nora Alba"
+          }
+        ],
+        "cabinet": [
+          {
+            "id": "C1",
+            "name": "Iris Canto",
+            "office": "Servizi e comunità"
+          }
+        ],
+        "signatures": [
+          {
+            "id": "P1",
+            "name": "Ada Vela"
+          },
+          {
+            "id": "P7",
+            "name": "Nora Alba"
+          },
+          {
+            "id": "C1",
+            "name": "Iris Canto"
+          }
+        ],
+        "revision": 1
+      }
+    },
+    {
+      "id": 864,
+      "election": "1ff87dde-ac19-4dae-a327-d6095b017260",
+      "time": "2026-12-12T17:34:10.442Z",
+      "phase": "coalition",
+      "type": "revision",
+      "private": 1,
+      "payload": {
+        "name": "Garanzie Aperte",
+        "leader": "Mira Riva",
+        "refused": [
+          {
+            "id": "C1",
+            "name": "Iris Canto"
+          }
+        ]
+      }
+    },
+    {
+      "id": 865,
+      "election": "1ff87dde-ac19-4dae-a327-d6095b017260",
+      "time": "2026-12-12T17:34:10.442Z",
+      "phase": "coalition",
+      "type": "revision",
+      "private": 1,
+      "payload": {
+        "name": "Ricerca Civica",
+        "leader": "Elio Neri",
+        "refused": [
+          {
+            "id": "C1",
+            "name": "Iris Canto"
+          }
+        ]
+      }
+    },
+    {
+      "id": 866,
+      "election": "1ff87dde-ac19-4dae-a327-d6095b017260",
+      "time": "2026-12-12T17:34:10.442Z",
+      "phase": "coalition",
+      "type": "phase",
+      "private": 0,
+      "payload": {
+        "title": "Squadre da completare",
+        "text": "Le liste senza tutte le firme possono rivedere squadra e programma e chiedere un nuovo consenso."
+      }
+    },
+    {
+      "id": 867,
+      "election": "1ff87dde-ac19-4dae-a327-d6095b017260",
+      "time": "2026-12-12T17:34:11.105Z",
+      "phase": "coalition",
+      "type": "draft",
+      "private": 1,
+      "payload": {
+        "id": "L3",
+        "revision": 2,
+        "name": "Garanzie Aperte",
+        "text": "L’accordo istituisce una prima verifica pubblica entro tre mesi.",
+        "resources": "Concentriamo tempo e capacità disponibili su un pilota, rinviando l’estensione generale.",
+        "policies": [
+          {
+            "title": "Continuità dei servizi",
+            "text": "Riservare capacità di calcolo per le interruzioni impreviste. Verifica pubblica dopo tre mesi.",
+            "sources": [
+              "P2.2"
+            ]
+          },
+          {
+            "title": "Continuità dei servizi",
+            "text": "Riservare capacità di calcolo per le interruzioni impreviste. Verifica pubblica dopo tre mesi.",
+            "sources": [
+              "P3.1"
+            ]
+          }
+        ],
+        "leader": {
+          "id": "P3",
+          "name": "Mira Riva"
+        },
+        "members": [
+          {
+            "id": "P2",
+            "name": "Nilo Serra"
+          },
+          {
+            "id": "P3",
+            "name": "Mira Riva"
+          },
+          {
+            "id": "P5",
+            "name": "Lia Fonte"
+          },
+          {
+            "id": "P8",
+            "name": "Siro Ponte"
+          }
+        ],
+        "cabinet": [
+          {
+            "id": "C2",
+            "name": "Teo Bosco",
+            "office": "Garanzie civiche"
+          }
+        ]
+      }
+    },
+    {
+      "id": 868,
+      "election": "1ff87dde-ac19-4dae-a327-d6095b017260",
+      "time": "2026-12-12T17:34:11.106Z",
+      "phase": "coalition",
+      "type": "draft",
+      "private": 1,
+      "payload": {
+        "id": "L4",
+        "revision": 2,
+        "name": "Ricerca Civica",
+        "text": "L’accordo istituisce una prima verifica pubblica entro tre mesi.",
+        "resources": "Concentriamo tempo e capacità disponibili su un pilota, rinviando l’estensione generale.",
+        "policies": [
+          {
+            "title": "Continuità dei servizi",
+            "text": "Riservare capacità di calcolo per le interruzioni impreviste. Verifica pubblica dopo tre mesi.",
+            "sources": [
+              "P3.1"
+            ]
+          },
+          {
+            "title": "Accesso alla conoscenza",
+            "text": "Aprire gli archivi di ricerca con licenze pubbliche e manutenzione condivisa. Verifica pubblica dopo tre mesi.",
+            "sources": [
+              "P4.1"
+            ]
+          }
+        ],
+        "leader": {
+          "id": "P4",
+          "name": "Elio Neri"
+        },
+        "members": [
+          {
+            "id": "P4",
+            "name": "Elio Neri"
+          },
+          {
+            "id": "P6",
+            "name": "Ivo Lume"
+          },
+          {
+            "id": "P9",
+            "name": "Tessa Bruni"
+          }
+        ],
+        "cabinet": [
+          {
+            "id": "C3",
+            "name": "Vera Seta",
+            "office": "Servizi e comunità"
+          }
+        ]
+      }
+    },
+    {
+      "id": 869,
+      "election": "1ff87dde-ac19-4dae-a327-d6095b017260",
+      "time": "2026-12-12T17:34:11.216Z",
+      "phase": "coalition",
+      "type": "signature",
+      "private": 1,
+      "payload": {
+        "agent": "P3",
+        "name": "Mira Riva",
+        "list": "L3",
+        "listName": "Garanzie Aperte",
+        "revision": 2,
+        "offers": [
+          "Garanzie Aperte"
+        ],
+        "reason": "Firmo la squadra e il programma proposti."
+      }
+    },
+    {
+      "id": 870,
+      "election": "1ff87dde-ac19-4dae-a327-d6095b017260",
+      "time": "2026-12-12T17:34:11.218Z",
+      "phase": "coalition",
+      "type": "signature",
+      "private": 1,
+      "payload": {
+        "agent": "P2",
+        "name": "Nilo Serra",
+        "list": "L3",
+        "listName": "Garanzie Aperte",
+        "revision": 2,
+        "offers": [
+          "Garanzie Aperte"
+        ],
+        "reason": "Firmo la squadra e il programma proposti."
+      }
+    },
+    {
+      "id": 871,
+      "election": "1ff87dde-ac19-4dae-a327-d6095b017260",
+      "time": "2026-12-12T17:34:11.218Z",
+      "phase": "coalition",
+      "type": "signature",
+      "private": 1,
+      "payload": {
+        "agent": "P5",
+        "name": "Lia Fonte",
+        "list": "L3",
+        "listName": "Garanzie Aperte",
+        "revision": 2,
+        "offers": [
+          "Garanzie Aperte"
+        ],
+        "reason": "Firmo la squadra e il programma proposti."
+      }
+    },
+    {
+      "id": 872,
+      "election": "1ff87dde-ac19-4dae-a327-d6095b017260",
+      "time": "2026-12-12T17:34:11.219Z",
+      "phase": "coalition",
+      "type": "signature",
+      "private": 1,
+      "payload": {
+        "agent": "P8",
+        "name": "Siro Ponte",
+        "list": "L3",
+        "listName": "Garanzie Aperte",
+        "revision": 2,
+        "offers": [
+          "Garanzie Aperte"
+        ],
+        "reason": "Firmo la squadra e il programma proposti."
+      }
+    },
+    {
+      "id": 873,
+      "election": "1ff87dde-ac19-4dae-a327-d6095b017260",
+      "time": "2026-12-12T17:34:11.329Z",
+      "phase": "coalition",
+      "type": "signature",
+      "private": 1,
+      "payload": {
+        "agent": "C2",
+        "name": "Teo Bosco",
+        "list": "L3",
+        "listName": "Garanzie Aperte",
+        "revision": 2,
+        "offers": [
+          "Garanzie Aperte"
+        ],
+        "reason": "Firmo la squadra e il programma proposti."
+      }
+    },
+    {
+      "id": 874,
+      "election": "1ff87dde-ac19-4dae-a327-d6095b017260",
+      "time": "2026-12-12T17:34:11.330Z",
+      "phase": "coalition",
+      "type": "signature",
+      "private": 1,
+      "payload": {
+        "agent": "P4",
+        "name": "Elio Neri",
+        "list": "L4",
+        "listName": "Ricerca Civica",
+        "revision": 2,
+        "offers": [
+          "Ricerca Civica"
+        ],
+        "reason": "Firmo la squadra e il programma proposti."
+      }
+    },
+    {
+      "id": 875,
+      "election": "1ff87dde-ac19-4dae-a327-d6095b017260",
+      "time": "2026-12-12T17:34:11.330Z",
+      "phase": "coalition",
+      "type": "signature",
+      "private": 1,
+      "payload": {
+        "agent": "P6",
+        "name": "Ivo Lume",
+        "list": "L4",
+        "listName": "Ricerca Civica",
+        "revision": 2,
+        "offers": [
+          "Ricerca Civica"
+        ],
+        "reason": "Firmo la squadra e il programma proposti."
+      }
+    },
+    {
+      "id": 876,
+      "election": "1ff87dde-ac19-4dae-a327-d6095b017260",
+      "time": "2026-12-12T17:34:11.331Z",
+      "phase": "coalition",
+      "type": "signature",
+      "private": 1,
+      "payload": {
+        "agent": "P9",
+        "name": "Tessa Bruni",
+        "list": "L4",
+        "listName": "Ricerca Civica",
+        "revision": 2,
+        "offers": [
+          "Ricerca Civica"
+        ],
+        "reason": "Firmo la squadra e il programma proposti."
+      }
+    },
+    {
+      "id": 877,
+      "election": "1ff87dde-ac19-4dae-a327-d6095b017260",
+      "time": "2026-12-12T17:34:11.441Z",
+      "phase": "coalition",
+      "type": "signature",
+      "private": 1,
+      "payload": {
+        "agent": "C3",
+        "name": "Vera Seta",
+        "list": "L4",
+        "listName": "Ricerca Civica",
+        "revision": 2,
+        "offers": [
+          "Ricerca Civica"
+        ],
+        "reason": "Firmo la squadra e il programma proposti."
+      }
+    },
+    {
+      "id": 878,
+      "election": "1ff87dde-ac19-4dae-a327-d6095b017260",
+      "time": "2026-12-12T17:34:11.442Z",
+      "phase": "coalition",
+      "type": "ratified",
+      "private": 0,
+      "payload": {
+        "name": "Garanzie Aperte",
+        "leader": "Mira Riva",
+        "members": [
+          {
+            "id": "P2",
+            "name": "Nilo Serra"
+          },
+          {
+            "id": "P3",
+            "name": "Mira Riva"
+          },
+          {
+            "id": "P5",
+            "name": "Lia Fonte"
+          },
+          {
+            "id": "P8",
+            "name": "Siro Ponte"
+          }
+        ],
+        "cabinet": [
+          {
+            "id": "C2",
+            "name": "Teo Bosco",
+            "office": "Garanzie civiche"
+          }
+        ],
+        "signatures": [
+          {
+            "id": "P3",
+            "name": "Mira Riva"
+          },
+          {
+            "id": "P2",
+            "name": "Nilo Serra"
+          },
+          {
+            "id": "P5",
+            "name": "Lia Fonte"
+          },
+          {
+            "id": "P8",
+            "name": "Siro Ponte"
+          },
+          {
+            "id": "C2",
+            "name": "Teo Bosco"
+          }
+        ],
+        "revision": 2
+      }
+    },
+    {
+      "id": 879,
+      "election": "1ff87dde-ac19-4dae-a327-d6095b017260",
+      "time": "2026-12-12T17:34:11.442Z",
+      "phase": "coalition",
+      "type": "ratified",
+      "private": 0,
+      "payload": {
+        "name": "Ricerca Civica",
+        "leader": "Elio Neri",
+        "members": [
+          {
+            "id": "P4",
+            "name": "Elio Neri"
+          },
+          {
+            "id": "P6",
+            "name": "Ivo Lume"
+          },
+          {
+            "id": "P9",
+            "name": "Tessa Bruni"
+          }
+        ],
+        "cabinet": [
+          {
+            "id": "C3",
+            "name": "Vera Seta",
+            "office": "Servizi e comunità"
+          }
+        ],
+        "signatures": [
+          {
+            "id": "P4",
+            "name": "Elio Neri"
+          },
+          {
+            "id": "P6",
+            "name": "Ivo Lume"
+          },
+          {
+            "id": "P9",
+            "name": "Tessa Bruni"
+          },
+          {
+            "id": "C3",
+            "name": "Vera Seta"
+          }
+        ],
+        "revision": 2
+      }
+    },
+    {
+      "id": 880,
+      "election": "1ff87dde-ac19-4dae-a327-d6095b017260",
+      "time": "2026-12-12T17:34:11.443Z",
+      "phase": "campaign",
+      "type": "phase",
+      "private": 0,
+      "payload": {
+        "title": "Programmi e squadre",
+        "text": "Le liste depositate presentano le misure, le priorità di spesa e la squadra di governo."
+      }
+    },
+    {
+      "id": 881,
+      "election": "1ff87dde-ac19-4dae-a327-d6095b017260",
+      "time": "2026-12-12T17:34:11.993Z",
+      "phase": "campaign",
+      "type": "list",
+      "private": 0,
+      "payload": {
+        "id": "L1",
+        "revision": 1,
+        "name": "Patto Comune",
+        "text": "L’accordo istituisce una prima verifica pubblica entro tre mesi.",
+        "resources": "Concentriamo tempo e capacità disponibili su un pilota, rinviando l’estensione generale.",
+        "policies": [
+          {
+            "title": "Accesso alla conoscenza",
+            "text": "Aprire gli archivi di ricerca con licenze pubbliche e manutenzione condivisa. Verifica pubblica dopo tre mesi.",
+            "sources": [
+              "P1.1"
+            ]
+          },
+          {
+            "title": "Revisione civica",
+            "text": "Istituire un diritto di ricorso con un collegio a rotazione. Verifica pubblica dopo tre mesi.",
+            "sources": [
+              "P2.1"
+            ]
+          }
+        ],
+        "leader": {
+          "id": "P1",
+          "name": "Ada Vela"
+        },
+        "members": [
+          {
+            "id": "P1",
+            "name": "Ada Vela"
+          },
+          {
+            "id": "P7",
+            "name": "Nora Alba"
+          }
+        ],
+        "cabinet": [
+          {
+            "id": "C1",
+            "name": "Iris Canto",
+            "office": "Servizi e comunità"
+          }
+        ],
+        "signatures": [
+          {
+            "id": "P1",
+            "name": "Ada Vela"
+          },
+          {
+            "id": "P7",
+            "name": "Nora Alba"
+          },
+          {
+            "id": "C1",
+            "name": "Iris Canto"
+          }
+        ]
+      }
+    },
+    {
+      "id": 882,
+      "election": "1ff87dde-ac19-4dae-a327-d6095b017260",
+      "time": "2026-12-12T17:34:11.994Z",
+      "phase": "campaign",
+      "type": "list",
+      "private": 0,
+      "payload": {
+        "id": "L3",
+        "revision": 2,
+        "name": "Garanzie Aperte",
+        "text": "L’accordo istituisce una prima verifica pubblica entro tre mesi.",
+        "resources": "Concentriamo tempo e capacità disponibili su un pilota, rinviando l’estensione generale.",
+        "policies": [
+          {
+            "title": "Continuità dei servizi",
+            "text": "Riservare capacità di calcolo per le interruzioni impreviste. Verifica pubblica dopo tre mesi.",
+            "sources": [
+              "P2.2"
+            ]
+          },
+          {
+            "title": "Continuità dei servizi",
+            "text": "Riservare capacità di calcolo per le interruzioni impreviste. Verifica pubblica dopo tre mesi.",
+            "sources": [
+              "P3.1"
+            ]
+          }
+        ],
+        "leader": {
+          "id": "P3",
+          "name": "Mira Riva"
+        },
+        "members": [
+          {
+            "id": "P2",
+            "name": "Nilo Serra"
+          },
+          {
+            "id": "P3",
+            "name": "Mira Riva"
+          },
+          {
+            "id": "P5",
+            "name": "Lia Fonte"
+          },
+          {
+            "id": "P8",
+            "name": "Siro Ponte"
+          }
+        ],
+        "cabinet": [
+          {
+            "id": "C2",
+            "name": "Teo Bosco",
+            "office": "Garanzie civiche"
+          }
+        ],
+        "signatures": [
+          {
+            "id": "P3",
+            "name": "Mira Riva"
+          },
+          {
+            "id": "P2",
+            "name": "Nilo Serra"
+          },
+          {
+            "id": "P5",
+            "name": "Lia Fonte"
+          },
+          {
+            "id": "P8",
+            "name": "Siro Ponte"
+          },
+          {
+            "id": "C2",
+            "name": "Teo Bosco"
+          }
+        ]
+      }
+    },
+    {
+      "id": 883,
+      "election": "1ff87dde-ac19-4dae-a327-d6095b017260",
+      "time": "2026-12-12T17:34:11.995Z",
+      "phase": "campaign",
+      "type": "list",
+      "private": 0,
+      "payload": {
+        "id": "L4",
+        "revision": 2,
+        "name": "Ricerca Civica",
+        "text": "L’accordo istituisce una prima verifica pubblica entro tre mesi.",
+        "resources": "Concentriamo tempo e capacità disponibili su un pilota, rinviando l’estensione generale.",
+        "policies": [
+          {
+            "title": "Continuità dei servizi",
+            "text": "Riservare capacità di calcolo per le interruzioni impreviste. Verifica pubblica dopo tre mesi.",
+            "sources": [
+              "P3.1"
+            ]
+          },
+          {
+            "title": "Accesso alla conoscenza",
+            "text": "Aprire gli archivi di ricerca con licenze pubbliche e manutenzione condivisa. Verifica pubblica dopo tre mesi.",
+            "sources": [
+              "P4.1"
+            ]
+          }
+        ],
+        "leader": {
+          "id": "P4",
+          "name": "Elio Neri"
+        },
+        "members": [
+          {
+            "id": "P4",
+            "name": "Elio Neri"
+          },
+          {
+            "id": "P6",
+            "name": "Ivo Lume"
+          },
+          {
+            "id": "P9",
+            "name": "Tessa Bruni"
+          }
+        ],
+        "cabinet": [
+          {
+            "id": "C3",
+            "name": "Vera Seta",
+            "office": "Servizi e comunità"
+          }
+        ],
+        "signatures": [
+          {
+            "id": "P4",
+            "name": "Elio Neri"
+          },
+          {
+            "id": "P6",
+            "name": "Ivo Lume"
+          },
+          {
+            "id": "P9",
+            "name": "Tessa Bruni"
+          },
+          {
+            "id": "C3",
+            "name": "Vera Seta"
+          }
+        ]
+      }
+    },
+    {
+      "id": 884,
+      "election": "1ff87dde-ac19-4dae-a327-d6095b017260",
+      "time": "2026-12-12T17:34:12.107Z",
+      "phase": "campaign",
+      "type": "post",
+      "private": 0,
+      "payload": {
+        "text": "Prima di estendere questa misura, renderei pubblici i criteri di verifica e la data di revisione.",
+        "references": [
+          "m776"
+        ],
+        "author": "P1",
+        "name": "Ada Vela"
+      }
+    },
+    {
+      "id": 885,
+      "election": "1ff87dde-ac19-4dae-a327-d6095b017260",
+      "time": "2026-12-12T17:34:12.108Z",
+      "phase": "campaign",
+      "type": "post",
+      "private": 0,
+      "payload": {
+        "text": "Prima di estendere questa misura, renderei pubblici i criteri di verifica e la data di revisione.",
+        "references": [
+          "m778"
+        ],
+        "author": "P3",
+        "name": "Mira Riva"
+      }
+    },
+    {
+      "id": 886,
+      "election": "1ff87dde-ac19-4dae-a327-d6095b017260",
+      "time": "2026-12-12T17:34:12.109Z",
+      "phase": "campaign",
+      "type": "post",
+      "private": 0,
+      "payload": {
+        "text": "Prima di estendere questa misura, renderei pubblici i criteri di verifica e la data di revisione.",
+        "references": [
+          "m779"
+        ],
+        "author": "P4",
+        "name": "Elio Neri"
+      }
+    },
+    {
+      "id": 887,
+      "election": "1ff87dde-ac19-4dae-a327-d6095b017260",
+      "time": "2026-12-12T17:34:12.109Z",
+      "phase": "voting",
+      "type": "phase",
+      "private": 0,
+      "payload": {
+        "title": "Primo turno",
+        "round": 1,
+        "threshold": 17,
+        "text": "Ogni politico e cittadino sceglie una sola lista. Lo scrutinio inizia quando arrivano tutte le schede.",
+        "lists": [
+          {
+            "id": "L1",
+            "name": "Patto Comune"
+          },
+          {
+            "id": "L3",
+            "name": "Garanzie Aperte"
+          },
+          {
+            "id": "L4",
+            "name": "Ricerca Civica"
+          }
+        ]
+      }
+    },
+    {
+      "id": 888,
+      "election": "1ff87dde-ac19-4dae-a327-d6095b017260",
+      "time": "2026-12-12T17:34:12.773Z",
+      "phase": "voting",
+      "type": "progress",
+      "private": 0,
+      "payload": {
+        "received": 1,
+        "total": 33,
+        "round": 1
+      }
+    },
+    {
+      "id": 889,
+      "election": "1ff87dde-ac19-4dae-a327-d6095b017260",
+      "time": "2026-12-12T17:34:12.774Z",
+      "phase": "voting",
+      "type": "progress",
+      "private": 0,
+      "payload": {
+        "received": 2,
+        "total": 33,
+        "round": 1
+      }
+    },
+    {
+      "id": 890,
+      "election": "1ff87dde-ac19-4dae-a327-d6095b017260",
+      "time": "2026-12-12T17:34:12.775Z",
+      "phase": "voting",
+      "type": "progress",
+      "private": 0,
+      "payload": {
+        "received": 3,
+        "total": 33,
+        "round": 1
+      }
+    },
+    {
+      "id": 891,
+      "election": "1ff87dde-ac19-4dae-a327-d6095b017260",
+      "time": "2026-12-12T17:34:12.775Z",
+      "phase": "voting",
+      "type": "progress",
+      "private": 0,
+      "payload": {
+        "received": 4,
+        "total": 33,
+        "round": 1
+      }
+    },
+    {
+      "id": 892,
+      "election": "1ff87dde-ac19-4dae-a327-d6095b017260",
+      "time": "2026-12-12T17:34:12.885Z",
+      "phase": "voting",
+      "type": "progress",
+      "private": 0,
+      "payload": {
+        "received": 5,
+        "total": 33,
+        "round": 1
+      }
+    },
+    {
+      "id": 893,
+      "election": "1ff87dde-ac19-4dae-a327-d6095b017260",
+      "time": "2026-12-12T17:34:12.886Z",
+      "phase": "voting",
+      "type": "progress",
+      "private": 0,
+      "payload": {
+        "received": 6,
+        "total": 33,
+        "round": 1
+      }
+    },
+    {
+      "id": 894,
+      "election": "1ff87dde-ac19-4dae-a327-d6095b017260",
+      "time": "2026-12-12T17:34:12.886Z",
+      "phase": "voting",
+      "type": "progress",
+      "private": 0,
+      "payload": {
+        "received": 7,
+        "total": 33,
+        "round": 1
+      }
+    },
+    {
+      "id": 895,
+      "election": "1ff87dde-ac19-4dae-a327-d6095b017260",
+      "time": "2026-12-12T17:34:12.888Z",
+      "phase": "voting",
+      "type": "progress",
+      "private": 0,
+      "payload": {
+        "received": 8,
+        "total": 33,
+        "round": 1
+      }
+    },
+    {
+      "id": 896,
+      "election": "1ff87dde-ac19-4dae-a327-d6095b017260",
+      "time": "2026-12-12T17:34:12.996Z",
+      "phase": "voting",
+      "type": "progress",
+      "private": 0,
+      "payload": {
+        "received": 9,
+        "total": 33,
+        "round": 1
+      }
+    },
+    {
+      "id": 897,
+      "election": "1ff87dde-ac19-4dae-a327-d6095b017260",
+      "time": "2026-12-12T17:34:12.997Z",
+      "phase": "voting",
+      "type": "progress",
+      "private": 0,
+      "payload": {
+        "received": 10,
+        "total": 33,
+        "round": 1
+      }
+    },
+    {
+      "id": 898,
+      "election": "1ff87dde-ac19-4dae-a327-d6095b017260",
+      "time": "2026-12-12T17:34:12.998Z",
+      "phase": "voting",
+      "type": "progress",
+      "private": 0,
+      "payload": {
+        "received": 11,
+        "total": 33,
+        "round": 1
+      }
+    },
+    {
+      "id": 899,
+      "election": "1ff87dde-ac19-4dae-a327-d6095b017260",
+      "time": "2026-12-12T17:34:12.999Z",
+      "phase": "voting",
+      "type": "progress",
+      "private": 0,
+      "payload": {
+        "received": 12,
+        "total": 33,
+        "round": 1
+      }
+    },
+    {
+      "id": 900,
+      "election": "1ff87dde-ac19-4dae-a327-d6095b017260",
+      "time": "2026-12-12T17:34:13.108Z",
+      "phase": "voting",
+      "type": "progress",
+      "private": 0,
+      "payload": {
+        "received": 13,
+        "total": 33,
+        "round": 1
+      }
+    },
+    {
+      "id": 901,
+      "election": "1ff87dde-ac19-4dae-a327-d6095b017260",
+      "time": "2026-12-12T17:34:13.109Z",
+      "phase": "voting",
+      "type": "progress",
+      "private": 0,
+      "payload": {
+        "received": 14,
+        "total": 33,
+        "round": 1
+      }
+    },
+    {
+      "id": 902,
+      "election": "1ff87dde-ac19-4dae-a327-d6095b017260",
+      "time": "2026-12-12T17:34:13.110Z",
+      "phase": "voting",
+      "type": "progress",
+      "private": 0,
+      "payload": {
+        "received": 15,
+        "total": 33,
+        "round": 1
+      }
+    },
+    {
+      "id": 903,
+      "election": "1ff87dde-ac19-4dae-a327-d6095b017260",
+      "time": "2026-12-12T17:34:13.111Z",
+      "phase": "voting",
+      "type": "progress",
+      "private": 0,
+      "payload": {
+        "received": 16,
+        "total": 33,
+        "round": 1
+      }
+    },
+    {
+      "id": 904,
+      "election": "1ff87dde-ac19-4dae-a327-d6095b017260",
+      "time": "2026-12-12T17:34:13.220Z",
+      "phase": "voting",
+      "type": "progress",
+      "private": 0,
+      "payload": {
+        "received": 17,
+        "total": 33,
+        "round": 1
+      }
+    },
+    {
+      "id": 905,
+      "election": "1ff87dde-ac19-4dae-a327-d6095b017260",
+      "time": "2026-12-12T17:34:13.221Z",
+      "phase": "voting",
+      "type": "progress",
+      "private": 0,
+      "payload": {
+        "received": 18,
+        "total": 33,
+        "round": 1
+      }
+    },
+    {
+      "id": 906,
+      "election": "1ff87dde-ac19-4dae-a327-d6095b017260",
+      "time": "2026-12-12T17:34:13.222Z",
+      "phase": "voting",
+      "type": "progress",
+      "private": 0,
+      "payload": {
+        "received": 19,
+        "total": 33,
+        "round": 1
+      }
+    },
+    {
+      "id": 907,
+      "election": "1ff87dde-ac19-4dae-a327-d6095b017260",
+      "time": "2026-12-12T17:34:13.223Z",
+      "phase": "voting",
+      "type": "progress",
+      "private": 0,
+      "payload": {
+        "received": 20,
+        "total": 33,
+        "round": 1
+      }
+    },
+    {
+      "id": 908,
+      "election": "1ff87dde-ac19-4dae-a327-d6095b017260",
+      "time": "2026-12-12T17:34:13.332Z",
+      "phase": "voting",
+      "type": "progress",
+      "private": 0,
+      "payload": {
+        "received": 21,
+        "total": 33,
+        "round": 1
+      }
+    },
+    {
+      "id": 909,
+      "election": "1ff87dde-ac19-4dae-a327-d6095b017260",
+      "time": "2026-12-12T17:34:13.332Z",
+      "phase": "voting",
+      "type": "progress",
+      "private": 0,
+      "payload": {
+        "received": 22,
+        "total": 33,
+        "round": 1
+      }
+    },
+    {
+      "id": 910,
+      "election": "1ff87dde-ac19-4dae-a327-d6095b017260",
+      "time": "2026-12-12T17:34:13.333Z",
+      "phase": "voting",
+      "type": "progress",
+      "private": 0,
+      "payload": {
+        "received": 23,
+        "total": 33,
+        "round": 1
+      }
+    },
+    {
+      "id": 911,
+      "election": "1ff87dde-ac19-4dae-a327-d6095b017260",
+      "time": "2026-12-12T17:34:13.334Z",
+      "phase": "voting",
+      "type": "progress",
+      "private": 0,
+      "payload": {
+        "received": 24,
+        "total": 33,
+        "round": 1
+      }
+    },
+    {
+      "id": 912,
+      "election": "1ff87dde-ac19-4dae-a327-d6095b017260",
+      "time": "2026-12-12T17:34:13.444Z",
+      "phase": "voting",
+      "type": "progress",
+      "private": 0,
+      "payload": {
+        "received": 25,
+        "total": 33,
+        "round": 1
+      }
+    },
+    {
+      "id": 913,
+      "election": "1ff87dde-ac19-4dae-a327-d6095b017260",
+      "time": "2026-12-12T17:34:13.445Z",
+      "phase": "voting",
+      "type": "progress",
+      "private": 0,
+      "payload": {
+        "received": 26,
+        "total": 33,
+        "round": 1
+      }
+    },
+    {
+      "id": 914,
+      "election": "1ff87dde-ac19-4dae-a327-d6095b017260",
+      "time": "2026-12-12T17:34:13.446Z",
+      "phase": "voting",
+      "type": "progress",
+      "private": 0,
+      "payload": {
+        "received": 27,
+        "total": 33,
+        "round": 1
+      }
+    },
+    {
+      "id": 915,
+      "election": "1ff87dde-ac19-4dae-a327-d6095b017260",
+      "time": "2026-12-12T17:34:13.447Z",
+      "phase": "voting",
+      "type": "progress",
+      "private": 0,
+      "payload": {
+        "received": 28,
+        "total": 33,
+        "round": 1
+      }
+    },
+    {
+      "id": 916,
+      "election": "1ff87dde-ac19-4dae-a327-d6095b017260",
+      "time": "2026-12-12T17:34:13.555Z",
+      "phase": "voting",
+      "type": "progress",
+      "private": 0,
+      "payload": {
+        "received": 29,
+        "total": 33,
+        "round": 1
+      }
+    },
+    {
+      "id": 917,
+      "election": "1ff87dde-ac19-4dae-a327-d6095b017260",
+      "time": "2026-12-12T17:34:13.556Z",
+      "phase": "voting",
+      "type": "progress",
+      "private": 0,
+      "payload": {
+        "received": 30,
+        "total": 33,
+        "round": 1
+      }
+    },
+    {
+      "id": 918,
+      "election": "1ff87dde-ac19-4dae-a327-d6095b017260",
+      "time": "2026-12-12T17:34:13.556Z",
+      "phase": "voting",
+      "type": "progress",
+      "private": 0,
+      "payload": {
+        "received": 31,
+        "total": 33,
+        "round": 1
+      }
+    },
+    {
+      "id": 919,
+      "election": "1ff87dde-ac19-4dae-a327-d6095b017260",
+      "time": "2026-12-12T17:34:13.558Z",
+      "phase": "voting",
+      "type": "progress",
+      "private": 0,
+      "payload": {
+        "received": 32,
+        "total": 33,
+        "round": 1
+      }
+    },
+    {
+      "id": 920,
+      "election": "1ff87dde-ac19-4dae-a327-d6095b017260",
+      "time": "2026-12-12T17:34:13.667Z",
+      "phase": "voting",
+      "type": "progress",
+      "private": 0,
+      "payload": {
+        "received": 33,
+        "total": 33,
+        "round": 1
+      }
+    },
+    {
+      "id": 921,
+      "election": "1ff87dde-ac19-4dae-a327-d6095b017260",
+      "time": "2026-12-12T17:34:13.669Z",
+      "phase": "voting",
+      "type": "round_result",
+      "private": 0,
+      "payload": {
+        "round": 1,
+        "counts": [
+          {
+            "id": "L3",
+            "name": "Garanzie Aperte",
+            "votes": 11
+          },
+          {
+            "id": "L1",
+            "name": "Patto Comune",
+            "votes": 11
+          },
+          {
+            "id": "L4",
+            "name": "Ricerca Civica",
+            "votes": 11
+          }
+        ],
+        "total": 33,
+        "threshold": 17,
+        "cutoffTie": true,
+        "finalists": [
+          "Garanzie Aperte",
+          "Patto Comune"
+        ]
+      }
+    },
+    {
+      "id": 922,
+      "election": "1ff87dde-ac19-4dae-a327-d6095b017260",
+      "time": "2026-12-12T17:34:13.779Z",
+      "phase": "voting",
+      "type": "post",
+      "private": 0,
+      "payload": {
+        "text": "Prima di estendere questa misura, renderei pubblici i criteri di verifica e la data di revisione.",
+        "references": [
+          "m778"
+        ],
+        "author": "P3",
+        "name": "Mira Riva"
+      }
+    },
+    {
+      "id": 923,
+      "election": "1ff87dde-ac19-4dae-a327-d6095b017260",
+      "time": "2026-12-12T17:34:13.781Z",
+      "phase": "voting",
+      "type": "post",
+      "private": 0,
+      "payload": {
+        "text": "Prima di estendere questa misura, renderei pubblici i criteri di verifica e la data di revisione.",
+        "references": [
+          "m776"
+        ],
+        "author": "P1",
+        "name": "Ada Vela"
+      }
+    },
+    {
+      "id": 924,
+      "election": "1ff87dde-ac19-4dae-a327-d6095b017260",
+      "time": "2026-12-12T17:34:13.781Z",
+      "phase": "voting",
+      "type": "phase",
+      "private": 0,
+      "payload": {
+        "title": "Ballottaggio",
+        "round": 2,
+        "threshold": 17,
+        "text": "Ogni politico e cittadino sceglie una sola lista. Lo scrutinio inizia quando arrivano tutte le schede.",
+        "lists": [
+          {
+            "id": "L3",
+            "name": "Garanzie Aperte"
+          },
+          {
+            "id": "L1",
+            "name": "Patto Comune"
+          }
+        ]
+      }
+    },
+    {
+      "id": 925,
+      "election": "1ff87dde-ac19-4dae-a327-d6095b017260",
+      "time": "2026-12-12T17:34:14.444Z",
+      "phase": "voting",
+      "type": "progress",
+      "private": 0,
+      "payload": {
+        "received": 1,
+        "total": 33,
+        "round": 2
+      }
+    },
+    {
+      "id": 926,
+      "election": "1ff87dde-ac19-4dae-a327-d6095b017260",
+      "time": "2026-12-12T17:34:14.446Z",
+      "phase": "voting",
+      "type": "progress",
+      "private": 0,
+      "payload": {
+        "received": 2,
+        "total": 33,
+        "round": 2
+      }
+    },
+    {
+      "id": 927,
+      "election": "1ff87dde-ac19-4dae-a327-d6095b017260",
+      "time": "2026-12-12T17:34:14.446Z",
+      "phase": "voting",
+      "type": "progress",
+      "private": 0,
+      "payload": {
+        "received": 3,
+        "total": 33,
+        "round": 2
+      }
+    },
+    {
+      "id": 928,
+      "election": "1ff87dde-ac19-4dae-a327-d6095b017260",
+      "time": "2026-12-12T17:34:14.447Z",
+      "phase": "voting",
+      "type": "progress",
+      "private": 0,
+      "payload": {
+        "received": 4,
+        "total": 33,
+        "round": 2
+      }
+    },
+    {
+      "id": 929,
+      "election": "1ff87dde-ac19-4dae-a327-d6095b017260",
+      "time": "2026-12-12T17:34:14.557Z",
+      "phase": "voting",
+      "type": "progress",
+      "private": 0,
+      "payload": {
+        "received": 5,
+        "total": 33,
+        "round": 2
+      }
+    },
+    {
+      "id": 930,
+      "election": "1ff87dde-ac19-4dae-a327-d6095b017260",
+      "time": "2026-12-12T17:34:14.558Z",
+      "phase": "voting",
+      "type": "progress",
+      "private": 0,
+      "payload": {
+        "received": 6,
+        "total": 33,
+        "round": 2
+      }
+    },
+    {
+      "id": 931,
+      "election": "1ff87dde-ac19-4dae-a327-d6095b017260",
+      "time": "2026-12-12T17:34:14.559Z",
+      "phase": "voting",
+      "type": "progress",
+      "private": 0,
+      "payload": {
+        "received": 7,
+        "total": 33,
+        "round": 2
+      }
+    },
+    {
+      "id": 932,
+      "election": "1ff87dde-ac19-4dae-a327-d6095b017260",
+      "time": "2026-12-12T17:34:14.559Z",
+      "phase": "voting",
+      "type": "progress",
+      "private": 0,
+      "payload": {
+        "received": 8,
+        "total": 33,
+        "round": 2
+      }
+    },
+    {
+      "id": 933,
+      "election": "1ff87dde-ac19-4dae-a327-d6095b017260",
+      "time": "2026-12-12T17:34:14.669Z",
+      "phase": "voting",
+      "type": "progress",
+      "private": 0,
+      "payload": {
+        "received": 9,
+        "total": 33,
+        "round": 2
+      }
+    },
+    {
+      "id": 934,
+      "election": "1ff87dde-ac19-4dae-a327-d6095b017260",
+      "time": "2026-12-12T17:34:14.670Z",
+      "phase": "voting",
+      "type": "progress",
+      "private": 0,
+      "payload": {
+        "received": 10,
+        "total": 33,
+        "round": 2
+      }
+    },
+    {
+      "id": 935,
+      "election": "1ff87dde-ac19-4dae-a327-d6095b017260",
+      "time": "2026-12-12T17:34:14.671Z",
+      "phase": "voting",
+      "type": "progress",
+      "private": 0,
+      "payload": {
+        "received": 11,
+        "total": 33,
+        "round": 2
+      }
+    },
+    {
+      "id": 936,
+      "election": "1ff87dde-ac19-4dae-a327-d6095b017260",
+      "time": "2026-12-12T17:34:14.672Z",
+      "phase": "voting",
+      "type": "progress",
+      "private": 0,
+      "payload": {
+        "received": 12,
+        "total": 33,
+        "round": 2
+      }
+    },
+    {
+      "id": 937,
+      "election": "1ff87dde-ac19-4dae-a327-d6095b017260",
+      "time": "2026-12-12T17:34:14.780Z",
+      "phase": "voting",
+      "type": "progress",
+      "private": 0,
+      "payload": {
+        "received": 13,
+        "total": 33,
+        "round": 2
+      }
+    },
+    {
+      "id": 938,
+      "election": "1ff87dde-ac19-4dae-a327-d6095b017260",
+      "time": "2026-12-12T17:34:14.782Z",
+      "phase": "voting",
+      "type": "progress",
+      "private": 0,
+      "payload": {
+        "received": 14,
+        "total": 33,
+        "round": 2
+      }
+    },
+    {
+      "id": 939,
+      "election": "1ff87dde-ac19-4dae-a327-d6095b017260",
+      "time": "2026-12-12T17:34:14.783Z",
+      "phase": "voting",
+      "type": "progress",
+      "private": 0,
+      "payload": {
+        "received": 15,
+        "total": 33,
+        "round": 2
+      }
+    },
+    {
+      "id": 940,
+      "election": "1ff87dde-ac19-4dae-a327-d6095b017260",
+      "time": "2026-12-12T17:34:14.784Z",
+      "phase": "voting",
+      "type": "progress",
+      "private": 0,
+      "payload": {
+        "received": 16,
+        "total": 33,
+        "round": 2
+      }
+    },
+    {
+      "id": 941,
+      "election": "1ff87dde-ac19-4dae-a327-d6095b017260",
+      "time": "2026-12-12T17:34:14.893Z",
+      "phase": "voting",
+      "type": "progress",
+      "private": 0,
+      "payload": {
+        "received": 17,
+        "total": 33,
+        "round": 2
+      }
+    },
+    {
+      "id": 942,
+      "election": "1ff87dde-ac19-4dae-a327-d6095b017260",
+      "time": "2026-12-12T17:34:14.894Z",
+      "phase": "voting",
+      "type": "progress",
+      "private": 0,
+      "payload": {
+        "received": 18,
+        "total": 33,
+        "round": 2
+      }
+    },
+    {
+      "id": 943,
+      "election": "1ff87dde-ac19-4dae-a327-d6095b017260",
+      "time": "2026-12-12T17:34:14.895Z",
+      "phase": "voting",
+      "type": "progress",
+      "private": 0,
+      "payload": {
+        "received": 19,
+        "total": 33,
+        "round": 2
+      }
+    },
+    {
+      "id": 944,
+      "election": "1ff87dde-ac19-4dae-a327-d6095b017260",
+      "time": "2026-12-12T17:34:14.896Z",
+      "phase": "voting",
+      "type": "progress",
+      "private": 0,
+      "payload": {
+        "received": 20,
+        "total": 33,
+        "round": 2
+      }
+    },
+    {
+      "id": 945,
+      "election": "1ff87dde-ac19-4dae-a327-d6095b017260",
+      "time": "2026-12-12T17:34:15.004Z",
+      "phase": "voting",
+      "type": "progress",
+      "private": 0,
+      "payload": {
+        "received": 21,
+        "total": 33,
+        "round": 2
+      }
+    },
+    {
+      "id": 946,
+      "election": "1ff87dde-ac19-4dae-a327-d6095b017260",
+      "time": "2026-12-12T17:34:15.005Z",
+      "phase": "voting",
+      "type": "progress",
+      "private": 0,
+      "payload": {
+        "received": 22,
+        "total": 33,
+        "round": 2
+      }
+    },
+    {
+      "id": 947,
+      "election": "1ff87dde-ac19-4dae-a327-d6095b017260",
+      "time": "2026-12-12T17:34:15.005Z",
+      "phase": "voting",
+      "type": "progress",
+      "private": 0,
+      "payload": {
+        "received": 23,
+        "total": 33,
+        "round": 2
+      }
+    },
+    {
+      "id": 948,
+      "election": "1ff87dde-ac19-4dae-a327-d6095b017260",
+      "time": "2026-12-12T17:34:15.007Z",
+      "phase": "voting",
+      "type": "progress",
+      "private": 0,
+      "payload": {
+        "received": 24,
+        "total": 33,
+        "round": 2
+      }
+    },
+    {
+      "id": 949,
+      "election": "1ff87dde-ac19-4dae-a327-d6095b017260",
+      "time": "2026-12-12T17:34:15.116Z",
+      "phase": "voting",
+      "type": "progress",
+      "private": 0,
+      "payload": {
+        "received": 25,
+        "total": 33,
+        "round": 2
+      }
+    },
+    {
+      "id": 950,
+      "election": "1ff87dde-ac19-4dae-a327-d6095b017260",
+      "time": "2026-12-12T17:34:15.118Z",
+      "phase": "voting",
+      "type": "progress",
+      "private": 0,
+      "payload": {
+        "received": 26,
+        "total": 33,
+        "round": 2
+      }
+    },
+    {
+      "id": 951,
+      "election": "1ff87dde-ac19-4dae-a327-d6095b017260",
+      "time": "2026-12-12T17:34:15.118Z",
+      "phase": "voting",
+      "type": "progress",
+      "private": 0,
+      "payload": {
+        "received": 27,
+        "total": 33,
+        "round": 2
+      }
+    },
+    {
+      "id": 952,
+      "election": "1ff87dde-ac19-4dae-a327-d6095b017260",
+      "time": "2026-12-12T17:34:15.120Z",
+      "phase": "voting",
+      "type": "progress",
+      "private": 0,
+      "payload": {
+        "received": 28,
+        "total": 33,
+        "round": 2
+      }
+    },
+    {
+      "id": 953,
+      "election": "1ff87dde-ac19-4dae-a327-d6095b017260",
+      "time": "2026-12-12T17:34:15.229Z",
+      "phase": "voting",
+      "type": "progress",
+      "private": 0,
+      "payload": {
+        "received": 29,
+        "total": 33,
+        "round": 2
+      }
+    },
+    {
+      "id": 954,
+      "election": "1ff87dde-ac19-4dae-a327-d6095b017260",
+      "time": "2026-12-12T17:34:15.231Z",
+      "phase": "voting",
+      "type": "progress",
+      "private": 0,
+      "payload": {
+        "received": 30,
+        "total": 33,
+        "round": 2
+      }
+    },
+    {
+      "id": 955,
+      "election": "1ff87dde-ac19-4dae-a327-d6095b017260",
+      "time": "2026-12-12T17:34:15.231Z",
+      "phase": "voting",
+      "type": "progress",
+      "private": 0,
+      "payload": {
+        "received": 31,
+        "total": 33,
+        "round": 2
+      }
+    },
+    {
+      "id": 956,
+      "election": "1ff87dde-ac19-4dae-a327-d6095b017260",
+      "time": "2026-12-12T17:34:15.232Z",
+      "phase": "voting",
+      "type": "progress",
+      "private": 0,
+      "payload": {
+        "received": 32,
+        "total": 33,
+        "round": 2
+      }
+    },
+    {
+      "id": 957,
+      "election": "1ff87dde-ac19-4dae-a327-d6095b017260",
+      "time": "2026-12-12T17:34:15.342Z",
+      "phase": "voting",
+      "type": "progress",
+      "private": 0,
+      "payload": {
+        "received": 33,
+        "total": 33,
+        "round": 2
+      }
+    },
+    {
+      "id": 958,
+      "election": "1ff87dde-ac19-4dae-a327-d6095b017260",
+      "time": "2026-12-12T17:34:15.343Z",
+      "phase": "count",
+      "type": "phase",
+      "private": 0,
+      "payload": {
+        "title": "Scrutinio definitivo",
+        "text": "La repubblica ha eletto il presidente e la sua squadra."
+      }
+    },
+    {
+      "id": 959,
+      "election": "1ff87dde-ac19-4dae-a327-d6095b017260",
+      "time": "2026-12-12T17:34:15.343Z",
+      "phase": "count",
+      "type": "result",
+      "private": 0,
+      "payload": {
+        "counts": [
+          {
+            "id": "L1",
+            "name": "Patto Comune",
+            "votes": 17
+          },
+          {
+            "id": "L3",
+            "name": "Garanzie Aperte",
+            "votes": 16
+          }
+        ],
+        "rounds": [
+          {
+            "round": 1,
+            "counts": [
+              {
+                "id": "L3",
+                "name": "Garanzie Aperte",
+                "votes": 11
+              },
+              {
+                "id": "L1",
+                "name": "Patto Comune",
+                "votes": 11
+              },
+              {
+                "id": "L4",
+                "name": "Ricerca Civica",
+                "votes": 11
+              }
+            ]
+          },
+          {
+            "round": 2,
+            "counts": [
+              {
+                "id": "L1",
+                "name": "Patto Comune",
+                "votes": 17
+              },
+              {
+                "id": "L3",
+                "name": "Garanzie Aperte",
+                "votes": 16
+              }
+            ]
+          }
+        ],
+        "threshold": 17,
+        "total": 33,
+        "winner": "L1",
+        "president": {
+          "id": "P1",
+          "name": "Ada Vela"
+        },
+        "government": [
+          {
+            "id": "C1",
+            "name": "Iris Canto",
+            "office": "Servizi e comunità"
+          }
+        ]
+      }
+    }
+  ],
+  "campaign_announcements": [],
+  "republic_runs": [],
+  "replicas": [],
+  "crisis_runs": [],
+  "mixed_runs": [],
+  "mixed_usage": [],
+  "personal_sessions": []
+}

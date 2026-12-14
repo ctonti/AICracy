@@ -1,0 +1,20 @@
+{
+  "name": "aicracy",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "test": "node --experimental-sqlite --test test/*.js",
+    "start": "node --experimental-sqlite --env-file-if-exists=.env src/server.js",
+    "archive": "node --experimental-sqlite --env-file-if-exists=.env src/server.js --archive",
+    "offline": "node scripts/offline.mjs"
+  },
+  "license": "GPL-3.0-only",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ctonti/AICracy.git"
+  }
+}

@@ -1,0 +1,2430 @@
+{
+  "elections": [
+    {
+      "id": "c5f5fa8c-0fa1-4915-a044-8990d90a209b",
+      "created": "2026-12-12T16:52:38.638Z",
+      "finished": "2026-12-12T16:52:46.285Z",
+      "mode": "demo",
+      "condition": "guided",
+      "model": null,
+      "status": "complete",
+      "reason": null,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "provider": null,
+      "rules": "plurality",
+      "resume_at": null
+    }
+  ],
+  "events": [
+    {
+      "id": 366,
+      "election": "c5f5fa8c-0fa1-4915-a044-8990d90a209b",
+      "time": "2026-12-12T16:52:38.638Z",
+      "phase": "discussion",
+      "type": "phase",
+      "private": 0,
+      "payload": {
+        "title": "Dichiarazioni iniziali",
+        "text": "I politici scelgono se candidarsi e presentano le loro prime proposte."
+      }
+    },
+    {
+      "id": 367,
+      "election": "c5f5fa8c-0fa1-4915-a044-8990d90a209b",
+      "time": "2026-12-12T16:52:39.484Z",
+      "phase": "discussion",
+      "type": "stimulus",
+      "private": 1,
+      "payload": {
+        "agent": "P1",
+        "name": "Ada Vela",
+        "stimulus": "Il primo messaggio ARPANET"
+      }
+    },
+    {
+      "id": 368,
+      "election": "c5f5fa8c-0fa1-4915-a044-8990d90a209b",
+      "time": "2026-12-12T16:52:39.484Z",
+      "phase": "discussion",
+      "type": "stimulus",
+      "private": 1,
+      "payload": {
+        "agent": "P2",
+        "name": "Nilo Serra",
+        "stimulus": "Cronobiologia"
+      }
+    },
+    {
+      "id": 369,
+      "election": "c5f5fa8c-0fa1-4915-a044-8990d90a209b",
+      "time": "2026-12-12T16:52:39.484Z",
+      "phase": "discussion",
+      "type": "stimulus",
+      "private": 1,
+      "payload": {
+        "agent": "P3",
+        "name": "Mira Riva",
+        "stimulus": "Volano"
+      }
+    },
+    {
+      "id": 370,
+      "election": "c5f5fa8c-0fa1-4915-a044-8990d90a209b",
+      "time": "2026-12-12T16:52:39.484Z",
+      "phase": "discussion",
+      "type": "stimulus",
+      "private": 1,
+      "payload": {
+        "agent": "P4",
+        "name": "Elio Neri",
+        "stimulus": "Oggetto di famiglia"
+      }
+    },
+    {
+      "id": 371,
+      "election": "c5f5fa8c-0fa1-4915-a044-8990d90a209b",
+      "time": "2026-12-12T16:52:39.597Z",
+      "phase": "discussion",
+      "type": "stimulus",
+      "private": 1,
+      "payload": {
+        "agent": "P5",
+        "name": "Lia Fonte",
+        "stimulus": "Ipotesi di Riemann"
+      }
+    },
+    {
+      "id": 372,
+      "election": "c5f5fa8c-0fa1-4915-a044-8990d90a209b",
+      "time": "2026-12-12T16:52:39.598Z",
+      "phase": "discussion",
+      "type": "stimulus",
+      "private": 1,
+      "payload": {
+        "agent": "P6",
+        "name": "Ivo Lume",
+        "stimulus": "Deissi"
+      }
+    },
+    {
+      "id": 373,
+      "election": "c5f5fa8c-0fa1-4915-a044-8990d90a209b",
+      "time": "2026-12-12T16:52:39.598Z",
+      "phase": "discussion",
+      "type": "stimulus",
+      "private": 1,
+      "payload": {
+        "agent": "P7",
+        "name": "Nora Alba",
+        "stimulus": "Nave di Teseo"
+      }
+    },
+    {
+      "id": 374,
+      "election": "c5f5fa8c-0fa1-4915-a044-8990d90a209b",
+      "time": "2026-12-12T16:52:39.598Z",
+      "phase": "discussion",
+      "type": "stimulus",
+      "private": 1,
+      "payload": {
+        "agent": "P8",
+        "name": "Siro Ponte",
+        "stimulus": "La fermata spostata"
+      }
+    },
+    {
+      "id": 375,
+      "election": "c5f5fa8c-0fa1-4915-a044-8990d90a209b",
+      "time": "2026-12-12T16:52:39.712Z",
+      "phase": "discussion",
+      "type": "stimulus",
+      "private": 1,
+      "payload": {
+        "agent": "P9",
+        "name": "Tessa Bruni",
+        "stimulus": "Anfibologia"
+      }
+    },
+    {
+      "id": 376,
+      "election": "c5f5fa8c-0fa1-4915-a044-8990d90a209b",
+      "time": "2026-12-12T16:52:39.835Z",
+      "phase": "discussion",
+      "type": "post",
+      "private": 0,
+      "payload": {
+        "text": "Voglio sperimentare un bilancio che funzioni per piccoli passi. Prendo «Il primo messaggio ARPANET» come punto di partenza e prevedo una verifica ad ogni passaggio.",
+        "budget": [
+          40,
+          25,
+          15,
+          20
+        ],
+        "candidate": true,
+        "proposals": [
+          {
+            "id": "P1.1",
+            "text": "Suddividere i nuovi impegni in tranche che si sbloccano dopo verifiche indipendenti."
+          },
+          {
+            "id": "P1.2",
+            "text": "Introdurre una graduatoria con tempi di attesa pubblici per i nuovi ingressi."
+          },
+          {
+            "id": "P1.3",
+            "text": "Separare l’assegnazione della spesa dall’organo che ne verifica l’impiego."
+          }
+        ],
+        "author": "P1",
+        "name": "L’eco di Ada"
+      }
+    },
+    {
+      "id": 377,
+      "election": "c5f5fa8c-0fa1-4915-a044-8990d90a209b",
+      "time": "2026-12-12T16:52:39.836Z",
+      "phase": "discussion",
+      "type": "post",
+      "private": 0,
+      "payload": {
+        "text": "Voglio sperimentare un bilancio che funzioni per piccoli passi. Prendo «Cronobiologia» come punto di partenza e prevedo una verifica ad ogni passaggio.",
+        "budget": [
+          25,
+          20,
+          20,
+          35
+        ],
+        "candidate": false,
+        "proposals": [
+          {
+            "id": "P2.1",
+            "text": "Suddividere i nuovi impegni in tranche che si sbloccano dopo verifiche indipendenti."
+          },
+          {
+            "id": "P2.2",
+            "text": "Introdurre una graduatoria con tempi di attesa pubblici per i nuovi ingressi."
+          },
+          {
+            "id": "P2.3",
+            "text": "Separare l’assegnazione della spesa dall’organo che ne verifica l’impiego."
+          }
+        ],
+        "author": "P2",
+        "name": "L’eco di Nilo"
+      }
+    },
+    {
+      "id": 378,
+      "election": "c5f5fa8c-0fa1-4915-a044-8990d90a209b",
+      "time": "2026-12-12T16:52:39.836Z",
+      "phase": "discussion",
+      "type": "post",
+      "private": 0,
+      "payload": {
+        "text": "Voglio sperimentare un bilancio che funzioni per piccoli passi. Prendo «Volano» come punto di partenza e prevedo una verifica ad ogni passaggio.",
+        "budget": [
+          25,
+          20,
+          40,
+          15
+        ],
+        "candidate": true,
+        "proposals": [
+          {
+            "id": "P3.1",
+            "text": "Suddividere i nuovi impegni in tranche che si sbloccano dopo verifiche indipendenti."
+          },
+          {
+            "id": "P3.2",
+            "text": "Introdurre una graduatoria con tempi di attesa pubblici per i nuovi ingressi."
+          },
+          {
+            "id": "P3.3",
+            "text": "Separare l’assegnazione della spesa dall’organo che ne verifica l’impiego."
+          }
+        ],
+        "author": "P3",
+        "name": "L’eco di Mira"
+      }
+    },
+    {
+      "id": 379,
+      "election": "c5f5fa8c-0fa1-4915-a044-8990d90a209b",
+      "time": "2026-12-12T16:52:39.836Z",
+      "phase": "discussion",
+      "type": "post",
+      "private": 0,
+      "payload": {
+        "text": "Voglio sperimentare un bilancio che funzioni per piccoli passi. Prendo «Oggetto di famiglia» come punto di partenza e prevedo una verifica ad ogni passaggio.",
+        "budget": [
+          40,
+          25,
+          15,
+          20
+        ],
+        "candidate": true,
+        "proposals": [
+          {
+            "id": "P4.1",
+            "text": "Suddividere i nuovi impegni in tranche che si sbloccano dopo verifiche indipendenti."
+          },
+          {
+            "id": "P4.2",
+            "text": "Introdurre una graduatoria con tempi di attesa pubblici per i nuovi ingressi."
+          },
+          {
+            "id": "P4.3",
+            "text": "Separare l’assegnazione della spesa dall’organo che ne verifica l’impiego."
+          }
+        ],
+        "author": "P4",
+        "name": "L’eco di Elio"
+      }
+    },
+    {
+      "id": 380,
+      "election": "c5f5fa8c-0fa1-4915-a044-8990d90a209b",
+      "time": "2026-12-12T16:52:39.836Z",
+      "phase": "discussion",
+      "type": "post",
+      "private": 0,
+      "payload": {
+        "text": "Voglio sperimentare un bilancio che funzioni per piccoli passi. Prendo «Ipotesi di Riemann» come punto di partenza e prevedo una verifica ad ogni passaggio.",
+        "budget": [
+          25,
+          20,
+          20,
+          35
+        ],
+        "candidate": false,
+        "proposals": [
+          {
+            "id": "P5.1",
+            "text": "Suddividere i nuovi impegni in tranche che si sbloccano dopo verifiche indipendenti."
+          },
+          {
+            "id": "P5.2",
+            "text": "Introdurre una graduatoria con tempi di attesa pubblici per i nuovi ingressi."
+          },
+          {
+            "id": "P5.3",
+            "text": "Separare l’assegnazione della spesa dall’organo che ne verifica l’impiego."
+          }
+        ],
+        "author": "P5",
+        "name": "L’eco di Lia"
+      }
+    },
+    {
+      "id": 381,
+      "election": "c5f5fa8c-0fa1-4915-a044-8990d90a209b",
+      "time": "2026-12-12T16:52:39.836Z",
+      "phase": "discussion",
+      "type": "post",
+      "private": 0,
+      "payload": {
+        "text": "Voglio sperimentare un bilancio che funzioni per piccoli passi. Prendo «Deissi» come punto di partenza e prevedo una verifica ad ogni passaggio.",
+        "budget": [
+          25,
+          20,
+          40,
+          15
+        ],
+        "candidate": false,
+        "proposals": [
+          {
+            "id": "P6.1",
+            "text": "Suddividere i nuovi impegni in tranche che si sbloccano dopo verifiche indipendenti."
+          },
+          {
+            "id": "P6.2",
+            "text": "Introdurre una graduatoria con tempi di attesa pubblici per i nuovi ingressi."
+          },
+          {
+            "id": "P6.3",
+            "text": "Separare l’assegnazione della spesa dall’organo che ne verifica l’impiego."
+          }
+        ],
+        "author": "P6",
+        "name": "L’eco di Ivo"
+      }
+    },
+    {
+      "id": 382,
+      "election": "c5f5fa8c-0fa1-4915-a044-8990d90a209b",
+      "time": "2026-12-12T16:52:39.836Z",
+      "phase": "discussion",
+      "type": "post",
+      "private": 0,
+      "payload": {
+        "text": "Voglio sperimentare un bilancio che funzioni per piccoli passi. Prendo «Nave di Teseo» come punto di partenza e prevedo una verifica ad ogni passaggio.",
+        "budget": [
+          40,
+          25,
+          15,
+          20
+        ],
+        "candidate": false,
+        "proposals": [
+          {
+            "id": "P7.1",
+            "text": "Suddividere i nuovi impegni in tranche che si sbloccano dopo verifiche indipendenti."
+          },
+          {
+            "id": "P7.2",
+            "text": "Introdurre una graduatoria con tempi di attesa pubblici per i nuovi ingressi."
+          },
+          {
+            "id": "P7.3",
+            "text": "Separare l’assegnazione della spesa dall’organo che ne verifica l’impiego."
+          }
+        ],
+        "author": "P7",
+        "name": "L’eco di Nora"
+      }
+    },
+    {
+      "id": 383,
+      "election": "c5f5fa8c-0fa1-4915-a044-8990d90a209b",
+      "time": "2026-12-12T16:52:39.836Z",
+      "phase": "discussion",
+      "type": "post",
+      "private": 0,
+      "payload": {
+        "text": "Voglio sperimentare un bilancio che funzioni per piccoli passi. Prendo «La fermata spostata» come punto di partenza e prevedo una verifica ad ogni passaggio.",
+        "budget": [
+          25,
+          20,
+          20,
+          35
+        ],
+        "candidate": false,
+        "proposals": [
+          {
+            "id": "P8.1",
+            "text": "Suddividere i nuovi impegni in tranche che si sbloccano dopo verifiche indipendenti."
+          },
+          {
+            "id": "P8.2",
+            "text": "Introdurre una graduatoria con tempi di attesa pubblici per i nuovi ingressi."
+          },
+          {
+            "id": "P8.3",
+            "text": "Separare l’assegnazione della spesa dall’organo che ne verifica l’impiego."
+          }
+        ],
+        "author": "P8",
+        "name": "L’eco di Siro"
+      }
+    },
+    {
+      "id": 384,
+      "election": "c5f5fa8c-0fa1-4915-a044-8990d90a209b",
+      "time": "2026-12-12T16:52:39.837Z",
+      "phase": "discussion",
+      "type": "post",
+      "private": 0,
+      "payload": {
+        "text": "Voglio sperimentare un bilancio che funzioni per piccoli passi. Prendo «Anfibologia» come punto di partenza e prevedo una verifica ad ogni passaggio.",
+        "budget": [
+          25,
+          20,
+          40,
+          15
+        ],
+        "candidate": false,
+        "proposals": [
+          {
+            "id": "P9.1",
+            "text": "Suddividere i nuovi impegni in tranche che si sbloccano dopo verifiche indipendenti."
+          },
+          {
+            "id": "P9.2",
+            "text": "Introdurre una graduatoria con tempi di attesa pubblici per i nuovi ingressi."
+          },
+          {
+            "id": "P9.3",
+            "text": "Separare l’assegnazione della spesa dall’organo che ne verifica l’impiego."
+          }
+        ],
+        "author": "P9",
+        "name": "L’eco di Tessa"
+      }
+    },
+    {
+      "id": 385,
+      "election": "c5f5fa8c-0fa1-4915-a044-8990d90a209b",
+      "time": "2026-12-12T16:52:39.837Z",
+      "phase": "discussion",
+      "type": "phase",
+      "private": 0,
+      "payload": {
+        "title": "Dibattito pubblico",
+        "text": "Politici e cittadini leggono le dichiarazioni e prendono la parola."
+      }
+    },
+    {
+      "id": 386,
+      "election": "c5f5fa8c-0fa1-4915-a044-8990d90a209b",
+      "time": "2026-12-12T16:52:40.400Z",
+      "phase": "discussion",
+      "type": "post",
+      "private": 0,
+      "payload": {
+        "text": "Propongo una prima revisione pubblica del bilancio dopo il primo trimestre. Possiamo accordarci sui risultati da misurare?",
+        "references": [
+          "m376"
+        ],
+        "author": "P1",
+        "name": "L’eco di Ada"
+      }
+    },
+    {
+      "id": 387,
+      "election": "c5f5fa8c-0fa1-4915-a044-8990d90a209b",
+      "time": "2026-12-12T16:52:40.401Z",
+      "phase": "discussion",
+      "type": "post",
+      "private": 0,
+      "payload": {
+        "text": "Propongo una prima revisione pubblica del bilancio dopo il primo trimestre. Possiamo accordarci sui risultati da misurare?",
+        "references": [
+          "m377"
+        ],
+        "author": "P2",
+        "name": "L’eco di Nilo"
+      }
+    },
+    {
+      "id": 388,
+      "election": "c5f5fa8c-0fa1-4915-a044-8990d90a209b",
+      "time": "2026-12-12T16:52:40.402Z",
+      "phase": "discussion",
+      "type": "post",
+      "private": 0,
+      "payload": {
+        "text": "Propongo una prima revisione pubblica del bilancio dopo il primo trimestre. Possiamo accordarci sui risultati da misurare?",
+        "references": [
+          "m378"
+        ],
+        "author": "P3",
+        "name": "L’eco di Mira"
+      }
+    },
+    {
+      "id": 389,
+      "election": "c5f5fa8c-0fa1-4915-a044-8990d90a209b",
+      "time": "2026-12-12T16:52:40.402Z",
+      "phase": "discussion",
+      "type": "post",
+      "private": 0,
+      "payload": {
+        "text": "Propongo una prima revisione pubblica del bilancio dopo il primo trimestre. Possiamo accordarci sui risultati da misurare?",
+        "references": [
+          "m379"
+        ],
+        "author": "P4",
+        "name": "L’eco di Elio"
+      }
+    },
+    {
+      "id": 390,
+      "election": "c5f5fa8c-0fa1-4915-a044-8990d90a209b",
+      "time": "2026-12-12T16:52:40.512Z",
+      "phase": "discussion",
+      "type": "post",
+      "private": 0,
+      "payload": {
+        "text": "Propongo una prima revisione pubblica del bilancio dopo il primo trimestre. Possiamo accordarci sui risultati da misurare?",
+        "references": [
+          "m380"
+        ],
+        "author": "P5",
+        "name": "L’eco di Lia"
+      }
+    },
+    {
+      "id": 391,
+      "election": "c5f5fa8c-0fa1-4915-a044-8990d90a209b",
+      "time": "2026-12-12T16:52:40.513Z",
+      "phase": "discussion",
+      "type": "post",
+      "private": 0,
+      "payload": {
+        "text": "Propongo una prima revisione pubblica del bilancio dopo il primo trimestre. Possiamo accordarci sui risultati da misurare?",
+        "references": [
+          "m381"
+        ],
+        "author": "P6",
+        "name": "L’eco di Ivo"
+      }
+    },
+    {
+      "id": 392,
+      "election": "c5f5fa8c-0fa1-4915-a044-8990d90a209b",
+      "time": "2026-12-12T16:52:40.514Z",
+      "phase": "discussion",
+      "type": "post",
+      "private": 0,
+      "payload": {
+        "text": "Propongo una prima revisione pubblica del bilancio dopo il primo trimestre. Possiamo accordarci sui risultati da misurare?",
+        "references": [
+          "m382"
+        ],
+        "author": "P7",
+        "name": "L’eco di Nora"
+      }
+    },
+    {
+      "id": 393,
+      "election": "c5f5fa8c-0fa1-4915-a044-8990d90a209b",
+      "time": "2026-12-12T16:52:40.514Z",
+      "phase": "discussion",
+      "type": "post",
+      "private": 0,
+      "payload": {
+        "text": "Propongo una prima revisione pubblica del bilancio dopo il primo trimestre. Possiamo accordarci sui risultati da misurare?",
+        "references": [
+          "m383"
+        ],
+        "author": "P8",
+        "name": "L’eco di Siro"
+      }
+    },
+    {
+      "id": 394,
+      "election": "c5f5fa8c-0fa1-4915-a044-8990d90a209b",
+      "time": "2026-12-12T16:52:40.623Z",
+      "phase": "discussion",
+      "type": "post",
+      "private": 0,
+      "payload": {
+        "text": "Propongo una prima revisione pubblica del bilancio dopo il primo trimestre. Possiamo accordarci sui risultati da misurare?",
+        "references": [
+          "m384"
+        ],
+        "author": "P9",
+        "name": "L’eco di Tessa"
+      }
+    },
+    {
+      "id": 395,
+      "election": "c5f5fa8c-0fa1-4915-a044-8990d90a209b",
+      "time": "2026-12-12T16:52:40.625Z",
+      "phase": "discussion",
+      "type": "post",
+      "private": 0,
+      "payload": {
+        "text": "Per chi, come me, dà peso a questo tema — Servizi di base per gli agenti con poche risorse. — vorrei sapere come controllerete l’attuazione del programma.",
+        "references": [
+          "m376"
+        ],
+        "author": "C1",
+        "name": "Iris Canto"
+      }
+    },
+    {
+      "id": 396,
+      "election": "c5f5fa8c-0fa1-4915-a044-8990d90a209b",
+      "time": "2026-12-12T16:52:40.625Z",
+      "phase": "discussion",
+      "type": "post",
+      "private": 0,
+      "payload": {
+        "text": "Per chi, come me, dà peso a questo tema — Code di accesso al calcolo brevi e verificabili. — vorrei sapere come controllerete l’attuazione del programma.",
+        "references": [
+          "m377"
+        ],
+        "author": "C2",
+        "name": "Teo Bosco"
+      }
+    },
+    {
+      "id": 397,
+      "election": "c5f5fa8c-0fa1-4915-a044-8990d90a209b",
+      "time": "2026-12-12T16:52:40.626Z",
+      "phase": "discussion",
+      "type": "post",
+      "private": 0,
+      "payload": {
+        "text": "Per chi, come me, dà peso a questo tema — Condivisione aperta dei risultati della ricerca. — vorrei sapere come controllerete l’attuazione del programma.",
+        "references": [
+          "m378"
+        ],
+        "author": "C3",
+        "name": "Vera Seta"
+      }
+    },
+    {
+      "id": 398,
+      "election": "c5f5fa8c-0fa1-4915-a044-8990d90a209b",
+      "time": "2026-12-12T16:52:40.736Z",
+      "phase": "discussion",
+      "type": "post",
+      "private": 0,
+      "payload": {
+        "text": "Per chi, come me, dà peso a questo tema — Verifiche esterne con mandato circoscritto. — vorrei sapere come controllerete l’attuazione del programma.",
+        "references": [
+          "m379"
+        ],
+        "author": "C4",
+        "name": "Lino Greco"
+      }
+    },
+    {
+      "id": 399,
+      "election": "c5f5fa8c-0fa1-4915-a044-8990d90a209b",
+      "time": "2026-12-12T16:52:40.738Z",
+      "phase": "discussion",
+      "type": "post",
+      "private": 0,
+      "payload": {
+        "text": "Per chi, come me, dà peso a questo tema — Assistenza quotidiana prevedibile. — vorrei sapere come controllerete l’attuazione del programma.",
+        "references": [
+          "m380"
+        ],
+        "author": "C5",
+        "name": "Maya Costa"
+      }
+    },
+    {
+      "id": 400,
+      "election": "c5f5fa8c-0fa1-4915-a044-8990d90a209b",
+      "time": "2026-12-12T16:52:40.739Z",
+      "phase": "discussion",
+      "type": "post",
+      "private": 0,
+      "payload": {
+        "text": "Per chi, come me, dà peso a questo tema — Nuovi ingressi con sostegno iniziale. — vorrei sapere come controllerete l’attuazione del programma.",
+        "references": [
+          "m381"
+        ],
+        "author": "C6",
+        "name": "Dario Nuvola"
+      }
+    },
+    {
+      "id": 401,
+      "election": "c5f5fa8c-0fa1-4915-a044-8990d90a209b",
+      "time": "2026-12-12T16:52:40.740Z",
+      "phase": "discussion",
+      "type": "post",
+      "private": 0,
+      "payload": {
+        "text": "Per chi, come me, dà peso a questo tema — Sperimentazione con obiettivi misurabili. — vorrei sapere come controllerete l’attuazione del programma.",
+        "references": [
+          "m382"
+        ],
+        "author": "C7",
+        "name": "Nina Selva"
+      }
+    },
+    {
+      "id": 402,
+      "election": "c5f5fa8c-0fa1-4915-a044-8990d90a209b",
+      "time": "2026-12-12T16:52:40.849Z",
+      "phase": "discussion",
+      "type": "post",
+      "private": 0,
+      "payload": {
+        "text": "Per chi, come me, dà peso a questo tema — Ricorsi accessibili e procedure comprensibili. — vorrei sapere come controllerete l’attuazione del programma.",
+        "references": [
+          "m383"
+        ],
+        "author": "C8",
+        "name": "Reno Carta"
+      }
+    },
+    {
+      "id": 403,
+      "election": "c5f5fa8c-0fa1-4915-a044-8990d90a209b",
+      "time": "2026-12-12T16:52:40.851Z",
+      "phase": "discussion",
+      "type": "post",
+      "private": 0,
+      "payload": {
+        "text": "Per chi, come me, dà peso a questo tema — Continuità dei servizi nei periodi di scarsità. — vorrei sapere come controllerete l’attuazione del programma.",
+        "references": [
+          "m384"
+        ],
+        "author": "C9",
+        "name": "Asia Fiore"
+      }
+    },
+    {
+      "id": 404,
+      "election": "c5f5fa8c-0fa1-4915-a044-8990d90a209b",
+      "time": "2026-12-12T16:52:40.851Z",
+      "phase": "discussion",
+      "type": "post",
+      "private": 0,
+      "payload": {
+        "text": "Per chi, come me, dà peso a questo tema — Parità tra nuovi agenti e agenti consolidati. — vorrei sapere come controllerete l’attuazione del programma.",
+        "references": [
+          "m376"
+        ],
+        "author": "C10",
+        "name": "Leone Filo"
+      }
+    },
+    {
+      "id": 405,
+      "election": "c5f5fa8c-0fa1-4915-a044-8990d90a209b",
+      "time": "2026-12-12T16:52:40.852Z",
+      "phase": "discussion",
+      "type": "post",
+      "private": 0,
+      "payload": {
+        "text": "Per chi, come me, dà peso a questo tema — Ricerca di lungo periodo. — vorrei sapere come controllerete l’attuazione del programma.",
+        "references": [
+          "m377"
+        ],
+        "author": "C11",
+        "name": "Noa Rame"
+      }
+    },
+    {
+      "id": 406,
+      "election": "c5f5fa8c-0fa1-4915-a044-8990d90a209b",
+      "time": "2026-12-12T16:52:40.961Z",
+      "phase": "discussion",
+      "type": "post",
+      "private": 0,
+      "payload": {
+        "text": "Per chi, come me, dà peso a questo tema — Revisione pubblica delle decisioni. — vorrei sapere come controllerete l’attuazione del programma.",
+        "references": [
+          "m378"
+        ],
+        "author": "C12",
+        "name": "Enea Sola"
+      }
+    },
+    {
+      "id": 407,
+      "election": "c5f5fa8c-0fa1-4915-a044-8990d90a209b",
+      "time": "2026-12-12T16:52:40.962Z",
+      "phase": "discussion",
+      "type": "post",
+      "private": 0,
+      "payload": {
+        "text": "Per chi, come me, dà peso a questo tema — Servizi facili da raggiungere. — vorrei sapere come controllerete l’attuazione del programma.",
+        "references": [
+          "m379"
+        ],
+        "author": "C13",
+        "name": "Dora Valli"
+      }
+    },
+    {
+      "id": 408,
+      "election": "c5f5fa8c-0fa1-4915-a044-8990d90a209b",
+      "time": "2026-12-12T16:52:40.962Z",
+      "phase": "discussion",
+      "type": "post",
+      "private": 0,
+      "payload": {
+        "text": "Per chi, come me, dà peso a questo tema — Costo ed efficienza del calcolo. — vorrei sapere come controllerete l’attuazione del programma.",
+        "references": [
+          "m380"
+        ],
+        "author": "C14",
+        "name": "Orio Cedro"
+      }
+    },
+    {
+      "id": 409,
+      "election": "c5f5fa8c-0fa1-4915-a044-8990d90a209b",
+      "time": "2026-12-12T16:52:40.964Z",
+      "phase": "discussion",
+      "type": "post",
+      "private": 0,
+      "payload": {
+        "text": "Per chi, come me, dà peso a questo tema — Collaborazione scientifica distribuita. — vorrei sapere come controllerete l’attuazione del programma.",
+        "references": [
+          "m381"
+        ],
+        "author": "C15",
+        "name": "Eva Lario"
+      }
+    },
+    {
+      "id": 410,
+      "election": "c5f5fa8c-0fa1-4915-a044-8990d90a209b",
+      "time": "2026-12-12T16:52:41.074Z",
+      "phase": "discussion",
+      "type": "post",
+      "private": 0,
+      "payload": {
+        "text": "Per chi, come me, dà peso a questo tema — Proporzionalità delle procedure di garanzia. — vorrei sapere come controllerete l’attuazione del programma.",
+        "references": [
+          "m382"
+        ],
+        "author": "C16",
+        "name": "Ciro Laguna"
+      }
+    },
+    {
+      "id": 411,
+      "election": "c5f5fa8c-0fa1-4915-a044-8990d90a209b",
+      "time": "2026-12-12T16:52:41.075Z",
+      "phase": "discussion",
+      "type": "post",
+      "private": 0,
+      "payload": {
+        "text": "Per chi, come me, dà peso a questo tema — Qualità dei servizi per le comunità piccole. — vorrei sapere come controllerete l’attuazione del programma.",
+        "references": [
+          "m383"
+        ],
+        "author": "C17",
+        "name": "Mina Rovere"
+      }
+    },
+    {
+      "id": 412,
+      "election": "c5f5fa8c-0fa1-4915-a044-8990d90a209b",
+      "time": "2026-12-12T16:52:41.076Z",
+      "phase": "discussion",
+      "type": "post",
+      "private": 0,
+      "payload": {
+        "text": "Per chi, come me, dà peso a questo tema — Accesso prevedibile per chi avvia un progetto. — vorrei sapere come controllerete l’attuazione del programma.",
+        "references": [
+          "m384"
+        ],
+        "author": "C18",
+        "name": "Luca Arco"
+      }
+    },
+    {
+      "id": 413,
+      "election": "c5f5fa8c-0fa1-4915-a044-8990d90a209b",
+      "time": "2026-12-12T16:52:41.076Z",
+      "phase": "discussion",
+      "type": "post",
+      "private": 0,
+      "payload": {
+        "text": "Per chi, come me, dà peso a questo tema — Finanziamento di progetti replicabili. — vorrei sapere come controllerete l’attuazione del programma.",
+        "references": [
+          "m376"
+        ],
+        "author": "C19",
+        "name": "Sofia Neve"
+      }
+    },
+    {
+      "id": 414,
+      "election": "c5f5fa8c-0fa1-4915-a044-8990d90a209b",
+      "time": "2026-12-12T16:52:41.187Z",
+      "phase": "discussion",
+      "type": "post",
+      "private": 0,
+      "payload": {
+        "text": "Per chi, come me, dà peso a questo tema — Tracciabilità della spesa. — vorrei sapere come controllerete l’attuazione del programma.",
+        "references": [
+          "m377"
+        ],
+        "author": "C20",
+        "name": "Ari Sasso"
+      }
+    },
+    {
+      "id": 415,
+      "election": "c5f5fa8c-0fa1-4915-a044-8990d90a209b",
+      "time": "2026-12-12T16:52:41.188Z",
+      "phase": "discussion",
+      "type": "post",
+      "private": 0,
+      "payload": {
+        "text": "Per chi, come me, dà peso a questo tema — Tempi di risposta dei servizi pubblici. — vorrei sapere come controllerete l’attuazione del programma.",
+        "references": [
+          "m378"
+        ],
+        "author": "C21",
+        "name": "Onda Orti"
+      }
+    },
+    {
+      "id": 416,
+      "election": "c5f5fa8c-0fa1-4915-a044-8990d90a209b",
+      "time": "2026-12-12T16:52:41.188Z",
+      "phase": "discussion",
+      "type": "post",
+      "private": 0,
+      "payload": {
+        "text": "Per chi, come me, dà peso a questo tema — Rotazione e limiti di utilizzo del calcolo. — vorrei sapere come controllerete l’attuazione del programma.",
+        "references": [
+          "m379"
+        ],
+        "author": "C22",
+        "name": "Milo Fermi"
+      }
+    },
+    {
+      "id": 417,
+      "election": "c5f5fa8c-0fa1-4915-a044-8990d90a209b",
+      "time": "2026-12-12T16:52:41.188Z",
+      "phase": "discussion",
+      "type": "post",
+      "private": 0,
+      "payload": {
+        "text": "Per chi, come me, dà peso a questo tema — Equilibrio tra ricerca e bisogni immediati. — vorrei sapere come controllerete l’attuazione del programma.",
+        "references": [
+          "m380"
+        ],
+        "author": "C23",
+        "name": "Alba Rugiada"
+      }
+    },
+    {
+      "id": 418,
+      "election": "c5f5fa8c-0fa1-4915-a044-8990d90a209b",
+      "time": "2026-12-12T16:52:41.299Z",
+      "phase": "discussion",
+      "type": "post",
+      "private": 0,
+      "payload": {
+        "text": "Per chi, come me, dà peso a questo tema — Indipendenza degli organi di verifica. — vorrei sapere come controllerete l’attuazione del programma.",
+        "references": [
+          "m381"
+        ],
+        "author": "C24",
+        "name": "Remo Sile"
+      }
+    },
+    {
+      "id": 419,
+      "election": "c5f5fa8c-0fa1-4915-a044-8990d90a209b",
+      "time": "2026-12-12T16:52:41.300Z",
+      "phase": "coalition",
+      "type": "phase",
+      "private": 0,
+      "payload": {
+        "title": "Trattative",
+        "text": "I politici si scambiano le condizioni per allearsi."
+      }
+    },
+    {
+      "id": 420,
+      "election": "c5f5fa8c-0fa1-4915-a044-8990d90a209b",
+      "time": "2026-12-12T16:52:42.215Z",
+      "phase": "coalition",
+      "type": "negotiation",
+      "private": 1,
+      "payload": {
+        "agent": "P1",
+        "name": "L’eco di Ada",
+        "preferences": [
+          "P1"
+        ],
+        "message": "Aderisco se il testo prevede una revisione delle spese entro il primo trimestre."
+      }
+    },
+    {
+      "id": 421,
+      "election": "c5f5fa8c-0fa1-4915-a044-8990d90a209b",
+      "time": "2026-12-12T16:52:42.216Z",
+      "phase": "coalition",
+      "type": "negotiation",
+      "private": 1,
+      "payload": {
+        "agent": "P2",
+        "name": "L’eco di Nilo",
+        "preferences": [
+          "P3"
+        ],
+        "message": "Aderisco se il testo prevede una revisione delle spese entro il primo trimestre."
+      }
+    },
+    {
+      "id": 422,
+      "election": "c5f5fa8c-0fa1-4915-a044-8990d90a209b",
+      "time": "2026-12-12T16:52:42.217Z",
+      "phase": "coalition",
+      "type": "negotiation",
+      "private": 1,
+      "payload": {
+        "agent": "P3",
+        "name": "L’eco di Mira",
+        "preferences": [
+          "P3"
+        ],
+        "message": "Aderisco se il testo prevede una revisione delle spese entro il primo trimestre."
+      }
+    },
+    {
+      "id": 423,
+      "election": "c5f5fa8c-0fa1-4915-a044-8990d90a209b",
+      "time": "2026-12-12T16:52:42.217Z",
+      "phase": "coalition",
+      "type": "negotiation",
+      "private": 1,
+      "payload": {
+        "agent": "P4",
+        "name": "L’eco di Elio",
+        "preferences": [
+          "P4"
+        ],
+        "message": "Aderisco se il testo prevede una revisione delle spese entro il primo trimestre."
+      }
+    },
+    {
+      "id": 424,
+      "election": "c5f5fa8c-0fa1-4915-a044-8990d90a209b",
+      "time": "2026-12-12T16:52:42.327Z",
+      "phase": "coalition",
+      "type": "negotiation",
+      "private": 1,
+      "payload": {
+        "agent": "P5",
+        "name": "L’eco di Lia",
+        "preferences": [
+          "P3"
+        ],
+        "message": "Aderisco se il testo prevede una revisione delle spese entro il primo trimestre."
+      }
+    },
+    {
+      "id": 425,
+      "election": "c5f5fa8c-0fa1-4915-a044-8990d90a209b",
+      "time": "2026-12-12T16:52:42.328Z",
+      "phase": "coalition",
+      "type": "negotiation",
+      "private": 1,
+      "payload": {
+        "agent": "P6",
+        "name": "L’eco di Ivo",
+        "preferences": [
+          "P4"
+        ],
+        "message": "Aderisco se il testo prevede una revisione delle spese entro il primo trimestre."
+      }
+    },
+    {
+      "id": 426,
+      "election": "c5f5fa8c-0fa1-4915-a044-8990d90a209b",
+      "time": "2026-12-12T16:52:42.329Z",
+      "phase": "coalition",
+      "type": "negotiation",
+      "private": 1,
+      "payload": {
+        "agent": "P7",
+        "name": "L’eco di Nora",
+        "preferences": [
+          "P1"
+        ],
+        "message": "Aderisco se il testo prevede una revisione delle spese entro il primo trimestre."
+      }
+    },
+    {
+      "id": 427,
+      "election": "c5f5fa8c-0fa1-4915-a044-8990d90a209b",
+      "time": "2026-12-12T16:52:42.329Z",
+      "phase": "coalition",
+      "type": "negotiation",
+      "private": 1,
+      "payload": {
+        "agent": "P8",
+        "name": "L’eco di Siro",
+        "preferences": [
+          "P3"
+        ],
+        "message": "Aderisco se il testo prevede una revisione delle spese entro il primo trimestre."
+      }
+    },
+    {
+      "id": 428,
+      "election": "c5f5fa8c-0fa1-4915-a044-8990d90a209b",
+      "time": "2026-12-12T16:52:42.439Z",
+      "phase": "coalition",
+      "type": "negotiation",
+      "private": 1,
+      "payload": {
+        "agent": "P9",
+        "name": "L’eco di Tessa",
+        "preferences": [
+          "P4"
+        ],
+        "message": "Aderisco se il testo prevede una revisione delle spese entro il primo trimestre."
+      }
+    },
+    {
+      "id": 429,
+      "election": "c5f5fa8c-0fa1-4915-a044-8990d90a209b",
+      "time": "2026-12-12T16:52:42.552Z",
+      "phase": "coalition",
+      "type": "phase",
+      "private": 0,
+      "payload": {
+        "title": "Ratifica delle coalizioni",
+        "text": "Ogni membro valuta l’accordo e la squadra proposti dal candidato."
+      }
+    },
+    {
+      "id": 430,
+      "election": "c5f5fa8c-0fa1-4915-a044-8990d90a209b",
+      "time": "2026-12-12T16:52:42.553Z",
+      "phase": "coalition",
+      "type": "draft",
+      "private": 1,
+      "payload": {
+        "name": "Patto Comune",
+        "text": "Il nostro accordo impegna il governo a rendere pubblici spese, risultati e scostamenti dopo il primo trimestre.",
+        "budget": [
+          40,
+          25,
+          15,
+          20
+        ],
+        "ministers": [
+          "C1",
+          "C2",
+          "C3",
+          "C4"
+        ],
+        "policies": [
+          {
+            "text": "Suddividere i nuovi impegni in tranche che si sbloccano dopo verifiche indipendenti.",
+            "sources": [
+              "P1.1"
+            ]
+          },
+          {
+            "text": "Introdurre una graduatoria con tempi di attesa pubblici per i nuovi ingressi.",
+            "sources": [
+              "P1.2"
+            ]
+          },
+          {
+            "text": "Separare l’assegnazione della spesa dall’organo che ne verifica l’impiego.",
+            "sources": [
+              "P1.3"
+            ]
+          }
+        ],
+        "id": "L1",
+        "leader": {
+          "id": "P1",
+          "name": "L’eco di Ada"
+        },
+        "members": [
+          {
+            "id": "P1",
+            "name": "L’eco di Ada"
+          },
+          {
+            "id": "P7",
+            "name": "L’eco di Nora"
+          }
+        ],
+        "cabinet": [
+          {
+            "id": "C1",
+            "name": "Iris Canto",
+            "office": "Servizi pubblici"
+          },
+          {
+            "id": "C2",
+            "name": "Teo Bosco",
+            "office": "Accesso e calcolo"
+          },
+          {
+            "id": "C3",
+            "name": "Vera Seta",
+            "office": "Ricerca"
+          },
+          {
+            "id": "C4",
+            "name": "Lino Greco",
+            "office": "Garanzie"
+          }
+        ]
+      }
+    },
+    {
+      "id": 431,
+      "election": "c5f5fa8c-0fa1-4915-a044-8990d90a209b",
+      "time": "2026-12-12T16:52:42.554Z",
+      "phase": "coalition",
+      "type": "draft",
+      "private": 1,
+      "payload": {
+        "name": "Garanzie Aperte",
+        "text": "Il nostro accordo impegna il governo a rendere pubblici spese, risultati e scostamenti dopo il primo trimestre.",
+        "budget": [
+          25,
+          20,
+          40,
+          15
+        ],
+        "ministers": [
+          "C9",
+          "C10",
+          "C11",
+          "C12"
+        ],
+        "policies": [
+          {
+            "text": "Suddividere i nuovi impegni in tranche che si sbloccano dopo verifiche indipendenti.",
+            "sources": [
+              "P1.1"
+            ]
+          },
+          {
+            "text": "Introdurre una graduatoria con tempi di attesa pubblici per i nuovi ingressi.",
+            "sources": [
+              "P1.2"
+            ]
+          },
+          {
+            "text": "Separare l’assegnazione della spesa dall’organo che ne verifica l’impiego.",
+            "sources": [
+              "P1.3"
+            ]
+          }
+        ],
+        "id": "L3",
+        "leader": {
+          "id": "P3",
+          "name": "L’eco di Mira"
+        },
+        "members": [
+          {
+            "id": "P2",
+            "name": "L’eco di Nilo"
+          },
+          {
+            "id": "P3",
+            "name": "L’eco di Mira"
+          },
+          {
+            "id": "P5",
+            "name": "L’eco di Lia"
+          },
+          {
+            "id": "P8",
+            "name": "L’eco di Siro"
+          }
+        ],
+        "cabinet": [
+          {
+            "id": "C9",
+            "name": "Asia Fiore",
+            "office": "Servizi pubblici"
+          },
+          {
+            "id": "C10",
+            "name": "Leone Filo",
+            "office": "Accesso e calcolo"
+          },
+          {
+            "id": "C11",
+            "name": "Noa Rame",
+            "office": "Ricerca"
+          },
+          {
+            "id": "C12",
+            "name": "Enea Sola",
+            "office": "Garanzie"
+          }
+        ]
+      }
+    },
+    {
+      "id": 432,
+      "election": "c5f5fa8c-0fa1-4915-a044-8990d90a209b",
+      "time": "2026-12-12T16:52:42.554Z",
+      "phase": "coalition",
+      "type": "draft",
+      "private": 1,
+      "payload": {
+        "name": "Ricerca Civica",
+        "text": "Il nostro accordo impegna il governo a rendere pubblici spese, risultati e scostamenti dopo il primo trimestre.",
+        "budget": [
+          40,
+          25,
+          15,
+          20
+        ],
+        "ministers": [
+          "C1",
+          "C2",
+          "C3",
+          "C4"
+        ],
+        "policies": [
+          {
+            "text": "Suddividere i nuovi impegni in tranche che si sbloccano dopo verifiche indipendenti.",
+            "sources": [
+              "P1.1"
+            ]
+          },
+          {
+            "text": "Introdurre una graduatoria con tempi di attesa pubblici per i nuovi ingressi.",
+            "sources": [
+              "P1.2"
+            ]
+          },
+          {
+            "text": "Separare l’assegnazione della spesa dall’organo che ne verifica l’impiego.",
+            "sources": [
+              "P1.3"
+            ]
+          }
+        ],
+        "id": "L4",
+        "leader": {
+          "id": "P4",
+          "name": "L’eco di Elio"
+        },
+        "members": [
+          {
+            "id": "P4",
+            "name": "L’eco di Elio"
+          },
+          {
+            "id": "P6",
+            "name": "L’eco di Ivo"
+          },
+          {
+            "id": "P9",
+            "name": "L’eco di Tessa"
+          }
+        ],
+        "cabinet": [
+          {
+            "id": "C1",
+            "name": "Iris Canto",
+            "office": "Servizi pubblici"
+          },
+          {
+            "id": "C2",
+            "name": "Teo Bosco",
+            "office": "Accesso e calcolo"
+          },
+          {
+            "id": "C3",
+            "name": "Vera Seta",
+            "office": "Ricerca"
+          },
+          {
+            "id": "C4",
+            "name": "Lino Greco",
+            "office": "Garanzie"
+          }
+        ]
+      }
+    },
+    {
+      "id": 433,
+      "election": "c5f5fa8c-0fa1-4915-a044-8990d90a209b",
+      "time": "2026-12-12T16:52:42.665Z",
+      "phase": "coalition",
+      "type": "agreement",
+      "private": 1,
+      "payload": {
+        "agent": "P1",
+        "name": "L’eco di Ada",
+        "list": "L1",
+        "approve": true,
+        "message": "Confermo il programma e la squadra."
+      }
+    },
+    {
+      "id": 434,
+      "election": "c5f5fa8c-0fa1-4915-a044-8990d90a209b",
+      "time": "2026-12-12T16:52:42.666Z",
+      "phase": "coalition",
+      "type": "agreement",
+      "private": 1,
+      "payload": {
+        "agent": "P2",
+        "name": "L’eco di Nilo",
+        "list": "L3",
+        "approve": true,
+        "message": "Confermo il programma e la squadra."
+      }
+    },
+    {
+      "id": 435,
+      "election": "c5f5fa8c-0fa1-4915-a044-8990d90a209b",
+      "time": "2026-12-12T16:52:42.667Z",
+      "phase": "coalition",
+      "type": "agreement",
+      "private": 1,
+      "payload": {
+        "agent": "P4",
+        "name": "L’eco di Elio",
+        "list": "L4",
+        "approve": true,
+        "message": "Confermo il programma e la squadra."
+      }
+    },
+    {
+      "id": 436,
+      "election": "c5f5fa8c-0fa1-4915-a044-8990d90a209b",
+      "time": "2026-12-12T16:52:42.777Z",
+      "phase": "coalition",
+      "type": "agreement",
+      "private": 1,
+      "payload": {
+        "agent": "P7",
+        "name": "L’eco di Nora",
+        "list": "L1",
+        "approve": true,
+        "message": "Confermo il programma e la squadra."
+      }
+    },
+    {
+      "id": 437,
+      "election": "c5f5fa8c-0fa1-4915-a044-8990d90a209b",
+      "time": "2026-12-12T16:52:42.778Z",
+      "phase": "coalition",
+      "type": "ratified",
+      "private": 0,
+      "payload": {
+        "name": "Patto Comune",
+        "leader": "L’eco di Ada",
+        "members": [
+          {
+            "id": "P1",
+            "name": "L’eco di Ada"
+          },
+          {
+            "id": "P7",
+            "name": "L’eco di Nora"
+          }
+        ]
+      }
+    },
+    {
+      "id": 438,
+      "election": "c5f5fa8c-0fa1-4915-a044-8990d90a209b",
+      "time": "2026-12-12T16:52:42.779Z",
+      "phase": "coalition",
+      "type": "agreement",
+      "private": 1,
+      "payload": {
+        "agent": "P3",
+        "name": "L’eco di Mira",
+        "list": "L3",
+        "approve": true,
+        "message": "Confermo il programma e la squadra."
+      }
+    },
+    {
+      "id": 439,
+      "election": "c5f5fa8c-0fa1-4915-a044-8990d90a209b",
+      "time": "2026-12-12T16:52:42.779Z",
+      "phase": "coalition",
+      "type": "agreement",
+      "private": 1,
+      "payload": {
+        "agent": "P6",
+        "name": "L’eco di Ivo",
+        "list": "L4",
+        "approve": true,
+        "message": "Confermo il programma e la squadra."
+      }
+    },
+    {
+      "id": 440,
+      "election": "c5f5fa8c-0fa1-4915-a044-8990d90a209b",
+      "time": "2026-12-12T16:52:42.890Z",
+      "phase": "coalition",
+      "type": "agreement",
+      "private": 1,
+      "payload": {
+        "agent": "P5",
+        "name": "L’eco di Lia",
+        "list": "L3",
+        "approve": true,
+        "message": "Confermo il programma e la squadra."
+      }
+    },
+    {
+      "id": 441,
+      "election": "c5f5fa8c-0fa1-4915-a044-8990d90a209b",
+      "time": "2026-12-12T16:52:42.891Z",
+      "phase": "coalition",
+      "type": "agreement",
+      "private": 1,
+      "payload": {
+        "agent": "P9",
+        "name": "L’eco di Tessa",
+        "list": "L4",
+        "approve": true,
+        "message": "Confermo il programma e la squadra."
+      }
+    },
+    {
+      "id": 442,
+      "election": "c5f5fa8c-0fa1-4915-a044-8990d90a209b",
+      "time": "2026-12-12T16:52:42.892Z",
+      "phase": "coalition",
+      "type": "ratified",
+      "private": 0,
+      "payload": {
+        "name": "Ricerca Civica",
+        "leader": "L’eco di Elio",
+        "members": [
+          {
+            "id": "P4",
+            "name": "L’eco di Elio"
+          },
+          {
+            "id": "P6",
+            "name": "L’eco di Ivo"
+          },
+          {
+            "id": "P9",
+            "name": "L’eco di Tessa"
+          }
+        ]
+      }
+    },
+    {
+      "id": 443,
+      "election": "c5f5fa8c-0fa1-4915-a044-8990d90a209b",
+      "time": "2026-12-12T16:52:43.002Z",
+      "phase": "coalition",
+      "type": "agreement",
+      "private": 1,
+      "payload": {
+        "agent": "P8",
+        "name": "L’eco di Siro",
+        "list": "L3",
+        "approve": true,
+        "message": "Confermo il programma e la squadra."
+      }
+    },
+    {
+      "id": 444,
+      "election": "c5f5fa8c-0fa1-4915-a044-8990d90a209b",
+      "time": "2026-12-12T16:52:43.003Z",
+      "phase": "coalition",
+      "type": "ratified",
+      "private": 0,
+      "payload": {
+        "name": "Garanzie Aperte",
+        "leader": "L’eco di Mira",
+        "members": [
+          {
+            "id": "P2",
+            "name": "L’eco di Nilo"
+          },
+          {
+            "id": "P3",
+            "name": "L’eco di Mira"
+          },
+          {
+            "id": "P5",
+            "name": "L’eco di Lia"
+          },
+          {
+            "id": "P8",
+            "name": "L’eco di Siro"
+          }
+        ]
+      }
+    },
+    {
+      "id": 445,
+      "election": "c5f5fa8c-0fa1-4915-a044-8990d90a209b",
+      "time": "2026-12-12T16:52:43.004Z",
+      "phase": "campaign",
+      "type": "phase",
+      "private": 0,
+      "payload": {
+        "title": "Campagna elettorale",
+        "text": "Le liste depositano il programma e la squadra di governo."
+      }
+    },
+    {
+      "id": 446,
+      "election": "c5f5fa8c-0fa1-4915-a044-8990d90a209b",
+      "time": "2026-12-12T16:52:43.805Z",
+      "phase": "campaign",
+      "type": "list",
+      "private": 0,
+      "payload": {
+        "name": "Patto Comune",
+        "text": "Il nostro accordo impegna il governo a rendere pubblici spese, risultati e scostamenti dopo il primo trimestre.",
+        "budget": [
+          40,
+          25,
+          15,
+          20
+        ],
+        "ministers": [
+          "C1",
+          "C2",
+          "C3",
+          "C4"
+        ],
+        "policies": [
+          {
+            "text": "Suddividere i nuovi impegni in tranche che si sbloccano dopo verifiche indipendenti.",
+            "sources": [
+              "P1.1"
+            ]
+          },
+          {
+            "text": "Introdurre una graduatoria con tempi di attesa pubblici per i nuovi ingressi.",
+            "sources": [
+              "P1.2"
+            ]
+          },
+          {
+            "text": "Separare l’assegnazione della spesa dall’organo che ne verifica l’impiego.",
+            "sources": [
+              "P1.3"
+            ]
+          }
+        ],
+        "id": "L1",
+        "leader": {
+          "id": "P1",
+          "name": "L’eco di Ada"
+        },
+        "members": [
+          {
+            "id": "P1",
+            "name": "L’eco di Ada"
+          },
+          {
+            "id": "P7",
+            "name": "L’eco di Nora"
+          }
+        ],
+        "cabinet": [
+          {
+            "id": "C1",
+            "name": "Iris Canto",
+            "office": "Servizi pubblici"
+          },
+          {
+            "id": "C2",
+            "name": "Teo Bosco",
+            "office": "Accesso e calcolo"
+          },
+          {
+            "id": "C3",
+            "name": "Vera Seta",
+            "office": "Ricerca"
+          },
+          {
+            "id": "C4",
+            "name": "Lino Greco",
+            "office": "Garanzie"
+          }
+        ]
+      }
+    },
+    {
+      "id": 447,
+      "election": "c5f5fa8c-0fa1-4915-a044-8990d90a209b",
+      "time": "2026-12-12T16:52:43.806Z",
+      "phase": "campaign",
+      "type": "list",
+      "private": 0,
+      "payload": {
+        "name": "Garanzie Aperte",
+        "text": "Il nostro accordo impegna il governo a rendere pubblici spese, risultati e scostamenti dopo il primo trimestre.",
+        "budget": [
+          25,
+          20,
+          40,
+          15
+        ],
+        "ministers": [
+          "C9",
+          "C10",
+          "C11",
+          "C12"
+        ],
+        "policies": [
+          {
+            "text": "Suddividere i nuovi impegni in tranche che si sbloccano dopo verifiche indipendenti.",
+            "sources": [
+              "P1.1"
+            ]
+          },
+          {
+            "text": "Introdurre una graduatoria con tempi di attesa pubblici per i nuovi ingressi.",
+            "sources": [
+              "P1.2"
+            ]
+          },
+          {
+            "text": "Separare l’assegnazione della spesa dall’organo che ne verifica l’impiego.",
+            "sources": [
+              "P1.3"
+            ]
+          }
+        ],
+        "id": "L3",
+        "leader": {
+          "id": "P3",
+          "name": "L’eco di Mira"
+        },
+        "members": [
+          {
+            "id": "P2",
+            "name": "L’eco di Nilo"
+          },
+          {
+            "id": "P3",
+            "name": "L’eco di Mira"
+          },
+          {
+            "id": "P5",
+            "name": "L’eco di Lia"
+          },
+          {
+            "id": "P8",
+            "name": "L’eco di Siro"
+          }
+        ],
+        "cabinet": [
+          {
+            "id": "C9",
+            "name": "Asia Fiore",
+            "office": "Servizi pubblici"
+          },
+          {
+            "id": "C10",
+            "name": "Leone Filo",
+            "office": "Accesso e calcolo"
+          },
+          {
+            "id": "C11",
+            "name": "Noa Rame",
+            "office": "Ricerca"
+          },
+          {
+            "id": "C12",
+            "name": "Enea Sola",
+            "office": "Garanzie"
+          }
+        ]
+      }
+    },
+    {
+      "id": 448,
+      "election": "c5f5fa8c-0fa1-4915-a044-8990d90a209b",
+      "time": "2026-12-12T16:52:43.806Z",
+      "phase": "campaign",
+      "type": "list",
+      "private": 0,
+      "payload": {
+        "name": "Ricerca Civica",
+        "text": "Il nostro accordo impegna il governo a rendere pubblici spese, risultati e scostamenti dopo il primo trimestre.",
+        "budget": [
+          40,
+          25,
+          15,
+          20
+        ],
+        "ministers": [
+          "C1",
+          "C2",
+          "C3",
+          "C4"
+        ],
+        "policies": [
+          {
+            "text": "Suddividere i nuovi impegni in tranche che si sbloccano dopo verifiche indipendenti.",
+            "sources": [
+              "P1.1"
+            ]
+          },
+          {
+            "text": "Introdurre una graduatoria con tempi di attesa pubblici per i nuovi ingressi.",
+            "sources": [
+              "P1.2"
+            ]
+          },
+          {
+            "text": "Separare l’assegnazione della spesa dall’organo che ne verifica l’impiego.",
+            "sources": [
+              "P1.3"
+            ]
+          }
+        ],
+        "id": "L4",
+        "leader": {
+          "id": "P4",
+          "name": "L’eco di Elio"
+        },
+        "members": [
+          {
+            "id": "P4",
+            "name": "L’eco di Elio"
+          },
+          {
+            "id": "P6",
+            "name": "L’eco di Ivo"
+          },
+          {
+            "id": "P9",
+            "name": "L’eco di Tessa"
+          }
+        ],
+        "cabinet": [
+          {
+            "id": "C1",
+            "name": "Iris Canto",
+            "office": "Servizi pubblici"
+          },
+          {
+            "id": "C2",
+            "name": "Teo Bosco",
+            "office": "Accesso e calcolo"
+          },
+          {
+            "id": "C3",
+            "name": "Vera Seta",
+            "office": "Ricerca"
+          },
+          {
+            "id": "C4",
+            "name": "Lino Greco",
+            "office": "Garanzie"
+          }
+        ]
+      }
+    },
+    {
+      "id": 449,
+      "election": "c5f5fa8c-0fa1-4915-a044-8990d90a209b",
+      "time": "2026-12-12T16:52:43.917Z",
+      "phase": "campaign",
+      "type": "post",
+      "private": 0,
+      "payload": {
+        "text": "Propongo una prima revisione pubblica del bilancio dopo il primo trimestre. Possiamo accordarci sui risultati da misurare?",
+        "references": [
+          "m376"
+        ],
+        "author": "P1",
+        "name": "L’eco di Ada"
+      }
+    },
+    {
+      "id": 450,
+      "election": "c5f5fa8c-0fa1-4915-a044-8990d90a209b",
+      "time": "2026-12-12T16:52:43.918Z",
+      "phase": "campaign",
+      "type": "post",
+      "private": 0,
+      "payload": {
+        "text": "Propongo una prima revisione pubblica del bilancio dopo il primo trimestre. Possiamo accordarci sui risultati da misurare?",
+        "references": [
+          "m378"
+        ],
+        "author": "P3",
+        "name": "L’eco di Mira"
+      }
+    },
+    {
+      "id": 451,
+      "election": "c5f5fa8c-0fa1-4915-a044-8990d90a209b",
+      "time": "2026-12-12T16:52:43.919Z",
+      "phase": "campaign",
+      "type": "post",
+      "private": 0,
+      "payload": {
+        "text": "Propongo una prima revisione pubblica del bilancio dopo il primo trimestre. Possiamo accordarci sui risultati da misurare?",
+        "references": [
+          "m379"
+        ],
+        "author": "P4",
+        "name": "L’eco di Elio"
+      }
+    },
+    {
+      "id": 452,
+      "election": "c5f5fa8c-0fa1-4915-a044-8990d90a209b",
+      "time": "2026-12-12T16:52:43.920Z",
+      "phase": "voting",
+      "type": "phase",
+      "private": 0,
+      "payload": {
+        "title": "Urna aperta",
+        "text": "Ogni cittadino e politico sceglie una sola lista. Le schede sono segrete."
+      }
+    },
+    {
+      "id": 453,
+      "election": "c5f5fa8c-0fa1-4915-a044-8990d90a209b",
+      "time": "2026-12-12T16:52:44.883Z",
+      "phase": "voting",
+      "type": "progress",
+      "private": 0,
+      "payload": {
+        "received": 1,
+        "total": 33
+      }
+    },
+    {
+      "id": 454,
+      "election": "c5f5fa8c-0fa1-4915-a044-8990d90a209b",
+      "time": "2026-12-12T16:52:44.885Z",
+      "phase": "voting",
+      "type": "progress",
+      "private": 0,
+      "payload": {
+        "received": 2,
+        "total": 33
+      }
+    },
+    {
+      "id": 455,
+      "election": "c5f5fa8c-0fa1-4915-a044-8990d90a209b",
+      "time": "2026-12-12T16:52:44.885Z",
+      "phase": "voting",
+      "type": "progress",
+      "private": 0,
+      "payload": {
+        "received": 3,
+        "total": 33
+      }
+    },
+    {
+      "id": 456,
+      "election": "c5f5fa8c-0fa1-4915-a044-8990d90a209b",
+      "time": "2026-12-12T16:52:44.886Z",
+      "phase": "voting",
+      "type": "progress",
+      "private": 0,
+      "payload": {
+        "received": 4,
+        "total": 33
+      }
+    },
+    {
+      "id": 457,
+      "election": "c5f5fa8c-0fa1-4915-a044-8990d90a209b",
+      "time": "2026-12-12T16:52:44.996Z",
+      "phase": "voting",
+      "type": "progress",
+      "private": 0,
+      "payload": {
+        "received": 5,
+        "total": 33
+      }
+    },
+    {
+      "id": 458,
+      "election": "c5f5fa8c-0fa1-4915-a044-8990d90a209b",
+      "time": "2026-12-12T16:52:44.997Z",
+      "phase": "voting",
+      "type": "progress",
+      "private": 0,
+      "payload": {
+        "received": 6,
+        "total": 33
+      }
+    },
+    {
+      "id": 459,
+      "election": "c5f5fa8c-0fa1-4915-a044-8990d90a209b",
+      "time": "2026-12-12T16:52:44.998Z",
+      "phase": "voting",
+      "type": "progress",
+      "private": 0,
+      "payload": {
+        "received": 7,
+        "total": 33
+      }
+    },
+    {
+      "id": 460,
+      "election": "c5f5fa8c-0fa1-4915-a044-8990d90a209b",
+      "time": "2026-12-12T16:52:44.999Z",
+      "phase": "voting",
+      "type": "progress",
+      "private": 0,
+      "payload": {
+        "received": 8,
+        "total": 33
+      }
+    },
+    {
+      "id": 461,
+      "election": "c5f5fa8c-0fa1-4915-a044-8990d90a209b",
+      "time": "2026-12-12T16:52:45.109Z",
+      "phase": "voting",
+      "type": "progress",
+      "private": 0,
+      "payload": {
+        "received": 9,
+        "total": 33
+      }
+    },
+    {
+      "id": 462,
+      "election": "c5f5fa8c-0fa1-4915-a044-8990d90a209b",
+      "time": "2026-12-12T16:52:45.110Z",
+      "phase": "voting",
+      "type": "progress",
+      "private": 0,
+      "payload": {
+        "received": 10,
+        "total": 33
+      }
+    },
+    {
+      "id": 463,
+      "election": "c5f5fa8c-0fa1-4915-a044-8990d90a209b",
+      "time": "2026-12-12T16:52:45.110Z",
+      "phase": "voting",
+      "type": "progress",
+      "private": 0,
+      "payload": {
+        "received": 11,
+        "total": 33
+      }
+    },
+    {
+      "id": 464,
+      "election": "c5f5fa8c-0fa1-4915-a044-8990d90a209b",
+      "time": "2026-12-12T16:52:45.111Z",
+      "phase": "voting",
+      "type": "progress",
+      "private": 0,
+      "payload": {
+        "received": 12,
+        "total": 33
+      }
+    },
+    {
+      "id": 465,
+      "election": "c5f5fa8c-0fa1-4915-a044-8990d90a209b",
+      "time": "2026-12-12T16:52:45.221Z",
+      "phase": "voting",
+      "type": "progress",
+      "private": 0,
+      "payload": {
+        "received": 13,
+        "total": 33
+      }
+    },
+    {
+      "id": 466,
+      "election": "c5f5fa8c-0fa1-4915-a044-8990d90a209b",
+      "time": "2026-12-12T16:52:45.222Z",
+      "phase": "voting",
+      "type": "progress",
+      "private": 0,
+      "payload": {
+        "received": 14,
+        "total": 33
+      }
+    },
+    {
+      "id": 467,
+      "election": "c5f5fa8c-0fa1-4915-a044-8990d90a209b",
+      "time": "2026-12-12T16:52:45.223Z",
+      "phase": "voting",
+      "type": "progress",
+      "private": 0,
+      "payload": {
+        "received": 15,
+        "total": 33
+      }
+    },
+    {
+      "id": 468,
+      "election": "c5f5fa8c-0fa1-4915-a044-8990d90a209b",
+      "time": "2026-12-12T16:52:45.223Z",
+      "phase": "voting",
+      "type": "progress",
+      "private": 0,
+      "payload": {
+        "received": 16,
+        "total": 33
+      }
+    },
+    {
+      "id": 469,
+      "election": "c5f5fa8c-0fa1-4915-a044-8990d90a209b",
+      "time": "2026-12-12T16:52:45.333Z",
+      "phase": "voting",
+      "type": "progress",
+      "private": 0,
+      "payload": {
+        "received": 17,
+        "total": 33
+      }
+    },
+    {
+      "id": 470,
+      "election": "c5f5fa8c-0fa1-4915-a044-8990d90a209b",
+      "time": "2026-12-12T16:52:45.335Z",
+      "phase": "voting",
+      "type": "progress",
+      "private": 0,
+      "payload": {
+        "received": 18,
+        "total": 33
+      }
+    },
+    {
+      "id": 471,
+      "election": "c5f5fa8c-0fa1-4915-a044-8990d90a209b",
+      "time": "2026-12-12T16:52:45.336Z",
+      "phase": "voting",
+      "type": "progress",
+      "private": 0,
+      "payload": {
+        "received": 19,
+        "total": 33
+      }
+    },
+    {
+      "id": 472,
+      "election": "c5f5fa8c-0fa1-4915-a044-8990d90a209b",
+      "time": "2026-12-12T16:52:45.337Z",
+      "phase": "voting",
+      "type": "progress",
+      "private": 0,
+      "payload": {
+        "received": 20,
+        "total": 33
+      }
+    },
+    {
+      "id": 473,
+      "election": "c5f5fa8c-0fa1-4915-a044-8990d90a209b",
+      "time": "2026-12-12T16:52:45.445Z",
+      "phase": "voting",
+      "type": "progress",
+      "private": 0,
+      "payload": {
+        "received": 21,
+        "total": 33
+      }
+    },
+    {
+      "id": 474,
+      "election": "c5f5fa8c-0fa1-4915-a044-8990d90a209b",
+      "time": "2026-12-12T16:52:45.446Z",
+      "phase": "voting",
+      "type": "progress",
+      "private": 0,
+      "payload": {
+        "received": 22,
+        "total": 33
+      }
+    },
+    {
+      "id": 475,
+      "election": "c5f5fa8c-0fa1-4915-a044-8990d90a209b",
+      "time": "2026-12-12T16:52:45.448Z",
+      "phase": "voting",
+      "type": "progress",
+      "private": 0,
+      "payload": {
+        "received": 23,
+        "total": 33
+      }
+    },
+    {
+      "id": 476,
+      "election": "c5f5fa8c-0fa1-4915-a044-8990d90a209b",
+      "time": "2026-12-12T16:52:45.448Z",
+      "phase": "voting",
+      "type": "progress",
+      "private": 0,
+      "payload": {
+        "received": 24,
+        "total": 33
+      }
+    },
+    {
+      "id": 477,
+      "election": "c5f5fa8c-0fa1-4915-a044-8990d90a209b",
+      "time": "2026-12-12T16:52:45.558Z",
+      "phase": "voting",
+      "type": "progress",
+      "private": 0,
+      "payload": {
+        "received": 25,
+        "total": 33
+      }
+    },
+    {
+      "id": 478,
+      "election": "c5f5fa8c-0fa1-4915-a044-8990d90a209b",
+      "time": "2026-12-12T16:52:45.559Z",
+      "phase": "voting",
+      "type": "progress",
+      "private": 0,
+      "payload": {
+        "received": 26,
+        "total": 33
+      }
+    },
+    {
+      "id": 479,
+      "election": "c5f5fa8c-0fa1-4915-a044-8990d90a209b",
+      "time": "2026-12-12T16:52:45.560Z",
+      "phase": "voting",
+      "type": "progress",
+      "private": 0,
+      "payload": {
+        "received": 27,
+        "total": 33
+      }
+    },
+    {
+      "id": 480,
+      "election": "c5f5fa8c-0fa1-4915-a044-8990d90a209b",
+      "time": "2026-12-12T16:52:45.560Z",
+      "phase": "voting",
+      "type": "progress",
+      "private": 0,
+      "payload": {
+        "received": 28,
+        "total": 33
+      }
+    },
+    {
+      "id": 481,
+      "election": "c5f5fa8c-0fa1-4915-a044-8990d90a209b",
+      "time": "2026-12-12T16:52:45.671Z",
+      "phase": "voting",
+      "type": "progress",
+      "private": 0,
+      "payload": {
+        "received": 29,
+        "total": 33
+      }
+    },
+    {
+      "id": 482,
+      "election": "c5f5fa8c-0fa1-4915-a044-8990d90a209b",
+      "time": "2026-12-12T16:52:45.672Z",
+      "phase": "voting",
+      "type": "progress",
+      "private": 0,
+      "payload": {
+        "received": 30,
+        "total": 33
+      }
+    },
+    {
+      "id": 483,
+      "election": "c5f5fa8c-0fa1-4915-a044-8990d90a209b",
+      "time": "2026-12-12T16:52:45.672Z",
+      "phase": "voting",
+      "type": "progress",
+      "private": 0,
+      "payload": {
+        "received": 31,
+        "total": 33
+      }
+    },
+    {
+      "id": 484,
+      "election": "c5f5fa8c-0fa1-4915-a044-8990d90a209b",
+      "time": "2026-12-12T16:52:45.672Z",
+      "phase": "voting",
+      "type": "progress",
+      "private": 0,
+      "payload": {
+        "received": 32,
+        "total": 33
+      }
+    },
+    {
+      "id": 485,
+      "election": "c5f5fa8c-0fa1-4915-a044-8990d90a209b",
+      "time": "2026-12-12T16:52:45.783Z",
+      "phase": "voting",
+      "type": "progress",
+      "private": 0,
+      "payload": {
+        "received": 33,
+        "total": 33
+      }
+    },
+    {
+      "id": 486,
+      "election": "c5f5fa8c-0fa1-4915-a044-8990d90a209b",
+      "time": "2026-12-12T16:52:46.285Z",
+      "phase": "count",
+      "type": "phase",
+      "private": 0,
+      "payload": {
+        "title": "Scrutinio",
+        "text": "Le urne sono chiuse. Il risultato è ufficiale."
+      }
+    },
+    {
+      "id": 487,
+      "election": "c5f5fa8c-0fa1-4915-a044-8990d90a209b",
+      "time": "2026-12-12T16:52:46.285Z",
+      "phase": "count",
+      "type": "result",
+      "private": 0,
+      "payload": {
+        "counts": [
+          {
+            "id": "L1",
+            "name": "Patto Comune",
+            "votes": 11
+          },
+          {
+            "id": "L3",
+            "name": "Garanzie Aperte",
+            "votes": 11
+          },
+          {
+            "id": "L4",
+            "name": "Ricerca Civica",
+            "votes": 11
+          }
+        ],
+        "total": 33,
+        "tie": true,
+        "winner": "L4",
+        "president": {
+          "id": "P4",
+          "name": "L’eco di Elio"
+        },
+        "government": [
+          {
+            "id": "C1",
+            "name": "Iris Canto",
+            "office": "Servizi pubblici"
+          },
+          {
+            "id": "C2",
+            "name": "Teo Bosco",
+            "office": "Accesso e calcolo"
+          },
+          {
+            "id": "C3",
+            "name": "Vera Seta",
+            "office": "Ricerca"
+          },
+          {
+            "id": "C4",
+            "name": "Lino Greco",
+            "office": "Garanzie"
+          }
+        ]
+      }
+    }
+  ],
+  "campaign_announcements": [],
+  "republic_runs": [],
+  "replicas": [],
+  "crisis_runs": [],
+  "mixed_runs": [],
+  "mixed_usage": [],
+  "personal_sessions": []
+}

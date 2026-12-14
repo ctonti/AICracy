@@ -1,0 +1,16 @@
+.env
+.scarab/
+data/
+node_modules/
+.DS_Store
+.env.*
+!.env.example
+*.sqlite
+*.sqlite-*
+*.db
+*.db-*
+*.pem
+*.key
+openrouter.txt
+dist/
+*.log
